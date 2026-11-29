@@ -1,9 +1,9 @@
 {
- "date": "2026-11-28",
- "date_label": "Sat 28 Nov",
+ "date": "2026-11-29",
+ "date_label": "Sun 29 Nov",
  "headline1": "Market mood:",
- "headline2": "Gold rebounds, crypto slips.",
- "lede": "Gold jumped about 2.4% on Friday and the S&P 500 logged its best week since April 2025 in a holiday-shortened session, while the dollar firmed after soft eurozone inflation. Bitcoin fell back below $60,000 after a large options expiry, capping a November on course for its steepest monthly drop in over four years.",
+ "headline2": "Stocks cheer, crypto bleeds.",
+ "lede": "Wall Street booked its best week since April 2025 and gold recovered from a one-year low, while forex and gold markets stay shut until Monday. Bitcoin is drifting just under $60,000 on the weekend as record ETF outflows leave it heading for its worst month in more than four years.",
  "snapshot_time": "Fri 27 Nov close · FX & gold closed for the weekend",
  "snapshot": [
   {
@@ -30,11 +30,11 @@
  "focus": [
   {
    "symbol": "XAUUSD",
-   "text": "Rebounded 2.4% Friday to about 3,654 (+3.3% on the week) after Wednesday's one-year low near 3,426. Opens Monday above its 3,631.8 pivot; Tuesday's ISM is the first big risk."
+   "text": "Closed Friday near 3,654 after a 2.4% jump, up 3.3% on the week from a one-year low near 3,426. Opens Monday above its 3,631.8 pivot; Tuesday's ISM is the first test."
   },
   {
    "symbol": "EURUSD",
-   "text": "Slipped 0.35% to 1.0936 as softer French and Spanish inflation and weak sentiment data weighed. No pivot confirmed; US ISM and eurozone data next week are the risks."
+   "text": "Ended the week at 1.0936, down about 0.3%, after soft French and Spanish inflation. Pivot not confirmed; Tuesday's ISM and Friday's US payrolls are the week's main risks."
   }
  ],
  "technicals": [
@@ -53,7 +53,7 @@
     "3,500"
    ],
    "indicators": "20- and 50-day MAs still sloping lower · Monday pivot 3,631.8 · Friday range 3,556–3,685",
-   "note": "Friday's sharp rebound from the one-year low left a V-shaped recovery inside a falling trend, with 3,750 the next resistance analysts cite and 3,500 the floor below."
+   "note": "Friday's rebound from the one-year low formed a sharp V inside a broader falling trend, with 3,750 the next resistance cited and 3,500 the floor below."
   },
   {
    "symbol": "EURUSD",
@@ -68,42 +68,42 @@
     "1.0900",
     "1.0874"
    ],
-   "indicators": "MACD near the zero line · Stochastic neutral (~50) · down about 1.7% in November",
-   "note": "The pair fell back toward the lower end of its recent range after failing below 1.10, with 1.0874 the last swing low on the chart."
+   "indicators": "MACD near zero · Stochastic neutral (~50) · down about 1.7% in November",
+   "note": "The pair slipped back to the lower half of its recent range after failing below 1.10, with 1.0874 the last swing low."
   },
   {
    "symbol": "BTCUSDT",
    "trend": "Bearish",
    "timeframe": "Daily",
    "resistance": [
-    "61,270",
-    "62,250",
-    "64,000–64,600"
+    "61,500",
+    "62,500",
+    "64,000–64,500"
    ],
    "support": [
-    "58,760",
+    "58,960",
     "57,000",
-    "55,000–55,150"
+    "55,000"
    ],
-   "indicators": "RSI(14) ≈ 26 (oversold) · below 200-week SMA (≈68,360) · lower Bollinger band ≈54,190",
-   "note": "Price rejected near 62,250 on Friday and slipped back under the 61,270 weekly open, keeping the daily structure of lower highs intact."
+   "indicators": "RSI(14) ≈ 26 on Friday (oversold) · below falling 20-day MA (≈64,490) and 200-week MA (≈68,360)",
+   "note": "Two weekend rebound attempts stalled near 61,500 and price holds inside Saturday's 58,960–60,180 range, keeping the pattern of lower highs intact."
   },
   {
    "symbol": "ETHUSDT",
    "trend": "Bearish",
    "timeframe": "Daily",
    "resistance": [
-    "1,664–1,668",
+    "1,664–1,670",
     "1,711–1,722",
     "1,755"
    ],
    "support": [
     "1,634",
-    "1,609",
-    "1,538"
+    "1,600",
+    "1,580"
    ],
-   "indicators": "RSI(14) ≈ 28 (oversold) · former support at 1,664 now acting as resistance",
-   "note": "Ether lost the 1,664 area overnight, turning it into resistance, with the 21 Nov low near 1,538 the last major support below."
+   "indicators": "RSI(14) ≈ 28 (oversold, Fri) · former 1,664 support now resistance",
+   "note": "Ether spent Saturday in a tight 1,640–1,670 band below the old 1,664 support, with the 20 Nov low near 1,580 the next major level below."
   }
  ],
  "levels": [
@@ -120,110 +120,101 @@
  "calendar": [],
  "news": [
   {
+   "tag": "OPEC+",
+   "text": "Ministers meet by video today; Reuters sources say quotas will likely stay unchanged for Q1 2027, while Iraq lobbies for a quota based on 6M bpd capacity."
+  },
+  {
    "tag": "STOCKS",
-   "text": "S&P 500 rose 1.6% to 7,297.49 in Friday's half-day, its best week since April 2025; the Nasdaq added 2.3% as chip and AI names rebounded."
+   "text": "The S&P 500 gained 5.6% over the holiday week to 7,297.49 and the Nasdaq about 6.7%, as Nvidia's reinstatement of Jensen Huang revived AI names."
   },
   {
    "tag": "FED",
-   "text": "The Fed's pre-meeting blackout has begun with markets pricing a 25bp hike on 9 Dec at roughly 93–100%; the US 10-year yield ended near 4.9%."
+   "text": "With the Fed in its pre-meeting blackout, futures still price a 25bp hike on 9 Dec as close to certain after hot October PCE and GDP data."
   },
   {
    "tag": "OIL",
-   "text": "Brent settled 1.2% lower at $95.44 but gained about 3% on the week, its first weekly rise in November, as Houthi strikes on Saudi facilities kept supply fears alive."
+   "text": "Brent ended Friday at $95.44, up about 3% on the week, as Houthi attacks on Saudi facilities and Hormuz shipping risks offset glut worries."
   },
   {
-   "tag": "OPEC+",
-   "text": "Ministers meet Sunday; delegates indicate first-quarter 2027 output targets will stay unchanged, while Iraq seeks a higher production ceiling."
-  },
-  {
-   "tag": "EUR",
-   "text": "French CPI (3.2% vs 3.6% expected) and Spanish HICP (4.1% vs 4.9%) undershot, and the euro-area sentiment index fell to a five-month low."
+   "tag": "GOLD",
+   "text": "Gold rose 3.3% on the week to about $3,654 after briefly sinking to a one-year low near $3,426 on Wednesday."
   }
  ],
  "crypto": {
-  "snapshot_time": "27 Nov late US session · 24h (Bitcoin.com)",
+  "snapshot_time": "Sat 28 Nov ~15:55 TRT · daily change (Business Upturn)",
   "snapshot": [
    {
     "symbol": "BTC",
-    "price": "59,903",
-    "change_pct": -2.5
+    "price": "59,187",
+    "change_pct": -1.13
    },
    {
     "symbol": "ETH",
-    "price": "1,663.09",
-    "change_pct": -3.76
+    "price": "1,646.24",
+    "change_pct": -0.89
    },
    {
     "symbol": "SOL",
-    "price": "71.69",
-    "change_pct": -1.4
+    "price": "70.82",
+    "change_pct": -1.06
    },
    {
     "symbol": "XRP",
-    "price": "0.95",
-    "change_pct": -1.34
+    "price": "0.94",
+    "change_pct": -0.76
+   },
+   {
+    "symbol": "BNB",
+    "price": "550.38",
+    "change_pct": -0.69
    }
   ],
   "news": [
    {
-    "tag": "OPTIONS",
-    "text": "About $6.75B of bitcoin options expired on Deribit Friday with max pain at $70K; BTC swung from near $62,250 to about $58,760 after the US open."
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs have lost a record $5.78B in November; Friday's $389M outflow, led by IBIT, extended the losing streak to eight sessions."
+   },
+   {
+    "tag": "ETH ETF",
+    "text": "Spot ether funds shed about $69M on Friday, their ninth consecutive day of net outflows."
    },
    {
     "tag": "MONTH",
-    "text": "Bitcoin is down roughly 21–23% in November from a $77.6K open, on track for its biggest monthly fall in more than four years."
+    "text": "Bitcoin hit a two-year low near $57,300 this week and is down roughly 20–26% in November, set for its steepest monthly drop in over four years."
    },
    {
-    "tag": "ETF",
-    "text": "US spot bitcoin ETFs have shed a record $5.39B this month through 25 Nov, while ether funds lost about $1.30B; Thanksgiving-week data resumes Monday."
+    "tag": "LIQUIDATIONS",
+    "text": "Friday's swing wiped out about $407M of leveraged positions in 24 hours per CoinGlass, roughly $314M of them longs."
    },
    {
-    "tag": "SENTIMENT",
-    "text": "The Fear & Greed index sits at 12, extreme fear; CryptoQuant flags a large pocket of short positions between $60K and $100K."
-   },
-   {
-    "tag": "EXCHANGES",
-    "text": "KuCoin said it will delist Monero spot pairs, Moscow Exchange plans to open crypto trading on 1 Dec, and Binance Blockchain Week runs in Bangkok this weekend."
+    "tag": "WHALES",
+    "text": "CryptoQuant data show wallets holding 1,000–10,000 BTC added about 121,000 BTC between late September and 21 Nov despite the slide."
    },
    {
     "tag": "ALTCOINS",
-    "text": "GraniteShares launched two 3x leveraged XRP ETFs, and Ethereum developers scheduled a December test for the Glamsterdam upgrade."
+    "text": "Memecoins led Saturday's losses: TRUMP fell about 14% and DOGE about 2%, while bitcoin cash was one of the few large tokens in the green."
    }
   ]
  },
  "upcoming": [
   {
-   "when": "Sat 28 – Sun 29 Nov",
-   "tag": "CRYPTO",
-   "event": "Binance Blockchain Week, Bangkok",
-   "note": "Exchange announcements possible over the weekend.",
-   "impact": "low"
-  },
-  {
-   "when": "Sun 29 Nov 16:00",
-   "tag": "OIL",
-   "event": "OPEC+ ministerial meeting",
-   "note": "Q1 2027 output targets expected unchanged.",
-   "impact": "high"
-  },
-  {
    "when": "Sun 29 Nov",
-   "tag": "CRYPTO",
-   "event": "Falcon Finance (FF) token unlock",
-   "note": "About 6% of circulating supply.",
-   "impact": "low"
+   "tag": "OIL",
+   "event": "OPEC+ ministerial meeting (video)",
+   "note": "Q1 2027 targets seen unchanged; capacity baselines and Iraq's request in focus.",
+   "impact": "high"
   },
   {
    "when": "Mon 30 Nov",
    "tag": "CRYPTO",
-   "event": "KuCoin Monero delisting; Nov ETF flows",
-   "note": "Month-end; delayed ETF flow data due.",
+   "event": "Month-end; November ETF flow tally",
+   "note": "KuCoin's Monero delisting also takes effect.",
    "impact": "low"
   },
   {
    "when": "Tue 1 Dec",
    "tag": "CRYPTO",
-   "event": "Moscow Exchange starts crypto trading",
+   "event": "Moscow Exchange launches crypto trading",
    "note": "BTC, ETH and USDT products.",
    "impact": "low"
   },
@@ -231,14 +222,14 @@
    "when": "Tue 1 Dec 18:00",
    "tag": "USD",
    "event": "ISM Manufacturing PMI & JOLTS",
-   "note": "First major US data after hot PCE/GDP.",
+   "note": "First big US data after the hot PCE/GDP prints.",
    "impact": "high"
   },
   {
    "when": "Thu 3 Dec 12:00",
    "tag": "EUR",
    "event": "Euro-area PMI (Nov, final)",
-   "note": "Growth check before the 17 Dec ECB meeting.",
+   "note": "Growth read before the 17 Dec ECB meeting.",
    "impact": "medium"
   },
   {
@@ -249,33 +240,105 @@
    "impact": "high"
   }
  ],
+ "weekly_summary": {
+  "period": "23–27 Nov",
+  "summary": "Risk appetite returned in a holiday-shortened week after Nvidia brought back Jensen Huang as CEO, giving the S&P 500 its best week since April 2025 despite hot PCE and GDP data that left a December Fed hike almost fully priced. Gold hit a one-year low midweek before Friday's 2.4% jump delivered a weekly gain. Brent rose on Gulf supply attacks, while the euro slipped on soft inflation. Crypto missed the rally: bitcoin touched a two-year low and ETF outflows set a monthly record.",
+  "performance": [
+   {
+    "symbol": "XAUUSD",
+    "close": "3,654.4",
+    "change_pct": 3.29,
+    "note": "One-year low, then Friday rebound"
+   },
+   {
+    "symbol": "EURUSD",
+    "close": "1.0936",
+    "change_pct": -0.29,
+    "note": "Soft euro-area inflation; Fed-ECB gap"
+   },
+   {
+    "symbol": "US500",
+    "close": "7,297.49",
+    "change_pct": 5.6,
+    "note": "Huang's return lifts AI stocks"
+   },
+   {
+    "symbol": "BRENT",
+    "close": "95.44",
+    "change_pct": 3.1,
+    "note": "Houthi strikes on Saudi facilities"
+   },
+   {
+    "symbol": "BTC",
+    "close": "59,345",
+    "change_pct": -1.29,
+    "note": "Sun 07:00 to Sat late US session; ETF outflows"
+   },
+   {
+    "symbol": "ETH",
+    "close": "1,647.06",
+    "change_pct": -1.95,
+    "note": "Same window; ninth day of ETF outflows"
+   }
+  ],
+  "top_stories": [
+   {
+    "tag": "TECH",
+    "text": "Nvidia's board reinstated Jensen Huang as CEO; the shares jumped about 31% Monday, though chip stocks wobbled again midweek."
+   },
+   {
+    "tag": "FED",
+    "text": "October core PCE hit 3.3% and Q3 GDP was revised to 4.3%, cementing bets on a 25bp hike at the 8–9 Dec meeting."
+   },
+   {
+    "tag": "GOLD",
+    "text": "Gold sank to about $3,426 on Wednesday, its lowest in a year, before short covering lifted it back above $3,650."
+   },
+   {
+    "tag": "OIL",
+    "text": "Houthi attacks on Saudi refineries and mine reports near Hormuz pushed Brent back toward $97 before Friday's pullback."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin fell to roughly $57,300, a two-year low, as spot ETFs bled for eight straight sessions."
+   },
+   {
+    "tag": "TURKEY",
+    "text": "BIST 100 lost 1.39% on the week to 10,977 as banks fell about 7% after the central bank paused one-week repo auctions."
+   }
+  ]
+ },
  "sources": [
+  {
+   "title": "Bitcoin.com – Bitcoin and ether slide on Saturday",
+   "url": "https://news.bitcoin.com/featured/peter-schiff-sees-more-reasons-to-sell-as-bitcoin-and-ether-slide/"
+  },
+  {
+   "title": "Business Upturn – Crypto markets slide Saturday morning",
+   "url": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-slide-broadly-on-saturday-morning-as-bitcoin-dips-below-60-000/"
+  },
+  {
+   "title": "crypto.news – Bitcoin's November and record ETF outflows",
+   "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026"
+  },
+  {
+   "title": "Investing.com – Bitcoin under $60K, whales buy, ETF outflows",
+   "url": "https://za.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-4599766"
+  },
+  {
+   "title": "OilPrice – Iraq presses OPEC+ for a higher quota",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html"
+  },
+  {
+   "title": "Discovery Alert – OPEC+ capacity baselines and Iraq",
+   "url": "https://discoveryalert.com/news/iraq-opec-production-quota-capacity-baselines-november-2026"
+  },
   {
    "title": "Longbridge – Spot gold closes up 2.43% on Friday",
    "url": "https://longbridge.com/en/news/307064405"
   },
   {
-   "title": "MetalCharts – XAU/USD historical data 2026",
-   "url": "https://metalcharts.org/xauusd-historical-data/2026"
-  },
-  {
-   "title": "ANC – Gold heads for weekly gain after one-year low",
-   "url": "https://ancstockinvestments.com/blog/2026/11/27/gold-heads-for-weekly-gain-after-one-year-low/"
-  },
-  {
-   "title": "The Library – Forex day close report, 27 Nov",
-   "url": "https://thelibraryestate.com/forex-day-close-report-dollar-gains-as-yields-rise-brazils-real-leads-currency-moves-nov-27-2026/"
-  },
-  {
-   "title": "FinScans – EUR/USD slips on weak eurozone data",
-   "url": "https://finscans.com/news/2026/11/27/eurusd-slips-to-10965-as-weak-eurozone-data-weighs-on"
-  },
-  {
-   "title": "RoboForex – EUR/USD analysis, 27 Nov",
-   "url": "https://roboforex.com/beginners/analytics/forex-forecast/currencies/eur-usd-forecast-2026-11-27/"
-  },
-  {
-   "title": "Motley Fool – Stock market today, 27 Nov",
+   "title": "Motley Fool – S&P 500 posts best week in 19 months",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
   },
   {
@@ -283,29 +346,29 @@
    "url": "https://thecircuitry.to/article/brent-settles-friday-at-9544-and-wti-at-8308-mwzhz7en"
   },
   {
-   "title": "crypto.news – Bitcoin slips below $60K",
-   "url": "https://crypto.news/bitcoin-price-slips-below-60k-traders-watch-55k/"
-  },
-  {
-   "title": "crypto.news – Bitcoin ETFs lose $5.39B in November",
-   "url": "https://crypto.news/bitcoin-etf-outflows-november-crypto-debt/"
-  },
-  {
-   "title": "Bitcoin.com – Options expiry and weekend risk",
-   "url": "https://news.bitcoin.com/crypto-news/bitcoin-price-arthur-hayes-weekend-dump-options-expiry/"
-  },
-  {
-   "title": "Longbridge – Bitcoin back below $60,000",
-   "url": "https://longbridge.com/en/news/307066894"
+   "title": "FinScans – EUR/USD slips on weak eurozone data",
+   "url": "https://finscans.com/news/2026/11/27/eurusd-slips-to-10965-as-weak-eurozone-data-weighs-on"
   },
   {
    "title": "KuCoin – ETH technical analysis, 28 Nov",
    "url": "https://www.kucoin.com/news/insight/ETH/6b0a1c15fe5fdf0007d5b3b4"
   },
   {
-   "title": "Kriptofoni – Crypto calendar 23–29 Nov",
-   "url": "https://www.kriptofoni.com/en/crypto-market-november-23-29-2026-calendar/"
+   "title": "Ekotürk – Yatırım araçlarının haftalık performansı",
+   "url": "https://www.ekoturk.com/piyasalar/bu-hafta-yatirim-araclarinin-performansi-nasildi-16"
+  },
+  {
+   "title": "CNBC-e – Borsa haftayı yükselişle kapadı (27 Kasım)",
+   "url": "https://www.cnbce.com/borsa/borsa-haftayi-yukselisle-kapadi-27-kasim-2026-h42755"
+  },
+  {
+   "title": "Finans Gündem – Haftanın özeti",
+   "url": "https://finansgundem.com.tr/haftanin-ozeti-huang-dondu-borsa-istanbul-ayristi"
+  },
+  {
+   "title": "Borsatek – BIST 100 haftalık piyasa analizi",
+   "url": "https://www.borsatek.com/bist-100-haftalik-piyasa-analizi/"
   }
  ],
- "generated_at": "2026-11-28 07:20 TRT"
+ "generated_at": "2026-11-29 07:20 TRT"
 }
