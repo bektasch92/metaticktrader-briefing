@@ -1,0 +1,480 @@
+{
+ "date": "2026-11-30",
+ "date_label": "Mon 30 Nov",
+ "headline1": "Market mood:",
+ "headline2": "Relief bid, payrolls loom.",
+ "lede": "Asian stocks extended Friday's Wall Street rebound and US futures gained about 0.5% as traders position for Friday's jobs report and a Fed hike that is close to fully priced for next week. Gold edged higher while the euro held near a 20-month low after Spain's right-wing election win.",
+ "snapshot_time": "~06:00 TRT (Asia session) · US500 = Friday close",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,664",
+   "change_pct": 0.4
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0918",
+   "change_pct": -0.1
+  },
+  {
+   "symbol": "US500",
+   "price": "7,297.49",
+   "change_pct": 1.6
+  },
+  {
+   "symbol": "BRENT",
+   "price": "91.19",
+   "change_pct": 0.4
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Gold adds about 0.4% near $3,664, holding above its 3,631.8 pivot after Friday's short-covering bounce; still down roughly 4.8% in November. Today's key risk: German flash CPI at 16:00 TRT."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "The euro slips to about 1.0918, close to its 20-month trough at 1.0881, as a firm dollar and Fed hike bets dominate; Spain's vote drew a muted reaction. Watch German CPI at 16:00 TRT."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,685",
+    "3,707.5",
+    "3,828"
+   ],
+   "support": [
+    "3,631.8",
+    "3,578.7",
+    "3,500"
+   ],
+   "indicators": "RSI(14) ≈ 37 · below 20-, 50- and 200-day SMAs (≈3,828 / 4,017 / 4,373) · MACD under signal",
+   "note": "Last week's V-shaped rebound from a 15-month low sits inside a falling daily channel; Friday's 3,685 high is the first cap, with the 20-day SMA well above."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily / H4",
+   "resistance": [
+    "1.0950",
+    "1.1010"
+   ],
+   "support": [
+    "1.0895–1.0914",
+    "1.0881"
+   ],
+   "indicators": "Near 20-month low · down about 1.7% in November · dollar index ≈ 104, fifth straight weekly gain",
+   "note": "Price is back near the bottom of the November range after failing below 1.10; 1.0881 is the swing low marking the 20-month trough."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.3240",
+    "1.3375"
+   ],
+   "support": [
+    "1.3010",
+    "1.2965"
+   ],
+   "indicators": "RSI(14) ≈ 40 · below 100-day SMA (≈1.3375) · capped by 20-day Bollinger midline (≈1.3240)",
+   "note": "Sterling has stabilised just above 1.31 on BoE hike expectations but remains below its 100-day average, keeping the broader structure tilted lower."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "61,000–61,500",
+    "62,500",
+    "64,000"
+   ],
+   "support": [
+    "58,200",
+    "57,000",
+    "55,000"
+   ],
+   "indicators": "Below falling 20-day MA · 50-day MA nearing a cross below the 200-day ('death cross' watch) · down over 20% in November",
+   "note": "Weekend rebound attempts stalled near 61,000 and price is trading inside a 58,200–61,000 band, keeping the sequence of lower highs intact."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3578.7",
+   "pivot": "3631.8",
+   "r1": "3707.5",
+   "bias": "above"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "04:30",
+   "ccy": "CNY",
+   "event": "NBS Manufacturing PMI (Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "13:00",
+   "ccy": "EUR",
+   "event": "Italy flash CPI (Nov)",
+   "impact": "low"
+  },
+  {
+   "time": "16:00",
+   "ccy": "EUR",
+   "event": "Germany flash CPI (Nov)",
+   "impact": "high"
+  },
+  {
+   "time": "16:30",
+   "ccy": "CAD",
+   "event": "Canada GDP (Q3)",
+   "impact": "medium"
+  },
+  {
+   "time": "18:30",
+   "ccy": "USD",
+   "event": "Dallas Fed Manufacturing Index (Nov)",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Futures imply around a 99% chance the Fed raises rates at its 8–9 Dec meeting, with roughly 57bp of tightening priced across the next three meetings."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "Asia followed Friday's Wall Street surge: the Nikkei gained over 1% and Korea about 3%; S&P 500 futures rose 0.5% after the index's best week since April 2025."
+  },
+  {
+   "tag": "NVIDIA",
+   "text": "Nvidia's Washington developer conference opens today; Jensen Huang meets lawmakers Tuesday and testifies to the Senate Banking Committee Thursday, with S&P reviewing its rating over governance."
+  },
+  {
+   "tag": "OIL",
+   "text": "OPEC+ ended Sunday without agreeing 2027 quotas as Iraq held up the capacity review; Brent trades near $91 with Gulf flows still disrupted."
+  },
+  {
+   "tag": "SPAIN",
+   "text": "The conservative People's Party won Sunday's general election and, with Vox, holds an absolute majority in parliament; the euro barely reacted."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "~02:00 TRT · 24h (CoinGecko)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "60,416",
+    "change_pct": 1.83
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,667",
+    "change_pct": 1.3
+   },
+   {
+    "symbol": "SOL",
+    "price": "72.20",
+    "change_pct": 2.46
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.948",
+    "change_pct": 0.92
+   },
+   {
+    "symbol": "BNB",
+    "price": "558.08",
+    "change_pct": 1.15
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.0580",
+    "change_pct": 2.33
+   }
+  ],
+  "news": [
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs lost a record $5.78B in November, with eight straight sessions of outflows; BlackRock's IBIT accounted for most of the redemptions."
+   },
+   {
+    "tag": "MONTH",
+    "text": "Bitcoin heads into the monthly close down more than 20% for November, on track for its weakest month since mid-2022, after starting the month near $77,500."
+   },
+   {
+    "tag": "STABLECOIN",
+    "text": "World Liberty's USD1 stablecoin briefly slid to about $0.94 on Binance on Saturday before recovering near $0.997; the WLFI token fell to a record low."
+   },
+   {
+    "tag": "ETH ETF",
+    "text": "Spot ether funds extended their outflow streak to nine sessions, shedding close to $593M over that run."
+   },
+   {
+    "tag": "XRP",
+    "text": "US spot XRP ETFs bucked the trend with about $5.4M of net inflows on Friday while bitcoin and ether funds bled."
+   },
+   {
+    "tag": "POLICY",
+    "text": "Latvia's central bank pushed back against proposals to hold bitcoin in national reserves."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Tue 1 Dec 13:00",
+   "tag": "EUR",
+   "event": "Eurozone flash HICP (Nov)",
+   "note": "October was 4.0% y/y, above the ECB's projection; a December ECB hike is the base case.",
+   "impact": "high"
+  },
+  {
+   "when": "Tue 1 Dec 18:00",
+   "tag": "USD",
+   "event": "ISM Manufacturing PMI (Nov) & JOLTS (Oct)",
+   "note": "ISM exp ~55.2, prev 55.5; JOLTS exp 7.5m, prev 7.52m.",
+   "impact": "high"
+  },
+  {
+   "when": "Tue 1 Dec",
+   "tag": "CRYPTO",
+   "event": "Monthly Ripple escrow release",
+   "note": "1B XRP unlocks under the routine monthly schedule.",
+   "impact": "low"
+  },
+  {
+   "when": "Wed 2 Dec 16:15",
+   "tag": "USD",
+   "event": "ADP employment (Nov)",
+   "note": "Exp 80k, prev 86k.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 2 Dec",
+   "tag": "EARNINGS",
+   "event": "Salesforce, Snowflake results",
+   "note": "Software read-through after November's AI-led tech selloff.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 3 Dec 18:00",
+   "tag": "USD",
+   "event": "ISM Services PMI (Nov)",
+   "note": "Exp 54.6, prev 54.5.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 3 Dec 18:00",
+   "tag": "NVDA",
+   "event": "Jensen Huang at Senate Banking Committee",
+   "note": "Governance questions after his reinstatement as CEO.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 4 Dec 16:30",
+   "tag": "USD",
+   "event": "Nonfarm payrolls (Nov)",
+   "note": "Exp +90k, prev +165k; unemployment seen 4.1%; last jobs report before the 8–9 Dec FOMC.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 4 Dec",
+   "tag": "INR",
+   "event": "RBI rate decision",
+   "note": "25bp hike to 5.75% expected by most economists.",
+   "impact": "medium"
+  }
+ ],
+ "week_ahead": {
+  "period": "30 Nov – 4 Dec",
+  "intro": "A data-heavy week ends with US payrolls, the last major input before a Fed meeting where a hike is close to fully priced. Euro-area and Turkish inflation, ISM surveys and Nvidia's governance hearing add event risk, while crypto enters December after a record month of ETF outflows.",
+  "themes": [
+   {
+    "tag": "FED",
+    "text": "ISM, JOLTS, ADP and NFP test whether the economy can absorb the hikes markets now expect into early 2027."
+   },
+   {
+    "tag": "INFLATION",
+    "text": "Eurozone flash HICP on Tuesday and Turkish CPI on Thursday shape the ECB and CBRT outlook ahead of their December meetings."
+   },
+   {
+    "tag": "NVIDIA",
+    "text": "Huang's Senate testimony and the S&P rating review keep AI and chip stocks headline-sensitive after last week's 20% rebound."
+   },
+   {
+    "tag": "OIL",
+    "text": "OPEC+ failed to set 2027 quotas, and Gulf supply disruption keeps crude volatile."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin starts December after its weakest month since 2022; ETF flows remain the main gauge of demand."
+   }
+  ],
+  "events": [
+   {
+    "day": "Mon",
+    "time": "16:00",
+    "ccy": "EUR",
+    "event": "Germany flash CPI (Nov)",
+    "note": "Regional readings released through the morning.",
+    "impact": "high"
+   },
+   {
+    "day": "Mon",
+    "time": "16:30",
+    "ccy": "CAD",
+    "event": "Canada GDP (Q3)",
+    "note": "BoC December hike largely priced.",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "10:00",
+    "ccy": "TRY",
+    "event": "Turkey Q3 GDP",
+    "note": "Exp 2.7% y/y, prev 2.3%.",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "13:00",
+    "ccy": "EUR",
+    "event": "Eurozone flash HICP (Nov)",
+    "note": "Prev 4.0% y/y.",
+    "impact": "high"
+   },
+   {
+    "day": "Tue",
+    "time": "18:00",
+    "ccy": "USD",
+    "event": "ISM Manufacturing PMI (Nov)",
+    "note": "Exp ~55.2, prev 55.5.",
+    "impact": "high"
+   },
+   {
+    "day": "Tue",
+    "time": "18:00",
+    "ccy": "USD",
+    "event": "JOLTS job openings (Oct)",
+    "note": "Exp 7.5m, prev 7.52m.",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "16:15",
+    "ccy": "USD",
+    "event": "ADP employment (Nov)",
+    "note": "Exp 80k, prev 86k.",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "10:00",
+    "ccy": "TRY",
+    "event": "Turkey CPI (Nov)",
+    "note": "Survey median 1.10% m/m, ~30.1% y/y; Oct 2.58% m/m, 29.77% y/y.",
+    "impact": "high"
+   },
+   {
+    "day": "Thu",
+    "time": "18:00",
+    "ccy": "USD",
+    "event": "ISM Services PMI (Nov)",
+    "note": "Exp 54.6, prev 54.5.",
+    "impact": "high"
+   },
+   {
+    "day": "Fri",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Nonfarm payrolls (Nov)",
+    "note": "Exp +90k, prev +165k; jobless rate 4.1%.",
+    "impact": "high"
+   },
+   {
+    "day": "Fri",
+    "time": "",
+    "ccy": "INR",
+    "event": "RBI rate decision",
+    "note": "25bp hike to 5.75% expected.",
+    "impact": "medium"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Reuters via Kontan – Asia shares build a bounce, Nvidia in focus",
+   "url": "https://english.kontan.co.id/news/global-markets-asia-shares-build-a-bounce-nvidia-in-focus"
+  },
+  {
+   "title": "Newsquawk – Week in focus, 30 Nov–4 Dec 2026",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+  },
+  {
+   "title": "Rio Times – Key market events, 30 Nov–4 Dec",
+   "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+  },
+  {
+   "title": "Trading Economics – Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "title": "TPFx – Market highlights 30/11/2026",
+   "url": "https://www.tpfx.co.id/jurnal/market-highlights-30-11-2026/"
+  },
+  {
+   "title": "FXStreet – GBP/USD price forecast (27 Nov)",
+   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-grinds-higher-above-13100-but-stays-bearish-below-100-day-sma-202611270650"
+  },
+  {
+   "title": "The Library – Forex day close report, 27 Nov",
+   "url": "https://thelibraryestate.com/forex-day-close-report-dollar-gains-as-yields-rise-brazils-real-leads-currency-moves-nov-27-2026/"
+  },
+  {
+   "title": "The Company Chronicle – Stocks close, 27 Nov",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
+  },
+  {
+   "title": "CoinDesk – Bitcoin price",
+   "url": "https://www.coindesk.com/price/bitcoin"
+  },
+  {
+   "title": "crypto.news – Market watch, 29 Nov",
+   "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway/"
+  },
+  {
+   "title": "Crypto briefing, 30 Nov (CoinGecko price table)",
+   "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-11-30-crypto-briefing"
+  },
+  {
+   "title": "Spain in English – PP wins, right gains majority",
+   "url": "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti 27 Kasım",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-27-kasim-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3795975"
+  },
+  {
+   "title": "CNBC-e – Borsa haftayı yükselişle kapadı",
+   "url": "https://www.cnbce.com/borsa/borsa-haftayi-yukselisle-kapadi-27-kasim-2026-h42755"
+  },
+  {
+   "title": "Turkinform – Kasım enflasyonu 3 Aralık'ta",
+   "url": "https://turkinform.com.tr/kasim-enflasyonu-3-aralikta-yillik-oran-30u-asabilir"
+  },
+  {
+   "title": "Yeni Şafak – Kasım enflasyon beklentisi",
+   "url": "https://www.yenisafak.com/galeri/ozgun/kasim-2026-enflasyon-beklentisi-yuzde-kac-oldu-tuik-kasim-ayi-enflasyon-orani-ne-zaman-aciklanacak-4876895"
+  }
+ ],
+ "generated_at": "2026-11-30 07:30 TRT"
+}
