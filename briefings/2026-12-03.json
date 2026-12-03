@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-03",
+ "date_label": "Thu 3 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar firm, gold rebounds.",
+ "lede": "A slightly soft ADP print and renewed tanker attacks near Hormuz lifted gold 1.5% on Wednesday even as 10-year Treasury yields held near 5.05% and markets kept pricing a Fed hike next week. EUR/USD slid to its lowest since spring 2025, USD/JPY hovered near 161 ahead of US–Japan finance talks, and Wall Street split as Nvidia dragged on tech.",
+ "snapshot_time": "06:50 TRT",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,641.6",
+   "change_pct": -0.5
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0822",
+   "change_pct": -0.14
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.3015",
+   "change_pct": 0.02
+  },
+  {
+   "symbol": "US500",
+   "price": "7,401.26",
+   "change_pct": -0.05
+  },
+  {
+   "symbol": "BRENT",
+   "price": "94.64",
+   "change_pct": -0.61
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Bounced from 3,571 to about 3,680 on the ADP miss and Hormuz risk, now easing near 3,642 – just above the 3,637 pivot. ISM services (18:00 TRT) is today's test."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Six straight losses to around 1.0822, below the 1.0848 pivot and at S1, as Fed-hike pricing and soft eurozone data weigh. ISM services and Lagarde remarks are the risks."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,680–3,684",
+    "3,704",
+    "3,750"
+   ],
+   "support": [
+    "3,583–3,600",
+    "3,571",
+    "3,520"
+   ],
+   "indicators": "RSI(14) ≈ 40 · below 50-day (~3,900) and 200-day (~4,185) SMAs · MACD negative",
+   "note": "Wednesday's rebound stalled at the 20-day SMA near 3,682; the wider moving-average stack still points down."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0873",
+    "1.0900",
+    "1.0926"
+   ],
+   "support": [
+    "1.0830",
+    "1.0800"
+   ],
+   "indicators": "RSI(14) ≈ 26 (oversold) · well below 50-day SMA (~1.1130)",
+   "note": "Six consecutive down days to the lowest since April 2025; momentum is stretched but no reversal pattern has formed."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "4H",
+   "resistance": [
+    "1.3036",
+    "1.3057",
+    "1.3092"
+   ],
+   "support": [
+    "1.3000",
+    "1.2981",
+    "1.2907"
+   ],
+   "indicators": "MACD (4H) below zero and falling · price inside a descending channel",
+   "note": "Lower highs and lower lows persist; 1.3057 broke and was retested from below, leaving 1.3000 as the shelf."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "61,400",
+    "62,500–62,800",
+    "64,400"
+   ],
+   "support": [
+    "58,500",
+    "57,000",
+    "55,250–55,500"
+   ],
+   "indicators": "RSI(14) ≈ 29–35 · below 20/50/100/200-day EMAs (200-day ≈ 73,650) · 50/200-day converging",
+   "note": "Price coils in a narrowing triangle between roughly 58,500 and 62,500, with the apex about a week away."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3594.0",
+   "pivot": "3637.0",
+   "r1": "3702.7",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0823",
+   "pivot": "1.0848",
+   "r1": "1.0864",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2998",
+   "pivot": "1.3016",
+   "r1": "1.3032",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "Turkey CPI (Nov)",
+   "impact": "high"
+  },
+  {
+   "time": "12:00",
+   "ccy": "EUR",
+   "event": "Eurozone services PMI (final, Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "12:30",
+   "ccy": "GBP",
+   "event": "UK services PMI (final, Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Initial jobless claims (exp 195k, prev 189k)",
+   "impact": "medium"
+  },
+  {
+   "time": "17:00",
+   "ccy": "JPY",
+   "event": "Katayama–Bessent online talks on the yen",
+   "impact": "medium"
+  },
+  {
+   "time": "18:00",
+   "ccy": "USD",
+   "event": "ISM Services PMI (exp 54.5, prev 54.5)",
+   "impact": "high"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Futures put the odds of a 25bp Fed hike on 9 Dec above 90%, and Citi now pencils in another move in January; the 10-year yield sits near 5.05%."
+  },
+  {
+   "tag": "OIL",
+   "text": "More tanker mine strikes and an attack on an LNG carrier near Hormuz kept Brent around $95, though a 3.3M-barrel US crude build capped gains."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "The Dow rose for a seventh session while the Nasdaq 100 fell 0.6% as Nvidia slid about 3% after Huang conceded some chips reached China; Salesforce sank after hours on guidance."
+  },
+  {
+   "tag": "YEN",
+   "text": "USD/JPY briefly topped 161 before easing; Japan's Katayama and US Treasury Secretary Bessent talk today, keeping intervention risk in view."
+  },
+  {
+   "tag": "ECB",
+   "text": "Several ECB officials backed a December hike even as eurozone unemployment ticked up to 6.6% in October."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "06:45 TRT · 24h",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "59,390",
+    "change_pct": -1.59
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,664",
+    "change_pct": -0.89
+   },
+   {
+    "symbol": "SOL",
+    "price": "72.05",
+    "change_pct": -1.17
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.9359",
+    "change_pct": -1.49
+   },
+   {
+    "symbol": "BNB",
+    "price": "563.70",
+    "change_pct": -0.68
+   },
+   {
+    "symbol": "HYPE",
+    "price": "66.28",
+    "change_pct": -3.57
+   }
+  ],
+  "news": [
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs shed about $314M on 1 Dec, a 10th straight day of outflows totalling roughly $4.2B, after a record $6.2B November exit."
+   },
+   {
+    "tag": "MOOD",
+    "text": "Bitcoin keeps failing to hold $60K; the Fear & Greed gauge sits at 11 and 5% Treasury yields continue to sap appetite for risk."
+   },
+   {
+    "tag": "BINANCE",
+    "text": "Binance began recovering assets frozen after its hack, receiving about 27.8M USD1 via BitGo."
+   },
+   {
+    "tag": "XRP",
+    "text": "Ripple pulled its validator votes for XRP Ledger lending features after formal verification flagged issues; nothing was live and no funds are at risk."
+   },
+   {
+    "tag": "LISTING",
+    "text": "Metaplanet's US bitcoin-treasury vehicle Superplanet (SUPA), holding 2,155 BTC, is due to start trading on Nasdaq today."
+   },
+   {
+    "tag": "ALTS",
+    "text": "RITUAL jumped more than 700% on an Upbit listing, while HYPE and ZEC each dropped about 5% as open interest fell."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Thu 3 Dec 18:00",
+   "tag": "USD",
+   "event": "ISM Services PMI (Nov)",
+   "note": "Consensus 54.5, previous 54.5.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 4 Dec 16:30",
+   "tag": "USD",
+   "event": "Nonfarm payrolls (Nov)",
+   "note": "Consensus +90k, previous +165k; unemployment seen at 4.1%. Last jobs report before the FOMC.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 4 Dec 16:30",
+   "tag": "CAD",
+   "event": "Canada employment (Nov)",
+   "note": "Forecast +20k, unemployment 6.6%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 4 Dec 18:00",
+   "tag": "USD",
+   "event": "UoM consumer sentiment (prelim, Dec)",
+   "note": "Forecast 53, previous 51.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 4 Dec",
+   "tag": "INR",
+   "event": "RBI rate decision",
+   "note": "A 25bp hike is widely expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Sun 6 Dec",
+   "tag": "CRYPTO",
+   "event": "HYPE token unlock",
+   "note": "Around 9.9M HYPE released to core contributors.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 8 Dec 06:30",
+   "tag": "AUD",
+   "event": "RBA rate decision",
+   "note": "Cash rate 4.85%; a hold is expected after soft Q3 GDP.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 17:45",
+   "tag": "CAD",
+   "event": "Bank of Canada rate decision",
+   "note": "Comes hours before the Fed.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 22:00",
+   "tag": "FED",
+   "event": "FOMC rate decision",
+   "note": "A 25bp hike is almost fully priced; guidance on 2027 is the swing factor.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 10 Dec 16:30",
+   "tag": "USD",
+   "event": "CPI (Nov)",
+   "note": "Headline seen 3.9% y/y (prev 3.7%), core 2.7% (prev 2.6%).",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kitco – Gold gains $54, silver jumps over 3% (2 Dec PM report)",
+   "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
+  },
+  {
+   "title": "Newsquawk – European market wrap, 2 Dec 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---2nd-december-2026"
+  },
+  {
+   "title": "Saxo – Asia market quick take, 3 Dec 2026",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-3-december-2026-03122026"
+  },
+  {
+   "title": "Forex day-close report, 2 Dec 2026",
+   "url": "https://thelibraryestate.com/forex-day-close-report-dollar-tests-105-as-yen-retreats-from-intraday-extremes-dec-2-2026/"
+  },
+  {
+   "title": "Pound Sterling Live – EUR/USD history 2026",
+   "url": "https://www.poundsterlinglive.com/history/EUR-USD-2026"
+  },
+  {
+   "title": "Pound Sterling Live – GBP/USD history 2026",
+   "url": "https://www.poundsterlinglive.com/history/GBP-USD-2026"
+  },
+  {
+   "title": "Mitrade – Market news today, 3 Dec",
+   "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-03"
+  },
+  {
+   "title": "Blockchain.News – Gold spot technical levels (2 Dec)",
+   "url": "https://blockchain.news/news/20261202-price-prediction-xau-gold-slips-below-its-short-term"
+  },
+  {
+   "title": "TMGM – Gold defies 5% Treasury yields",
+   "url": "https://www.tmgm.com/en-in/analysis/market-news/article/gold-defies-5-us-treasury-yields-as-adp-miss-lifts-bullion-202612021909"
+  },
+  {
+   "title": "FinScans – EUR/USD slips to 1.0830",
+   "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10830-as-eurozone-weakness-meets-resilient"
+  },
+  {
+   "title": "InvestMacro – GBP/USD approaches 1.3000",
+   "url": "https://investmacro.com/2026/12/gbp-usd-sterling-approaches-the-psychological-1-3000-level/"
+  },
+  {
+   "title": "CoinDesk – Spot bitcoin ETF outflow streak hits 10 days",
+   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+  },
+  {
+   "title": "CoinMarketCap – Crypto news today, 2 Dec",
+   "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"
+  },
+  {
+   "title": "CryptoNews – BTC triangle between $58,500 and $62,500",
+   "url": "https://cryptonews.net/news/bitcoin/33837970/"
+  },
+  {
+   "title": "SignalPro – December 2026 economic calendar",
+   "url": "https://signalpro.markets/economic-calendar/2026/december"
+  }
+ ],
+ "generated_at": "2026-12-03 07:20 TRT"
+}
