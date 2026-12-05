@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-05",
+ "date_label": "Cmt 5 Ara",
+ "lang": "tr",
+ "headline1": "Piyasa havası:",
+ "headline2": "Kriptoda çöküş, altın güçlü.",
+ "lede": "Bitcoin'deki düşüş gece saatlerinde zincirleme tasfiyeye dönüştü; fiyat 41.700 dolar civarına kadar inerken hafta sonunun sığ piyasasında yaklaşık 3,6 milyar dolarlık kaldıraçlı pozisyon kapatıldı. Cuma günü ABD'de beklenmedik şekilde azalan istihdam tahvil faizlerini ve doları aşağı çekti; ons altın yaklaşık %1,7 yükselirken yapay zekâ hisselerindeki satışlar S&P 500'ü %1,5 düşürdü.",
+ "snapshot_time": "Cum 4 Ara kapanışı (döviz, altın ve hisse piyasaları hafta sonu kapalı)",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3.797,0",
+   "change_pct": 1.69
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1,0846",
+   "change_pct": 0.26
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1,2988",
+   "change_pct": 0.13
+  },
+  {
+   "symbol": "US500",
+   "price": "7.297,07",
+   "change_pct": -1.47
+  },
+  {
+   "symbol": "Brent",
+   "price": "91,63",
+   "change_pct": -1.41
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "ABD istihdamının 6 bin azalmasıyla 3.630 dipten yaklaşık 165 dolar toparlanıp 3.797 civarında kapandı; üst üste ikinci haftalık kazanç. Şimdi ~3.786 Fibonacci bölgesinde. Sıradaki risk: Fed, Çar 22:00 TSİ."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Altı günlük düşüş serisini bitirdi; Nisan 2025'ten bu yana en düşük olan 1,0789'dan 1,0846'ya döndü. 1,0832 pivotunun üzerinde. Riskler: Fed Çar, ABD TÜFE Per 16:30 TSİ."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Yükseliş eğilimli",
+   "timeframe": "Günlük",
+   "resistance": [
+    "3.800",
+    "3.870",
+    "3.955 (50 günlük SMA)"
+   ],
+   "support": [
+    "3.740–3.786",
+    "3.700",
+    "3.600–3.630"
+   ],
+   "indicators": "Kasım düşüşünün %38,2 Fibonacci düzeltmesi (~3.786) test ediliyor · MACD negatif ama daralıyor · 50 günlük SMA'nın altında",
+   "note": "Cuma'nın 3.630'dan sert dönüşü uzun bir alt fitil bıraktı; fiyat 3.786–3.800 düzeltme bölgesinde, büyük zaman dilimlerinde Kasım düşüş trendi sürüyor."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,0860",
+    "1,0900",
+    "1,0973 (20 günlük HO)"
+   ],
+   "support": [
+    "1,0803",
+    "1,0789"
+   ],
+   "indicators": "RSI(14) aşırı satıma yakın (Per ≈25) · 20/50/100 günlük HO'ların altında (≈1,0973 / 1,1119 / 1,1260)",
+   "note": "Altı seanslık kayıp serisi 1,0789'dan gelen tepkiyle bitti; 20 günlük ortalamanın altında alçalan tepeler dizisi korunuyor."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,3013–1,3028",
+    "1,3130 (20 günlük HO)"
+   ],
+   "support": [
+    "1,2934",
+    "1,2919",
+    "1,2900"
+   ],
+   "indicators": "RSI(14) ≈ 29 (Per) · 20/50/100 günlük HO'ların altında (≈1,3130 / 1,3233 / 1,3303)",
+   "note": "İstihdam verisi sonrası kısa süre 1,30'u geri aldı ama 1,2988 ile yeniden altında kapandı; Cuma'nın 1,2919 dibi son salınım dibi."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "50.000–51.931",
+    "53.615",
+    "57.000"
+   ],
+   "support": [
+    "41.690",
+    "40.000"
+   ],
+   "indicators": "Günlük RSI ≈ 14 (Kasım 2018'den bu yana en düşük) · 50 günlük HO ≈ 68 bin, 200 günlük ≈ 73 bin · MACD sinyalin altında",
+   "note": "Teslimiyet görünümlü kırılımla 50.000 aşağı geçildi ve Ocak 2024'ten bu yana en düşük olan ~41.700 görüldü; grafikte sıradaki destek 40.000."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "EURUSD",
+   "s1": "1,0803",
+   "pivot": "1,0832",
+   "r1": "1,0874",
+   "bias": "above"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1,2934",
+   "pivot": "1,2973",
+   "r1": "1,3028",
+   "bias": "above"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "40.006",
+   "pivot": "46.810",
+   "r1": "51.931",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TSİ",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "İSTİHDAM",
+   "text": "ABD'de tarım dışı istihdam Kasım'da 90 bin artış beklentisine karşın 6 bin azaldı; işsizlik %4,0'a indi, saatlik ücret artışı %0,2'ye yavaşladı."
+  },
+  {
+   "tag": "FED",
+   "text": "Zayıf veriye rağmen vadeli piyasalar Çarşamba günü 25 baz puanlık Fed artırımına hâlâ ~%95 olasılık veriyor; 10 yıllık faiz ~%5,0'e geriledi."
+  },
+  {
+   "tag": "HİSSE",
+   "text": "S&P 500 %1,47 düşüşle 7.297'ye, Nasdaq %2,4 geriledi; Nvidia yeni bir bildirim gecikmesiyle %7,8 değer kaybetti, OpenAI gelirlerinin yatay seyrettiği haberi baskı yaptı."
+  },
+  {
+   "tag": "PETROL",
+   "text": "Brent rekor ABD üretimi ve stok artışıyla %1,4 düşüşle 91,63 dolardan kapandı, ancak haftayı yine de yaklaşık %1,6 primle tamamladı."
+  },
+  {
+   "tag": "YEN",
+   "text": "USD/JPY müdahale eşiği sayılan 160'ın üzerinde kaldı; Tokyo ile ABD Hazinesi yakın koordinasyon sözü verdi, müdahale teyit edilmedi."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "02:25 TSİ · 24 saat (CoinGecko)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "44.878",
+    "change_pct": -15.3
+   },
+   {
+    "symbol": "ETH",
+    "price": "1.405",
+    "change_pct": -13.3
+   },
+   {
+    "symbol": "SOL",
+    "price": "57,08",
+    "change_pct": -17.4
+   },
+   {
+    "symbol": "XRP",
+    "price": "0,7075",
+    "change_pct": -17.3
+   },
+   {
+    "symbol": "BNB",
+    "price": "427,18",
+    "change_pct": -17.9
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0,0467",
+    "change_pct": -17.3
+   }
+  ],
+  "news": [
+   {
+    "tag": "TASFİYE",
+    "text": "Son 24 saatte yaklaşık 3,6 milyar dolarlık pozisyon zorla kapatıldı, bunun ~%87'si uzun pozisyon; tek saatte 2,4 milyar dolar. Bitcoin Coinbase'de ~41.700 dolara indi."
+   },
+   {
+    "tag": "KUANTUM",
+    "text": "ABD hükümetinin kuantuma dayanıklı şifrelemeye geçişi hızlandırma çağrısı moralleri bozmaya devam ediyor; önde gelen Bitcoin geliştiricileri Ocak sonuna kadar öneri hazırlamayı hedefliyor."
+   },
+   {
+    "tag": "ETF",
+    "text": "ABD spot Bitcoin ETF'lerinden Perşembe günü IBIT öncülüğünde ~716 milyon dolar çıktı, Ether ETF'leri 155 milyon kaybetti; Glassnode rekor 4 milyar dolarlık gerçekleşmiş zarar kaydetti."
+   },
+   {
+    "tag": "METAPLANET",
+    "text": "Japon Metaplanet, ~44 bin BTC'lik varlığının yaklaşık %15'ini satabilmesine izin veren karar aldı ve 100 bin BTC'lik yıl sonu hedefinden vazgeçti."
+   },
+   {
+    "tag": "ALTCOIN",
+    "text": "BNB, SOL, XRP ve DOGE bir günde %17–18 civarı düştü; ilk 100'de en sert kayıp ~%30 ile Mantle'da, Zcash ise yatay kaldı."
+   },
+   {
+    "tag": "PİYASA",
+    "text": "Toplam kripto piyasa değeri 24 saatte ~%15,6 azalarak yaklaşık 1,69 trilyon dolara indi; vadeli açık pozisyonlar ~%12 geriledi."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Sal 8 Ara 02:50",
+   "tag": "JPY",
+   "event": "Japonya 3. çeyrek GSYH (revize)",
+   "note": "USD/JPY 160 üzerindeyken yen için önemli.",
+   "impact": "medium"
+  },
+  {
+   "when": "Sal 8 Ara 06:30",
+   "tag": "AUD",
+   "event": "RBA faiz kararı",
+   "note": "Ardından Başkan Bullock'un açıklamaları.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 9 Ara 04:00",
+   "tag": "NZD",
+   "event": "RBNZ faiz kararı",
+   "note": "Çarşamba'nın üç merkez bankası kararından ilki.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 9 Ara 17:45",
+   "tag": "CAD",
+   "event": "Kanada Merkez Bankası faiz kararı",
+   "note": "Ardından Başkan Macklem konuşacak.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 9 Ara 22:00",
+   "tag": "USD",
+   "event": "Fed faiz kararı ve projeksiyonlar",
+   "note": "25 bp artırım ~%95 fiyatlı; Başkan Warsh'ın basın toplantısı ve 2027 nokta grafiği kritik.",
+   "impact": "high"
+  },
+  {
+   "when": "Çar 9 Ara",
+   "tag": "BİLANÇO",
+   "event": "Broadcom, Adobe bilançoları",
+   "note": "Haftanın teknoloji satışlarının ardından yapay zekâ göstergesi.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 10 Ara 11:30",
+   "tag": "CHF",
+   "event": "SNB faiz kararı",
+   "note": "Ardından Başkan Schlegel'in basın toplantısı.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 10 Ara 14:00",
+   "tag": "TCMB",
+   "event": "PPK faiz kararı",
+   "note": "AA Finans anketinde 20 ekonomistten 19'u faizin %36'da sabit kalmasını bekliyor.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 10 Ara 16:30",
+   "tag": "USD",
+   "event": "ABD TÜFE (Kasım)",
+   "note": "Beklenti yıllık %3,7; çekirdek %2,9.",
+   "impact": "high"
+  },
+  {
+   "when": "Cum 11 Ara 10:00",
+   "tag": "GBP",
+   "event": "İngiltere GSYH (Ekim)",
+   "note": "Aynı gün ABD hükümeti finansman süresi doluyor.",
+   "impact": "medium"
+  }
+ ],
+ "turkey": {
+  "snapshot_time": "4 Ara 18:30 · Cuma kapanışı (Borsa İstanbul hafta sonu kapalı)",
+  "summary": "Borsa İstanbul haftanın son işlem gününü %0,31 artışla 10.922 puandan kapattı; teknoloji ve sanayi hisseleri öne çıkarken bankacılık endeksi %2,07 geriledi. Kasım'da TÜFE aylık %1,11, yıllık %30,08 ile beklentilere paralel geldi. Gözler 10 Aralık'taki PPK toplantısında; ekonomistlerin büyük çoğunluğu politika faizinin %36'da sabit kalmasını bekliyor.",
+  "snapshot": [
+   {
+    "symbol": "USD/TRY",
+    "price": "50,99",
+    "change_pct": 0.25
+   },
+   {
+    "symbol": "EUR/TRY",
+    "price": "55,28",
+    "change_pct": 0.25
+   },
+   {
+    "symbol": "BIST 100",
+    "price": "10.922,46",
+    "change_pct": 0.31
+   },
+   {
+    "symbol": "BIST BANKA",
+    "price": "14.356,78",
+    "change_pct": -2.07
+   },
+   {
+    "symbol": "GRAM ALTIN",
+    "price": "6.104,80 ₺",
+    "change_pct": -0.29
+   }
+  ],
+  "news": [
+   {
+    "tag": "ENFLASYON",
+    "text": "TÜİK verisine göre Kasım'da tüketici fiyatları aylık %1,11, yıllık %30,08 arttı; sonuç piyasa beklentileriyle uyumlu geldi."
+   },
+   {
+    "tag": "TCMB",
+    "text": "Başkan Karahan Londra'daki temaslarında dezenflasyonun sürdüğü mesajını verdi; PPK 10 Aralık'ta yılın son faiz kararını açıklayacak."
+   },
+   {
+    "tag": "REZERV",
+    "text": "TCMB rezervleri yaklaşık iki buçuk yılın en düşük seviyesine geriledi."
+   },
+   {
+    "tag": "BANKA",
+    "text": "Fitch, Türk bankalarının yüksek refinansman riskiyle karşı karşıya olduğuna dikkat çekti; BIST Banka endeksi Cuma günü %2,07 düştü."
+   },
+   {
+    "tag": "BÜTÇE",
+    "text": "2027 yılı merkezi yönetim bütçesi Plan ve Bütçe Komisyonu'ndan geçerek Genel Kurul aşamasına ilerledi."
+   },
+   {
+    "tag": "PMI",
+    "text": "İmalat PMI Kasım'da 46,8'e inerek son yedi ayın en düşük seviyesini gördü; sanayide daralma derinleşti."
+   }
+  ],
+  "upcoming": [
+   {
+    "when": "Per 10 Ara 14:00",
+    "tag": "TCMB",
+    "event": "PPK faiz kararı",
+    "note": "Beklenti: %36'da sabit (AA Finans anketi, 19/20). Ekim'de 100 bp indirim yapılmıştı.",
+    "impact": "high"
+   },
+   {
+    "when": "7–11 Ara",
+    "tag": "TÜİK",
+    "event": "Sanayi üretimi (Ekim)",
+    "note": "Zayıf PMI sonrası üretim ivmesi izlenecek.",
+    "impact": "medium"
+   },
+   {
+    "when": "7–11 Ara",
+    "tag": "TCMB",
+    "event": "Ödemeler dengesi – cari işlemler (Ekim)",
+    "note": "Rezervlerdeki düşüş nedeniyle dış finansman görünümü önemli.",
+    "impact": "medium"
+   },
+   {
+    "when": "7–11 Ara",
+    "tag": "TÜİK",
+    "event": "Perakende satış hacmi (Ekim)",
+    "note": "İç talep göstergesi.",
+    "impact": "low"
+   },
+   {
+    "when": "7–11 Ara",
+    "tag": "TCMB",
+    "event": "Piyasa Katılımcıları Anketi (Aralık)",
+    "note": "Yıl sonu enflasyon ve faiz beklentileri.",
+    "impact": "medium"
+   },
+   {
+    "when": "7–11 Ara",
+    "tag": "HAZİNE",
+    "event": "Hazine nakit dengesi (Kasım)",
+    "note": "Bütçe performansına dair ilk sinyal.",
+    "impact": "low"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Yahoo Finance – Stock market today, Fri 4 Dec: AI sell-off, jobs report",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
+  {
+   "title": "Kitco – Gold flirts with $3,800; weekly survey",
+   "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+  },
+  {
+   "title": "Trading Economics – Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "title": "Trading Economics – EUR/USD",
+   "url": "https://tradingeconomics.com/euro-area/currency"
+  },
+  {
+   "title": "TMGM – Euro snaps six-day losing streak after NFP",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-snaps-six-day-losing-streak-as-us-nonfarm-payrolls-unexpectedly-fall-202612041503"
+  },
+  {
+   "title": "Pound Sterling Live – GBP/USD data",
+   "url": "https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPUSD-exchange-rate"
+  },
+  {
+   "title": "Pound Sterling Live – A week dominated by central banks",
+   "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
+  },
+  {
+   "title": "Oil settles lower as US supply swells (Dec 4)",
+   "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/"
+  },
+  {
+   "title": "RoboForex – Gold weekly forecast 7–11 Dec",
+   "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/"
+  },
+  {
+   "title": "Newsquawk – Weekly economic release 7–11 Dec",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+  },
+  {
+   "title": "CryptoTicker – Crypto crash: biggest losers, $3.6B liquidated",
+   "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/"
+  },
+  {
+   "title": "CoinGlass – Bitcoin price & history",
+   "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026"
+  },
+  {
+   "title": "The Block – Bitcoin ETFs shed $716M",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+  },
+  {
+   "title": "Bloomberg HT – Piyasalarda günün özeti (4 Aralık 2026)",
+   "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673"
+  },
+  {
+   "title": "CNBC-e – Borsa günü yükselişle tamamladı (4 Aralık 2026)",
+   "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-tamamladi-4-aralik-2026-h43286"
+  },
+  {
+   "title": "AA Finans anketi – TCMB'den 10 Aralık'ta sabit faiz beklentisi",
+   "url": "https://www.sondakika.com/ekonomi/haber-aa-finans-anketine-gore-tcmb-nin-10-aralik-ta-faiz-20491854/"
+  }
+ ],
+ "generated_at": "2026-12-05 07:15 TSİ"
+}

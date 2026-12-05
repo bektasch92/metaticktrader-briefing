@@ -1,367 +1,360 @@
 {
- "date": "2026-12-04",
- "date_label": "Fri 4 Dec",
+ "date": "2026-12-05",
+ "date_label": "Sat 5 Dec",
  "headline1": "Market mood:",
- "headline2": "Dollar bid, crypto rattled.",
- "lede": "The dollar index is holding above 105 with a Fed rate hike next week fully priced, keeping EUR/USD pinned near 1.08. Bitcoin's slide to a two-year low on quantum-security worries pushed some money into gold, which is now handing back part of Thursday's jump ahead of US payrolls.",
- "snapshot_time": "07:20 TRT (FX: Thu close; US500: Thu close)",
+ "headline2": "Crypto rout, gold firm.",
+ "lede": "Bitcoin's slide turned into a liquidation cascade overnight, touching about $41,700 as roughly $3.6 billion of leveraged bets were wiped out in thin weekend trade. On Friday a surprise drop in US payrolls pulled yields and the dollar lower, lifting gold about 1.7% while AI-led tech selling dragged the S&P 500 down 1.5%.",
+ "snapshot_time": "Fri 4 Dec close (FX, gold & stocks shut for the weekend)",
  "snapshot": [
   {
    "symbol": "XAUUSD",
-   "price": "3,696.3",
-   "change_pct": -1.01
+   "price": "3,797.0",
+   "change_pct": 1.69
   },
   {
    "symbol": "EURUSD",
-   "price": "1.0819",
-   "change_pct": -0.18
+   "price": "1.0846",
+   "change_pct": 0.26
   },
   {
    "symbol": "GBPUSD",
-   "price": "1.2972",
-   "change_pct": -0.31
+   "price": "1.2988",
+   "change_pct": 0.13
   },
   {
    "symbol": "US500",
-   "price": "7,405.98",
-   "change_pct": 0.06
+   "price": "7,297.07",
+   "change_pct": -1.47
   },
   {
    "symbol": "Brent",
-   "price": "92.16",
-   "change_pct": -0.84
+   "price": "91.63",
+   "change_pct": -1.41
   }
  ],
  "focus": [
   {
    "symbol": "XAUUSD",
-   "text": "Rose about 2% Thursday as Bitcoin's slump drew haven buying, but slips about 1% in Asia toward $3,696 with the dollar above 105. Key risk: US payrolls at 16:30 TRT."
+   "text": "Reversed about $165 off a $3,630 low after payrolls fell 6K, ending near $3,797 for a second weekly gain. Now testing the ~3,786 Fib zone. Next risk: Fed, Wed 22:00 TRT."
   },
   {
    "symbol": "EURUSD",
-   "text": "Six-session slide to around 1.0800, lowest since April 2025, on Fed-hike pricing and 10-year yields above 5%. Below its 1.0822 pivot. Key risk: US payrolls at 16:30 TRT."
+   "text": "Ended a six-day slide, bouncing from 1.0789 (lowest since April 2025) to about 1.0846 as US yields eased. Above its 1.0832 pivot. Next risks: Fed Wed, US CPI Thu 16:30 TRT."
   }
  ],
  "technicals": [
   {
    "symbol": "XAUUSD",
-   "trend": "Bearish bias",
+   "trend": "Bullish bias",
    "timeframe": "Daily",
    "resistance": [
-    "3,760–3,785",
-    "3,860–3,890"
+    "3,800",
+    "3,870",
+    "3,955 (50-day SMA)"
    ],
    "support": [
-    "3,679–3,694",
-    "3,583–3,600",
-    "3,500"
+    "3,740–3,786",
+    "3,700",
+    "3,600–3,630"
    ],
-   "indicators": "Below 100-week MA · back above 50% Fib of the 2022 rally (~3,608) · 1h RSI ≈ 60",
-   "note": "Rebound from the ~3,500 low stalled at the 3,760–3,785 resistance zone; price is back inside a 3,680–3,765 range."
+   "indicators": "Testing 38.2% Fib of the Nov decline (~3,786) · MACD negative but narrowing · below 50-day SMA",
+   "note": "Friday's sharp reversal from 3,630 left a long lower wick; price now sits in the 3,786–3,800 retracement zone while the November downtrend is intact on higher timeframes."
   },
   {
    "symbol": "EURUSD",
    "trend": "Bearish",
    "timeframe": "Daily",
    "resistance": [
-    "1.0844",
+    "1.0860",
     "1.0900",
-    "1.0973"
+    "1.0973 (20-day MA)"
    ],
    "support": [
-    "1.0800–1.0805"
+    "1.0803",
+    "1.0789"
    ],
-   "indicators": "RSI(14) ≈ 25 (oversold) · below 20/50/100-day MAs (1.0973 / 1.1119 / 1.1260)",
-   "note": "Lower highs and lower lows through six sessions; price is pressing the 1.0800 round number at April 2025 lows."
+   "indicators": "RSI(14) near oversold (≈25 on Thu) · below 20/50/100-day MAs (≈1.0973 / 1.1119 / 1.1260)",
+   "note": "A six-session losing run ended with a bounce from 1.0789; the sequence of lower highs below the 20-day MA is still in place."
   },
   {
    "symbol": "GBPUSD",
    "trend": "Bearish",
    "timeframe": "Daily",
    "resistance": [
-    "1.3018",
-    "1.3130"
+    "1.3013–1.3028",
+    "1.3130 (20-day MA)"
    ],
    "support": [
-    "1.2950",
+    "1.2934",
+    "1.2919",
     "1.2900"
    ],
-   "indicators": "RSI(14) ≈ 29 · below 20/50/100-day MAs (1.3130 / 1.3233 / 1.3303)",
-   "note": "Broke below 1.30 for the first time in more than 20 months; the 1.30 handle now sits overhead."
+   "indicators": "RSI(14) ≈ 29 on Thu · below 20/50/100-day MAs (≈1.3130 / 1.3233 / 1.3303)",
+   "note": "Briefly regained 1.30 after payrolls but settled back below it at 1.2988; Friday's 1.2919 low is the latest swing low."
   },
   {
    "symbol": "BTCUSDT",
    "trend": "Bearish",
    "timeframe": "Daily",
    "resistance": [
-    "57,000",
-    "61,412",
-    "64,441"
+    "50,000–51,931",
+    "53,615",
+    "57,000"
    ],
    "support": [
-    "52,568",
-    "50,000",
-    "49,112"
+    "41,690",
+    "40,000"
    ],
-   "indicators": "Daily RSI ≈ 27 (oversold) · far below 200-day SMA (~71,185) · 50/200-day MAs near a death cross",
-   "note": "Broke the 25 Nov low near 55,100 and printed ~50,800, lowest since Sept 2024; eight straight weekly losses."
+   "indicators": "Daily RSI ≈ 14 (lowest since Nov 2018) · 50-day MA ≈ 68K, 200-day ≈ 73K · MACD below signal",
+   "note": "Capitulation-style breakdown through 50,000 to about 41,700, the lowest since January 2024; 40,000 is the next charted support."
   }
  ],
  "levels": [
   {
    "symbol": "EURUSD",
-   "s1": "1.0800",
-   "pivot": "1.0822",
-   "r1": "1.0837",
+   "s1": "1.0803",
+   "pivot": "1.0832",
+   "r1": "1.0874",
+   "bias": "above"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2934",
+   "pivot": "1.2973",
+   "r1": "1.3028",
+   "bias": "above"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "40,006",
+   "pivot": "46,810",
+   "r1": "51,931",
    "bias": "below"
   }
  ],
- "strength": [
-  {
-   "ccy": "JPY",
-   "value": 0.37
-  },
-  {
-   "ccy": "CHF",
-   "value": 0.16
-  },
-  {
-   "ccy": "USD",
-   "value": 0.1
-  },
-  {
-   "ccy": "EUR",
-   "value": -0.08
-  },
-  {
-   "ccy": "GBP",
-   "value": -0.21
-  },
-  {
-   "ccy": "AUD",
-   "value": -0.35
-  }
- ],
+ "strength": [],
  "tz": "TRT",
- "calendar": [
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "Nonfarm payrolls (Nov) – exp ~90K, prev 165K",
-   "impact": "high"
-  },
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "Unemployment rate (Nov) – exp 4.1%, prev 4.1%",
-   "impact": "high"
-  },
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "Average hourly earnings m/m – exp 0.3%, prev 0.4%",
-   "impact": "medium"
-  }
- ],
+ "calendar": [],
  "news": [
   {
+   "tag": "JOBS",
+   "text": "US payrolls shrank by 6K in November against forecasts for a 90K gain; unemployment dipped to 4.0% as participation fell and wage growth slowed to 0.2%."
+  },
+  {
    "tag": "FED",
-   "text": "A quarter-point Fed hike next Wednesday is fully priced; the dollar index sits at a 21-month high and the US 10-year yield near 5.08%."
-  },
-  {
-   "tag": "DATA",
-   "text": "US jobless claims dropped to 181K, lowest since 1969, and ISM services rose to 55.8, though its employment gauge slipped into contraction."
-  },
-  {
-   "tag": "OIL",
-   "text": "Brent settled 2.5% lower at $92.94 as record US output of 14.09 mb/d and a crude stock build outweighed Hormuz tanker incidents."
+   "text": "Despite the soft jobs data, futures still put roughly 95% odds on a quarter-point Fed hike on Wednesday; the 10-year yield eased to about 5.0%."
   },
   {
    "tag": "STOCKS",
-   "text": "S&P 500 edged up 0.06% to 7,405.98 and Nasdaq gained 0.3%; cybersecurity names jumped on the NSA encryption warning while crypto-linked shares fell."
+   "text": "S&P 500 lost 1.47% to 7,297 and Nasdaq 2.4% as Nvidia sank 7.8% on another filing delay and a report showed OpenAI revenue stalling."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent settled 1.4% lower at $91.63 on record US output and a crude build, though it still ended the week about 1.6% higher."
   },
   {
    "tag": "JPY",
-   "text": "USD/JPY touched 161.48, a four-month high, keeping Tokyo intervention risk in focus around talks between Japan's finance minister and the US Treasury."
+   "text": "USD/JPY held above 160, a level seen as an intervention trigger; Tokyo and the US Treasury pledged close coordination, but no action was confirmed."
   }
  ],
  "crypto": {
-  "snapshot_time": "07:15 TRT · 24h (CoinMarketCap)",
+  "snapshot_time": "02:25 TRT · 24h (CoinGecko)",
   "snapshot": [
    {
     "symbol": "BTC",
-    "price": "53,739",
-    "change_pct": -9.36
+    "price": "44,878",
+    "change_pct": -15.3
    },
    {
     "symbol": "ETH",
-    "price": "1,639",
-    "change_pct": -1.34
+    "price": "1,405",
+    "change_pct": -13.3
    },
    {
     "symbol": "SOL",
-    "price": "69.62",
-    "change_pct": -2.68
+    "price": "57.08",
+    "change_pct": -17.4
    },
    {
     "symbol": "XRP",
-    "price": "0.8665",
-    "change_pct": -7.16
+    "price": "0.7075",
+    "change_pct": -17.3
    },
    {
     "symbol": "BNB",
-    "price": "522.59",
-    "change_pct": -6.99
+    "price": "427.18",
+    "change_pct": -17.9
    },
    {
-    "symbol": "ZEC",
-    "price": "942.96",
-    "change_pct": 21.38
+    "symbol": "DOGE",
+    "price": "0.0467",
+    "change_pct": -17.3
    }
   ],
   "news": [
    {
+    "tag": "LIQUIDATIONS",
+    "text": "About $3.6B of crypto positions were force-closed in 24 hours, nearly 87% longs, with $2.4B in a single hour; Bitcoin briefly hit ~$41,700 on Coinbase."
+   },
+   {
     "tag": "QUANTUM",
-    "text": "An NSA call to speed up post-quantum cryptography sparked a sell-off that took BTC near $50,800; US agencies said there is no immediate threat."
+    "text": "A US government call to speed up the move to quantum-safe encryption keeps weighing on sentiment; leading Bitcoin developers aim to draft proposals by end-January."
    },
    {
     "tag": "ETF",
-    "text": "US spot Bitcoin ETFs lost about $6.2bn in November, their worst month on record; a $190m inflow on 2 Dec broke a 10-session outflow run."
+    "text": "US spot Bitcoin ETFs saw about $716M of outflows on Thursday, led by IBIT, and Ether ETFs lost $155M; Glassnode logged a record $4B of realized losses."
    },
    {
-    "tag": "LIQUIDATIONS",
-    "text": "Roughly $810m of leveraged positions were wiped out in 24 hours, and the Fear & Greed index sank to single digits."
+    "tag": "METAPLANET",
+    "text": "Japan's Metaplanet now allows itself to sell up to roughly 15% of its ~44,000 BTC and dropped its 100,000 BTC year-end goal."
    },
    {
     "tag": "ALTCOINS",
-    "text": "Quantum-resistant plays outperformed: ZEC rallied over 20% on a new signature scheme, while QRL and STRK also surged."
+    "text": "BNB, SOL, XRP and DOGE all fell about 17–18% in a day; Mantle led top-100 losses near 30%, while Zcash was little changed."
    },
    {
-    "tag": "UPGRADES",
-    "text": "Bitcoin Core developers plan a quantum-resistant signature proposal by end-January 2027; Solana targets mainnet protection by end-March."
-   },
-   {
-    "tag": "TRUMP MEDIA",
-    "text": "Trump Media pledged part of its bitcoin holdings to secure a $450m emergency loan package, letting the lender use the coins freely."
+    "tag": "MARKET",
+    "text": "Total crypto market value fell about 15.6% in 24 hours to around $1.69 trillion, with futures open interest down roughly 12%."
    }
   ]
  },
  "upcoming": [
   {
-   "when": "Fri 4 Dec 16:30",
-   "tag": "USD",
-   "event": "US jobs report (Nov)",
-   "note": "NFP exp ~90K vs 165K prior; unemployment seen at 4.1%",
-   "impact": "high"
+   "when": "Tue 8 Dec 02:50",
+   "tag": "JPY",
+   "event": "Japan Q3 GDP (revised)",
+   "note": "Second estimate; matters for the yen with USD/JPY above 160.",
+   "impact": "medium"
   },
   {
-   "when": "Sun 6 Dec",
-   "tag": "CRYPTO",
-   "event": "GRAM token unlock",
-   "note": "About 1.19% of circulating supply (~$34m)",
-   "impact": "low"
+   "when": "Tue 8 Dec 06:30",
+   "tag": "AUD",
+   "event": "RBA rate decision",
+   "note": "Followed by Governor Bullock's comments.",
+   "impact": "medium"
   },
   {
-   "when": "Tue 8 Dec 16:30",
-   "tag": "USD",
-   "event": "Trade balance (Oct) & Q3 productivity (rev.)",
-   "note": "Second-tier data on day one of the FOMC meeting",
-   "impact": "low"
+   "when": "Wed 9 Dec 04:00",
+   "tag": "NZD",
+   "event": "RBNZ rate decision",
+   "note": "First of three central-bank decisions on Wednesday.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 17:45",
+   "tag": "CAD",
+   "event": "Bank of Canada rate decision",
+   "note": "Governor Macklem speaks afterwards.",
+   "impact": "medium"
   },
   {
    "when": "Wed 9 Dec 22:00",
-   "tag": "FED",
-   "event": "FOMC rate decision + projections",
-   "note": "25bp hike to 4.00–4.25% priced; press conference 22:30",
+   "tag": "USD",
+   "event": "FOMC rate decision & projections",
+   "note": "25 bp hike ~95% priced; Chair Warsh's press conference and the 2027 dot plot are key.",
    "impact": "high"
   },
   {
-   "when": "Thu 10 Dec",
+   "when": "Wed 9 Dec",
+   "tag": "EARNINGS",
+   "event": "Broadcom, Adobe results",
+   "note": "AI bellwether after this week's tech sell-off.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 11:30",
    "tag": "CHF",
-   "event": "SNB policy decision",
-   "note": "Last SNB meeting of the year",
+   "event": "SNB rate decision",
+   "note": "Chairman Schlegel press conference follows.",
    "impact": "medium"
   },
   {
    "when": "Thu 10 Dec 14:00",
    "tag": "TRY",
-   "event": "CBRT (TCMB) rate decision",
-   "note": "Policy rate 36% after a 100bp cut last time",
-   "impact": "high"
+   "event": "CBRT rate decision",
+   "note": "19 of 20 economists in an AA Finans poll expect a hold at 36%.",
+   "impact": "medium"
   },
   {
    "when": "Thu 10 Dec 16:30",
    "tag": "USD",
    "event": "US CPI (Nov)",
-   "note": "Arrives the morning after the Fed decision",
+   "note": "Exp 3.7% y/y; core 2.9%.",
    "impact": "high"
+  },
+  {
+   "when": "Fri 11 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK GDP (Oct)",
+   "note": "Also US government funding deadline the same day.",
+   "impact": "medium"
   }
  ],
  "sources": [
   {
-   "title": "Trading Economics – Gold, silver & Brent (4 Dec)",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   "title": "Yahoo Finance – Stock market today, Fri 4 Dec: AI sell-off, jobs report",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
   },
   {
-   "title": "Trading Economics – EUR/USD and major FX (3 Dec)",
+   "title": "Kitco – Gold flirts with $3,800; weekly survey",
+   "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+  },
+  {
+   "title": "Trading Economics – Gold",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "title": "Trading Economics – EUR/USD",
    "url": "https://tradingeconomics.com/euro-area/currency"
   },
   {
-   "title": "Saxo – Asia Market Quick Take, 4 Dec 2026",
-   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026"
+   "title": "TMGM – Euro snaps six-day losing streak after NFP",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-snaps-six-day-losing-streak-as-us-nonfarm-payrolls-unexpectedly-fall-202612041503"
   },
   {
-   "title": "Forex Day Open Briefing – Dollar holds above 105 (4 Dec)",
-   "url": "https://thelibraryestate.com/forex-day-open-briefing-dollar-holds-above-105-ahead-of-us-payrolls-test-dec-4-2026/"
+   "title": "Pound Sterling Live – GBP/USD data",
+   "url": "https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPUSD-exchange-rate"
   },
   {
-   "title": "Capital Street FX – Daily forex report, 3 Dec 2026",
-   "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/"
+   "title": "Pound Sterling Live – A week dominated by central banks",
+   "url": "https://www.poundsterlinglive.com/gbp-live-today/24000-a-week-dominated-by-central-banks-looms-for-fx"
   },
   {
-   "title": "ActionForex – EUR/USD pivot points",
-   "url": "https://www.actionforex.com/markets/pivot-points/eurusd/"
+   "title": "Oil settles lower as US supply swells (Dec 4)",
+   "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/"
   },
   {
-   "title": "FinScans – EUR/USD hits April 2025 lows ahead of NFP",
-   "url": "https://finscans.com/news/2026/12/04/eurusd-hits-april-2025-lows-as-usd-strength-persists-ahead"
+   "title": "RoboForex – Gold weekly forecast 7–11 Dec",
+   "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/"
   },
   {
-   "title": "Mitrade – Gold tops $3,765 on weak services hiring",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tops-3765-weak-services-hiring"
+   "title": "Newsquawk – Weekly economic release 7–11 Dec",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
   },
   {
-   "title": "investingLive – Gold chart of the day",
-   "url": "https://investinglive.com/technical-analysis/gold-chart-of-the-day-buyers-are-struggling-to-turn-a-bounce-into-a-comeback/"
+   "title": "CryptoTicker – Crypto crash: biggest losers, $3.6B liquidated",
+   "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/"
   },
   {
-   "title": "Nation Thailand – Brent falls 2.5% as US output hits record",
-   "url": "https://www.nationthailand.com/news/world/40074244"
+   "title": "CoinGlass – Bitcoin price & history",
+   "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026"
   },
   {
-   "title": "Admirals – NFP preview, 4 Dec 2026",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
+   "title": "The Block – Bitcoin ETFs shed $716M",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
   },
   {
-   "title": "IG – Bitcoin crashes 10% on quantum fears and ETF outflows",
-   "url": "https://www.ig.com/uk/news-and-trade-ideas/bitcoin-price-crashes-10-as-quantum-computing-fears-and-etf-outflows-hit-crypto-261203"
+   "title": "Yahoo Finance – Quantum fears, Metaplanet sale plan",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-50k-hits-over-113334883.html"
   },
   {
-   "title": "Admirals – Bitcoin today, 3 Dec 2026",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-today-3-december-2026-nsa-encryption-warning"
+   "title": "Crypto Daily – BTC technical levels",
+   "url": "https://cryptodaily.co.uk/2026/12/bitcoin-price-pullback-likely-to-trigger-bearish-breakdown-after-34-monthly-drop"
   },
   {
-   "title": "KuCoin – Crypto daily market report, 4 Dec 2026",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
-  },
-  {
-   "title": "CoinMarketCap – Crypto prices",
-   "url": "https://coinmarketcap.com/"
-  },
-  {
-   "title": "Jorgai – US economic calendar, 7–11 Dec 2026",
-   "url": "https://jorgai.com/blog/stock-market-week-december-7-2026"
+   "title": "Crypto Briefing – Bitcoin daily RSI lowest since 2018",
+   "url": "https://cryptobriefing.com/bitcoin-daily-rsi-lowest-since-2018/"
   }
  ],
- "generated_at": "2026-12-04 07:20 TRT"
+ "generated_at": "2026-12-05 07:15 TRT"
 }
