@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-07",
+ "date_label": "Mon 7 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar firm, crypto bounces.",
+ "lede": "The dollar holds near its highest levels of the year as traders brace for a widely expected Fed hike on Wednesday, with the yen still beyond 160 and gold steady just under $3,800. Bitcoin has clawed back above $46,000 after last week's slide, while US stock futures ease on renewed AI-sector nerves.",
+ "snapshot_time": "04:30 TRT (early Asia) · US500 = Friday close",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,788",
+   "change_pct": -0.2
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0821",
+   "change_pct": -0.12
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2984",
+   "change_pct": -0.03
+  },
+  {
+   "symbol": "US500",
+   "price": "7,297.07",
+   "change_pct": -1.47
+  },
+  {
+   "symbol": "Brent",
+   "price": "91.95",
+   "change_pct": 0.3
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Holding near 3,788 after Friday's rebound from 3,630; capped so far around the 3,786–3,811 retracement zone. No confirmed pivot today. Main risk: Fed Wed 22:00 TRT."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Eased to 1.0821, just below today's 1.0832 pivot, after Friday's dip under 1.08. Today: German factory orders 10:00, euro-area GDP 13:00 TRT; Fed Wednesday."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bullish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,786–3,811",
+    "3,860–3,890",
+    "3,943–3,973"
+   ],
+   "support": [
+    "3,700",
+    "3,630–3,640",
+    "3,565–3,582"
+   ],
+   "indicators": "Testing 38.2% Fib of the Nov decline (~3,786) · has not settled above its 20-day MA since 9 Nov · hourly RSI ≈ 62",
+   "note": "Friday's swing from 3,630 left a higher low on intraday charts, but price is pressing into the first retracement band while the November downtrend is intact on the daily chart."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0860",
+    "1.0900",
+    "1.0973 (20-day MA)"
+   ],
+   "support": [
+    "1.0790–1.0800",
+    "1.0750"
+   ],
+   "indicators": "RSI(14) ≈ 28 (oversold) · below 20/50/100-day MAs",
+   "note": "Friday's 1.0790 low is the lowest since April 2025; the bounce stalled below 1.0860, leaving the series of lower highs under the 20-day MA unbroken."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.3012–1.3028",
+    "1.3130 (20-day MA)"
+   ],
+   "support": [
+    "1.2934",
+    "1.2918",
+    "1.2900"
+   ],
+   "indicators": "RSI(14) ≈ 29 late last week · below 20/50/100-day MAs",
+   "note": "Cable trades just above its 1.2973 pivot but below 1.30, with Friday's 1.2918 low the latest 20-month trough."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "47,500–48,500",
+    "50,000",
+    "53,000"
+   ],
+   "support": [
+    "44,000–45,000",
+    "42,000",
+    "40,800"
+   ],
+   "indicators": "Daily RSI ≈ 15 (deeply oversold) · below 10/20/50/200-day MAs (20-day ≈ 57,700) · weekly close ≈ 46,430",
+   "note": "The rebound from 40,800 is a countertrend move so far: the daily chart still shows lower highs and lower lows, and last week was the ninth straight red weekly candle."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0803",
+   "pivot": "1.0832",
+   "r1": "1.0874",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2934",
+   "pivot": "1.2973",
+   "r1": "1.3028",
+   "bias": "above"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "EUR",
+   "event": "German factory orders (Oct)",
+   "impact": "medium"
+  },
+  {
+   "time": "11:00",
+   "ccy": "CHF",
+   "event": "Swiss unemployment rate (Nov)",
+   "impact": "low"
+  },
+  {
+   "time": "12:30",
+   "ccy": "EUR",
+   "event": "Eurozone Sentix investor confidence (Dec)",
+   "impact": "low"
+  },
+  {
+   "time": "13:00",
+   "ccy": "EUR",
+   "event": "Eurozone GDP, 3rd estimate (Q3)",
+   "impact": "medium"
+  },
+  {
+   "time": "23:00",
+   "ccy": "USD",
+   "event": "US consumer credit (Oct)",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Markets see a quarter-point Fed hike on Wednesday as near-certain, with slim odds of 50 bp; Friday's jobs drop barely shifted pricing. The 10-year yield sits near 5.02%."
+  },
+  {
+   "tag": "FX",
+   "text": "The dollar hovers around 160.8 yen, keeping intervention risk in focus; the Aussie sits close to a one-year low ahead of Tuesday's RBA meeting."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "S&P 500 futures slip 0.2% and Nasdaq futures 0.5% as Nvidia's delayed quarterly filing, due by Wednesday, keeps AI stocks under pressure."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent edges up toward $92 after reported tanker strikes off the UAE coast; Goldman lifted its December Brent forecast to $105."
+  },
+  {
+   "tag": "US BUDGET",
+   "text": "Congress has until midnight Friday to pass stop-gap funding and avoid a government shutdown."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "05:50 TRT · 24h (CoinMarketCap)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "47,118.63",
+    "change_pct": 7.54
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,463.71",
+    "change_pct": 6.88
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7760",
+    "change_pct": 4.51
+   },
+   {
+    "symbol": "BNB",
+    "price": "460.81",
+    "change_pct": 5.98
+   },
+   {
+    "symbol": "SOL",
+    "price": "61.41",
+    "change_pct": 3.56
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.04940",
+    "change_pct": 9.64
+   }
+  ],
+  "news": [
+   {
+    "tag": "MARKET",
+    "text": "Bitcoin recovered above $47,000, about 15% off Saturday's two-year low, lifting total crypto value back to roughly $1.72T."
+   },
+   {
+    "tag": "QUANTUM",
+    "text": "A report that the NSA is weighing curbs on AI-driven cryptography research helped soothe last week's encryption panic."
+   },
+   {
+    "tag": "WEEKLY",
+    "text": "Bitcoin's weekly candle closed near $46,430 on Binance, its ninth straight losing week."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot Bitcoin funds lost about $1.8B in the week to 4 Dec, and spot Ether products also saw steady outflows."
+   },
+   {
+    "tag": "ALTCOINS",
+    "text": "Starknet jumped about 64% and Algorand 15% in the rebound; Solana and TRON aim for quantum-security upgrades in Q1 2027."
+   },
+   {
+    "tag": "FUNDS",
+    "text": "Fidelity filed for a NEAR fund that would pass staking rewards to holders in cash."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Tue 8 Dec 06:00",
+   "tag": "CNY",
+   "event": "China trade balance (Nov)",
+   "note": "Exp $118.5B surplus, prev $105.3B.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 8 Dec 06:30",
+   "tag": "AUD",
+   "event": "RBA rate decision",
+   "note": "Hold at 4.85% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 8 Dec 17:00",
+   "tag": "ETH",
+   "event": "Ethereum post-quantum developer call",
+   "note": "First dedicated call on quantum-resistant upgrades.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 04:00",
+   "tag": "NZD",
+   "event": "RBNZ rate decision",
+   "note": "25 bp hike to 3.00% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 17:45",
+   "tag": "CAD",
+   "event": "Bank of Canada rate decision",
+   "note": "25 bp hike to 2.75% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 22:00",
+   "tag": "USD",
+   "event": "FOMC decision & projections",
+   "note": "25 bp hike to 4.00–4.25% widely priced; press conference 22:30.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 9 Dec",
+   "tag": "EARNINGS",
+   "event": "Broadcom, Adobe results",
+   "note": "After the US close; key read on AI spending.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 11:30",
+   "tag": "CHF",
+   "event": "SNB rate decision",
+   "note": "Hold at 0% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 16:30",
+   "tag": "USD",
+   "event": "US CPI (Nov)",
+   "note": "Exp 0.0% m/m (prev 0.4%), core 0.2% (prev 0.3%); headline seen 3.7% y/y.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 11 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK GDP (Oct)",
+   "note": "Exp +0.1% m/m, prev +0.2%. US funding deadline at midnight.",
+   "impact": "medium"
+  }
+ ],
+ "week_ahead": {
+  "period": "7–11 Dec",
+  "intro": "Five central banks decide in three days, led by a Fed meeting where a quarter-point hike is all but fully priced. Thursday's US CPI is the main data risk, while AI-stock jitters, Gulf shipping attacks and a Friday US funding deadline keep volatility elevated.",
+  "themes": [
+   {
+    "tag": "FED",
+    "text": "A 25 bp hike to 4.00–4.25% is expected; the dot plot and the number of dissents will steer the dollar and gold."
+   },
+   {
+    "tag": "INFLATION",
+    "text": "US CPI on Thursday is seen flat m/m with core at 0.2%; a hot core print would test the post-Fed reaction."
+   },
+   {
+    "tag": "CENTRAL BANKS",
+    "text": "RBA (hold), RBNZ and BoC (hikes expected), SNB and Turkey's CBRT (holds expected) all decide this week."
+   },
+   {
+    "tag": "AI STOCKS",
+    "text": "Nvidia's overdue filing and Broadcom/Adobe results test sentiment in the AI trade."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin's rebound faces the Fed and ongoing quantum-security debate; Ethereum holds its first post-quantum call on Tuesday."
+   }
+  ],
+  "events": [
+   {
+    "day": "Mon",
+    "time": "10:00",
+    "ccy": "EUR",
+    "event": "German factory orders (Oct)",
+    "note": "Exp +1.1%, prev +4.4%",
+    "impact": "medium"
+   },
+   {
+    "day": "Mon",
+    "time": "13:00",
+    "ccy": "EUR",
+    "event": "Eurozone GDP Q3 (3rd est.)",
+    "note": "Exp 0.4% q/q, prev 0.4%",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "02:50",
+    "ccy": "JPY",
+    "event": "Japan GDP Q3 (revised)",
+    "note": "Exp −0.1% annualised, prev −0.1%",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "06:00",
+    "ccy": "CNY",
+    "event": "China trade balance (Nov)",
+    "note": "Exp $118.5B, prev $105.3B",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "06:30",
+    "ccy": "AUD",
+    "event": "RBA rate decision",
+    "note": "Exp 4.85%, prev 4.85%",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "10:00",
+    "ccy": "EUR",
+    "event": "German industrial production (Oct)",
+    "note": "Exp +0.2%, prev +0.7%",
+    "impact": "low"
+   },
+   {
+    "day": "Tue",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "US trade balance (Oct)",
+    "note": "Exp −$118.9B, prev −$105B",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "17:00",
+    "ccy": "ETH",
+    "event": "Ethereum post-quantum call",
+    "note": "First dedicated developer call",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "04:00",
+    "ccy": "NZD",
+    "event": "RBNZ rate decision",
+    "note": "Exp 3.00%, prev 2.75%",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "04:30",
+    "ccy": "CNY",
+    "event": "China CPI / PPI (Nov)",
+    "note": "CPI exp 0.6% (prev 0.7%), PPI exp 5.2% (prev 5.7%)",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "17:45",
+    "ccy": "CAD",
+    "event": "BoC rate decision",
+    "note": "Exp 2.75%, prev 2.50%",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "22:00",
+    "ccy": "USD",
+    "event": "FOMC decision, SEP & press conf. (22:30)",
+    "note": "Exp 4.25% upper bound, prev 4.00%",
+    "impact": "high"
+   },
+   {
+    "day": "Thu",
+    "time": "11:30",
+    "ccy": "CHF",
+    "event": "SNB rate decision",
+    "note": "Exp 0.00%, prev 0.00%",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "14:00",
+    "ccy": "TRY",
+    "event": "CBRT rate decision",
+    "note": "Hold at 36% expected (19 of 20 in AA Finans poll)",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "US CPI (Nov)",
+    "note": "Exp 0.0% m/m (prev 0.4%); core 0.2% (prev 0.3%)",
+    "impact": "high"
+   },
+   {
+    "day": "Thu",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Initial jobless claims",
+    "note": "Exp 193K, prev 181K",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "10:00",
+    "ccy": "GBP",
+    "event": "UK GDP (Oct)",
+    "note": "Exp +0.1% m/m, prev +0.2%",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "—",
+    "ccy": "USD",
+    "event": "US government funding deadline",
+    "note": "Shutdown at midnight without a stop-gap bill",
+    "impact": "medium"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Free Malaysia Today (Reuters) – Dollar stands tall as traders turn to the Fed",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/dollar-stands-tall-as-traders-turn-to-the-fed"
+  },
+  {
+   "title": "Free Malaysia Today (Reuters) – Asian shares edge down, with wary eye on Nvidia",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/asian-shares-edge-down-with-wary-eye-on-nvidia"
+  },
+  {
+   "title": "Kitco – Wall Street abandons bearish bias after gold flirts with $3,800",
+   "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
+  },
+  {
+   "title": "Mitrade – Gold price analysis",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test"
+  },
+  {
+   "title": "Wisevoter – Brent crude rises above $92",
+   "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+  },
+  {
+   "title": "ActionForex – Economic calendar summary 7–11 Dec",
+   "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
+  },
+  {
+   "title": "FXStreet – Week ahead: five central banks decide, US CPI in focus",
+   "url": "https://www.fxstreet.com/analysis/week-ahead-five-central-banks-decide-but-us-cpi-might-steal-the-show-202612041203"
+  },
+  {
+   "title": "Trading Economics – Week ahead, 7 Dec",
+   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+  },
+  {
+   "title": "CoinMarketCap – Cryptocurrency prices",
+   "url": "https://coinmarketcap.com/"
+  },
+  {
+   "title": "Investing.com – Bitcoin rises after encryption fears",
+   "url": "https://ph.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-2738265"
+  },
+  {
+   "title": "Bitcoin.com News – Bitcoin technical snapshot",
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/"
+  },
+  {
+   "title": "Phemex – Bitcoin closes a ninth red week",
+   "url": "https://phemex.com/blogs/bitcoin-nine-red-weeks-2026"
+  },
+  {
+   "title": "crypto.news – Latest crypto headlines",
+   "url": "https://crypto.news/"
+  },
+  {
+   "title": "AA – AA Finans PPK beklenti anketi",
+   "url": "https://www.aa.com.tr/tr/ekonomi/aa-finansin-ppk-beklenti-anketi-sonuclandi/4147998"
+  }
+ ],
+ "generated_at": "2026-12-07 07:15 TRT"
+}
