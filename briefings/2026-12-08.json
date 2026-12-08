@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-08",
+ "date_label": "Tue 8 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Tech slide, Fed in view.",
+ "lede": "Wall Street fell about 1% on Monday as Tesla and Nvidia led an AI-linked sell-off, while Brent slid over 2% on oversupply forecasts. The dollar eased for a second day as markets fully price a 25 bp Fed hike on Wednesday, and gold gave back an early jump to a two-week high.",
+ "snapshot_time": "Mon 7 Dec NY close",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,780.9",
+   "change_pct": -0.37
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0869",
+   "change_pct": 0.4
+  },
+  {
+   "symbol": "US500",
+   "price": "7,222.54",
+   "change_pct": -1.02
+  },
+  {
+   "symbol": "Brent",
+   "price": "89.42",
+   "change_pct": -2.19
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Touched $3,823, a two-week high, on soft US jobs data, then slipped back below $3,800 on profit-taking and tech-driven selling. Main risk: Wednesday's Fed decision."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Rebounded toward 1.087 from Friday's 20-month low as the dollar eased; hawkish ECB remarks help, but the pair stays below its 100-day SMA. Today: US trade balance, 10-year auction."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,786–3,811",
+    "3,860–3,890",
+    "3,943–3,973"
+   ],
+   "support": [
+    "3,750",
+    "3,679–3,694",
+    "3,565–3,582"
+   ],
+   "indicators": "Hourly RSI ≈ 50–55 · below 4H 200 EMA · 0.786 Fib ≈ 3,817",
+   "note": "Monday's spike to 3,823 was rejected below the first resistance band; the 4H chart shows higher lows, but the daily trend from November remains lower."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0880",
+    "1.0925",
+    "1.1000"
+   ],
+   "support": [
+    "1.0815–1.0820",
+    "1.0788"
+   ],
+   "indicators": "Below 100-day SMA (1.1315) · CCI in oversold zone",
+   "note": "A rebound from the 1.0789 low (weakest since April 2025) inside a descending channel; the 1.0880 area caps the bounce for now."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "48,720",
+    "50,000",
+    "53,500"
+   ],
+   "support": [
+    "45,650",
+    "43,500",
+    "40,500–40,800"
+   ],
+   "indicators": "Daily RSI(14) ≈ 23 · ~33% below 50-day MA, ~34% below 200-day MA",
+   "note": "A relief bounce from the ~40.8K low has stalled under 48.7K; the broader structure of lower highs since the autumn is intact."
+  },
+  {
+   "symbol": "US500",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "7,320",
+    "7,376",
+    "7,410"
+   ],
+   "support": [
+    "7,180",
+    "6,880"
+   ],
+   "indicators": "Daily RSI(14) ≈ 44 (pre-drop) · below 50- and 200-day MAs",
+   "note": "Monday's close at 7,222.5 broke below the prior session's lows; the 20-day range low near 6,880 is the next reference."
+  }
+ ],
+ "levels": [],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "06:00",
+   "ccy": "CNY",
+   "event": "China trade balance (Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "06:30",
+   "ccy": "AUD",
+   "event": "RBA rate decision (exp. hold at 4.85%)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "EUR",
+   "event": "German industrial production (Oct)",
+   "impact": "low"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "US trade balance (Oct)",
+   "impact": "medium"
+  },
+  {
+   "time": "17:00",
+   "ccy": "ETH",
+   "event": "Ethereum post-quantum developer call",
+   "impact": "medium"
+  },
+  {
+   "time": "21:00",
+   "ccy": "USD",
+   "event": "US 10-year note auction ($39B)",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "STOCKS",
+   "text": "Tesla sank about 10% after merger talks with SpaceX ended; Nvidia lost nearly 6% after delaying its quarterly filing over internal-control weaknesses."
+  },
+  {
+   "tag": "FED",
+   "text": "A quarter-point hike to 4.00–4.25% is fully priced for Wednesday; traders focus on the dot plot, dissents and Chair Warsh's tone."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent's February contract settled near $89.4, down 2.2%, as IEA oversupply forecasts outweighed Middle East tanker risks."
+  },
+  {
+   "tag": "YEN",
+   "text": "USD/JPY holds above 160; Tokyo has issued verbal warnings only, keeping intervention risk alive."
+  },
+  {
+   "tag": "ECB",
+   "text": "Policymakers Nagel and Moulin signalled another hike this month with euro-area inflation at 3.7%."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "04:30 TRT · 24h (CoinMarketCap)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "46,780",
+    "change_pct": 1.25
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,429.08",
+    "change_pct": -0.36
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7849",
+    "change_pct": 2.47
+   },
+   {
+    "symbol": "SOL",
+    "price": "59.08",
+    "change_pct": -2.54
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.04815",
+    "change_pct": -1.05
+   },
+   {
+    "symbol": "TRX",
+    "price": "0.2656",
+    "change_pct": 0.88
+   }
+  ],
+  "news": [
+   {
+    "tag": "ETF",
+    "text": "US spot Bitcoin ETFs lost $1.8B last week, the second-biggest weekly outflow on record, led by IBIT; Ether funds bled for a tenth week."
+   },
+   {
+    "tag": "MARKET",
+    "text": "Bitcoin hovers around $47K after bouncing from roughly $40.8K; the Fear & Greed index sits at 7, deep in extreme fear."
+   },
+   {
+    "tag": "TREASURIES",
+    "text": "Corporate holders are under strain: Smarter Web sold 805 BTC to repay debt and Metaplanet trimmed its accumulation target."
+   },
+   {
+    "tag": "XRP",
+    "text": "The XRP Ledger Foundation tested two quantum-resistant signature schemes on an experimental network without disruption."
+   },
+   {
+    "tag": "ALTCOINS",
+    "text": "Aztec jumped around 30% and MemeCore about 28% overnight, while Solana slipped 2.5% after heavy weekly liquidations."
+   },
+   {
+    "tag": "REGULATION",
+    "text": "The UK FCA and Bank of England published a joint roadmap for tokenisation of financial markets."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Wed 9 Dec 04:00",
+   "tag": "NZD",
+   "event": "RBNZ rate decision",
+   "note": "25 bp hike to 3.00% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 04:30",
+   "tag": "CNY",
+   "event": "China CPI / PPI (Nov)",
+   "note": "CPI exp 0.6% (prev 0.7%), PPI exp 5.2% (prev 5.7%).",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 17:45",
+   "tag": "CAD",
+   "event": "Bank of Canada rate decision",
+   "note": "25 bp hike to 2.75% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 9 Dec 22:00",
+   "tag": "USD",
+   "event": "FOMC decision & projections",
+   "note": "25 bp hike to 4.00–4.25% fully priced; Warsh press conference 22:30.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 9 Dec",
+   "tag": "EARNINGS",
+   "event": "Broadcom, Adobe results",
+   "note": "After the US close; read on AI spending after Nvidia's slide.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 11:30",
+   "tag": "CHF",
+   "event": "SNB rate decision",
+   "note": "Hold at 0% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 16:30",
+   "tag": "USD",
+   "event": "US CPI (Nov)",
+   "note": "Exp 0.0% m/m (prev 0.4%), core 0.2% (prev 0.3%); ~3.7% y/y.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 11 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK GDP (Oct)",
+   "note": "Exp +0.1% m/m, prev +0.2%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 11 Dec",
+   "tag": "USD",
+   "event": "US government funding deadline",
+   "note": "Expires at midnight Washington time.",
+   "impact": "medium"
+  }
+ ],
+ "sources": [
+  {
+   "title": "FX Broker Trust – Dec 8 market wrap: gold, oil, Fed",
+   "url": "https://www.fxbrokertrust.com/insights/dec-8-market-wrap-gold-eases-off-twoweek-high-oil-falls-over-2-ahead-of-fed-hike"
+  },
+  {
+   "title": "The Company Chronicle – Stocks close: S&P 500 −1%, Tesla, Nvidia",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
+  },
+  {
+   "title": "BNN Bloomberg (AP) – AI stocks drag Wall Street lower as Tesla tumbles",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+  },
+  {
+   "title": "Forex day-open briefing, 8 Dec (Reuters/DTN data)",
+   "url": "https://thelibraryestate.com/forex-day-open-briefing-dollar-dips-for-a-second-day-as-five-central-banks-decide-in-three-days-and-the-yen-holds-past-160-dec-8-2026/"
+  },
+  {
+   "title": "FinScans – EUR/USD near 1.0875 as markets price Fed hike",
+   "url": "https://finscans.com/news/2026/12/08/eurusd-trades-near-10875-as-markets-price-in-25-bps-fed"
+  },
+  {
+   "title": "FX.co – EUR/USD overview, 8 Dec",
+   "url": "https://www.fx.co/en/analysis/466058"
+  },
+  {
+   "title": "Mitrade – Gold retreats below 3,800 ahead of FOMC",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-retreats-below-3800-ahead-fomc"
+  },
+  {
+   "title": "MQL5 – XAUUSD price action, 7 Dec",
+   "url": "https://www.mql5.com/en/blogs/post/783365"
+  },
+  {
+   "title": "FXNX – Bitcoin analysis, 7 Dec",
+   "url": "https://fxnx.com/en/analysis/btcusd-2026-12-07"
+  },
+  {
+   "title": "FXNX – US500 analysis, 7 Dec",
+   "url": "https://fxnx.com/en/analysis/us500-2026-12-07"
+  },
+  {
+   "title": "IT Times – Crypto prices on Dec 8 (CoinMarketCap data)",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88378"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 8 Dec",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+  },
+  {
+   "title": "The Block – Spot bitcoin ETFs post second-largest weekly outflow",
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+  },
+  {
+   "title": "FinScans (ActionForex) – Bitcoin below $50,000",
+   "url": "https://finscans.com/news/2026/12/08/bitcoin-struggles-below-50000-as-ethereum-and-xrp-show"
+  },
+  {
+   "title": "Bitcoin.com via CoinSpectator – XRP Ledger quantum-resistant tests",
+   "url": "https://coinspectator.com/bitcoin-com/2026/12/08/xrp-ledger-clears-quantum-resistant-tests-as-price-recovers-from-2-year-low/"
+  }
+ ],
+ "generated_at": "2026-12-08 07:08 TRT"
+}
