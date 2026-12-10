@@ -1,0 +1,463 @@
+{
+ "lang": "tr",
+ "date": "2026-12-10",
+ "date_label": "Per 10 Ara",
+ "headline1": "Piyasa havası:",
+ "headline2": "Şahin Fed, sırada TÜFE.",
+ "lede": "Fed faizi %4,00–4,25'e çıkardı ve nokta grafiği 2027 için iki artış daha işaret etti; buna rağmen çip hisselerindeki yükselişle S&P 500 günü yatay kapattı. Ons altın karar sonrası 3.854 dolarla üç haftanın zirvesini gördü ancak Asya'da kazancının büyük kısmını geri verdi; bugün ABD enflasyonu ve TCMB kararı var.",
+ "snapshot_time": "07:05 TSİ",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3.783,5",
+   "change_pct": -1.27
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1,0881",
+   "change_pct": -0.1
+  },
+  {
+   "symbol": "US500 (Çar kapanış)",
+   "price": "7.258,07",
+   "change_pct": 0.01
+  },
+  {
+   "symbol": "Brent",
+   "price": "88,52",
+   "change_pct": -0.65
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Fed sonrası gerileyen tahvil faizleriyle 3.854 dolara sıçradı, Asya'da 3.780 civarına döndü. 3.801 pivotunun altında; günün ana riski 16:30'daki ABD TÜFE verisi."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Fed sonrası 1,0900'e yaklaştı ama tutunamadı; 1,0880 civarında. 1,0970 dolayındaki 20 günlük ortalamanın altında. Ana risk: 16:30'da ABD TÜFE."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Yatay",
+   "timeframe": "Günlük",
+   "resistance": [
+    "3.800–3.820",
+    "3.850–3.873",
+    "3.885"
+   ],
+   "support": [
+    "3.735–3.750",
+    "3.717",
+    "3.680–3.695"
+   ],
+   "indicators": "RSI(14) yeniden 50'nin altında · pivot 3.801,0",
+   "note": "Çarşamba günkü üç haftalık zirve hızla söndü; uzun üst fitil bıraktı ve fiyat 3.720–3.850 bandına geri döndü."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,0900–1,0920",
+    "1,0970 (20 günlük ort.)",
+    "1,0990"
+   ],
+   "support": [
+    "1,0850",
+    "1,0789",
+    "1,0778"
+   ],
+   "indicators": "RSI(14) geçen hafta aşırı satım bölgesine yakındı · 20/100/200 günlük ortalamaların altında (200 günlük ≈ 1,1456)",
+   "note": "Üst üste altı haftalık düşüş paritenin 20 ayın dibine yakın seyretmesine yol açtı; 1,0789'dan gelen tepki şimdilik 1,0900'ün altında takıldı."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Düşüş eğilimli",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,3075–1,3089",
+    "1,3137"
+   ],
+   "support": [
+    "1,3000",
+    "1,2918"
+   ],
+   "indicators": "RSI(14) ≈ 40 · 20 günlük ÜHO (1,3089) ve 100 günlük BHO (≈1,3340) altında",
+   "note": "Dört günlük yükseliş serisi Fed sonrası sona erdi; parite 1,3035 civarında 1,3000 seviyesinin hemen üzerinde tutunuyor."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "51.100",
+    "55.650 (20 günlük ÜHO)"
+   ],
+   "support": [
+    "48.270",
+    "47.230",
+    "46.290"
+   ],
+   "indicators": "Günlük RSI ≈ 25 · 50 günlük ÜHO (≈64.320) ve 200 günlük ÜHO (≈70.840) altında",
+   "note": "5 Aralık'taki yaklaşık 41.900 dolarlık dipten gelen toparlanma, fiyat düşen günlük ortalamaların altında kaldıkça trend karşıtı bir tepki görünümünde."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3747,8",
+   "pivot": "3801,0",
+   "r1": "3884,9",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TSİ",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "EUR",
+   "event": "Almanya TÜFE kesin (Kasım)",
+   "impact": "low"
+  },
+  {
+   "time": "11:30",
+   "ccy": "CHF",
+   "event": "SNB faiz kararı (%0'da sabit beklentisi)",
+   "impact": "medium"
+  },
+  {
+   "time": "14:00",
+   "ccy": "TRY",
+   "event": "TCMB faiz kararı (%36'da sabit beklentisi)",
+   "impact": "high"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "TÜFE (Kasım) – bkl. aylık %0,0, yıllık %3,7; çekirdek aylık %0,2",
+   "impact": "high"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Haftalık işsizlik başvuruları – bkl. 193 bin, önceki 181 bin",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Oybirliğiyle 25 baz puanlık artışla faiz %4,00–4,25'e çıktı; medyan tahmin 2027 sonu için %4,6'ya yükseldi, 2027 çekirdek PCE beklentisi %2,7'ye revize edildi."
+  },
+  {
+   "tag": "HİSSE",
+   "text": "S&P 500, Fed sonrası %1,4'lük düşüşü telafi edip 7.258'de yatay kapandı; çip hisseleri %3'ün üzerinde, Micron yaklaşık %11 yükselirken Microsoft %4 geriledi."
+  },
+  {
+   "tag": "BİLANÇO",
+   "text": "Broadcom yaklaşık 35,4 milyar dolarla beklentiyi aşan gelir açıkladı ve 20 milyar dolarlık hisse geri alımı duyurdu."
+  },
+  {
+   "tag": "PETROL",
+   "text": "ABD'de ham petrol ve yakıt stoklarının beklentiden fazla artmasıyla Brent'in şubat kontratı yaklaşık %1,2 düşüşle 89,70 dolar civarında kapandı."
+  },
+  {
+   "tag": "KANADA",
+   "text": "Kanada Merkez Bankası da politika faizini çeyrek puan artırarak %2,75'e yükseltti."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "06:51 TSİ · günlük değişim",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48.930",
+    "change_pct": 3.18
+   },
+   {
+    "symbol": "ETH",
+    "price": "1.481,71",
+    "change_pct": 3.75
+   },
+   {
+    "symbol": "SOL",
+    "price": "60,85",
+    "change_pct": 1.96
+   },
+   {
+    "symbol": "XRP",
+    "price": "0,81",
+    "change_pct": 2.74
+   },
+   {
+    "symbol": "BNB",
+    "price": "451,39",
+    "change_pct": 1.12
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin, çarşamba sabahı 46.200 dolar civarına indikten sonra geçen haftaki düşüşten bu yana ilk kez kısa süreliğine 50.000 doları aştı; Asya'da 49.000'in altına geriledi."
+   },
+   {
+    "tag": "ETF",
+    "text": "ABD spot Bitcoin ETF'lerine pazartesi ve salı toplam yaklaşık 632 milyon dolar giriş oldu; ekim sonundan beri ilk ardışık giriş, öncülük Fidelity'de."
+   },
+   {
+    "tag": "ETH ETF",
+    "text": "Ether ETF'lerinden salı günü net yaklaşık 10 milyon dolar çıkış oldu; BlackRock'a giren para Fidelity ve Grayscale çıkışlarını karşılamadı."
+   },
+   {
+    "tag": "KALDIRAÇ",
+    "text": "Bitcoin vadeli işlemlerinde açık pozisyonlar, yaklaşık 2 milyar dolarlık long tasfiyesinin ardından 2 Aralık'taki 33,3 milyar dolardan 6 Aralık'ta 25,4 milyar dolara indi."
+   },
+   {
+    "tag": "SOLANA",
+    "text": "Solana geliştiricileri kuantum sonrası güvenlik için 2027 ana ağ hedeflerini belirledi; SOL ETF'lerinde ise son bir ayın en büyük çıkışları görüldü."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Per 10 Ara 11:30",
+   "tag": "CHF",
+   "event": "SNB faiz kararı",
+   "note": "%0'da sabit beklentisi.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 10 Ara 14:00",
+   "tag": "TCMB",
+   "event": "PPK faiz kararı",
+   "note": "Bloomberg HT anketi: 16 kurumun tamamı %36'da sabit bekliyor.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 10 Ara 16:30",
+   "tag": "USD",
+   "event": "ABD TÜFE (Kasım)",
+   "note": "Bkl. aylık %0,0 (önceki %0,4), yıllık %3,7; çekirdek aylık %0,2.",
+   "impact": "high"
+  },
+  {
+   "when": "Cum 11 Ara 10:00",
+   "tag": "GBP",
+   "event": "İngiltere GSYH (Ekim)",
+   "note": "Bkl. aylık %0,1, önceki %0,2.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 11 Ara",
+   "tag": "USD",
+   "event": "ABD bütçe finansmanı son günü",
+   "note": "Temsilciler Meclisi geçici bütçeyi geçirdi; kapanmayı önlemek için Senato onayı gerekiyor.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cmt 12 Ara",
+   "tag": "KRİPTO",
+   "event": "RAVE ve UB token kilit açılışları",
+   "note": "~313 milyon RAVE ve ~312 milyon UB.",
+   "impact": "low"
+  },
+  {
+   "when": "Sal 15 Ara",
+   "tag": "USD",
+   "event": "ABD ÜFE (Kasım); Ethereum Glamsterdam Hoodi test ağında",
+   "note": "TÜFE sonrası üretici fiyatları; bir sonraki ETH çatallanmasına test ağı adımı.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 16 Ara",
+   "tag": "USD/GBP",
+   "event": "ABD perakende satışlar (Kasım), İngiltere TÜFE (Kasım)",
+   "note": "Tüketici talebi ve BoE öncesi İngiltere enflasyonu.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 17 Ara",
+   "tag": "ECB/BoE",
+   "event": "ECB ve BoE faiz kararları",
+   "note": "İkisinden de çeyrek puan artış bekleniyor; aynı gün Micron bilançosu ve TCMB PPK özeti.",
+   "impact": "high"
+  },
+  {
+   "when": "Cum 18 Ara",
+   "tag": "JPY",
+   "event": "BoJ faiz kararı",
+   "note": "Reuters anketi: oybirliğiyle %1,5'e 25 bp artış bekleniyor.",
+   "impact": "high"
+  }
+ ],
+ "turkey": {
+  "snapshot_time": "9 Ara kapanış (~18:30)",
+  "summary": "Borsa İstanbul çarşamba günü açılıştaki devre kesicilere rağmen teknoloji ve sanayi hisselerinin öncülüğünde %1,38 yükselerek 10.812 puana çıktı. Dolar/TL 51,07 civarında sakin seyretti. Bugün saat 14:00'teki PPK toplantısında politika faizinin %36'da sabit bırakılması bekleniyor; piyasa ilk indirimi Mart 2027'de fiyatlıyor.",
+  "snapshot": [
+   {
+    "symbol": "USD/TRY",
+    "price": "51,07",
+    "change_pct": 0.04
+   },
+   {
+    "symbol": "EUR/TRY",
+    "price": "55,65",
+    "change_pct": 0.27
+   },
+   {
+    "symbol": "BIST 100",
+    "price": "10.812,17",
+    "change_pct": 1.38
+   },
+   {
+    "symbol": "GRAM ALTIN",
+    "price": "6.254,76 ₺",
+    "change_pct": 1.3
+   }
+  ],
+  "news": [
+   {
+    "tag": "TCMB",
+    "text": "Bloomberg HT anketine katılan 16 kurumun tamamı bugün faizin %36'da sabit kalmasını bekliyor; 15'i ilk indirimi Mart 2027'de görüyor, 2027 sonu medyan tahmini %29."
+   },
+   {
+    "tag": "MALİYE",
+    "text": "Bakan Şimşek, ekonomi programının üçüncü aşamasında gecikme olduğunu ancak programdan vazgeçilmeyeceğini söyledi; 2027 bütçesinin TBMM görüşmeleri başladı."
+   },
+   {
+    "tag": "ASGARİ ÜCRET",
+    "text": "Asgari Ücret Tespit Komisyonu ilk toplantısını yaptı; ikinci toplantı 15 Aralık'ta."
+   },
+   {
+    "tag": "FİNANSMAN",
+    "text": "Avrupa Yatırım Bankası Türkiye'ye 666 milyon euroluk yeni kaynak sağladı; Asya Kalkınma Bankası'nın toplam finansmanı 3,1 milyar dolara ulaştı."
+   },
+   {
+    "tag": "BORSA",
+    "text": "BIST Teknoloji yaklaşık %4,9 yükselirken İsdemir tavan oldu, Aselsan %5,5 kazandı; Turkcell %6,6 değer kaybetti. Fitch, Şişecam'ın notunu 'B-'ye indirdi."
+   }
+  ],
+  "upcoming": [
+   {
+    "when": "Per 10 Ara 14:00",
+    "tag": "TCMB",
+    "event": "PPK faiz kararı",
+    "note": "Beklenti: %36'da sabit.",
+    "impact": "high"
+   },
+   {
+    "when": "Cum 11 Ara 10:00",
+    "tag": "TCMB",
+    "event": "Cari işlemler dengesi (Ekim)",
+    "note": "Dış finansman görünümü.",
+    "impact": "medium"
+   },
+   {
+    "when": "Cum 11 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "Perakende satışlar (Ekim)",
+    "note": "Önceki yıllık %7,7.",
+    "impact": "low"
+   },
+   {
+    "when": "Sal 15 Ara",
+    "tag": "ÜCRET",
+    "event": "Asgari Ücret Tespit Komisyonu 2. toplantı",
+    "note": "2027 asgari ücreti görüşmeleri sürüyor.",
+    "impact": "medium"
+   },
+   {
+    "when": "Sal 15 Ara",
+    "tag": "HAZİNE",
+    "event": "Kasım merkezi yönetim bütçe gerçekleşmeleri",
+    "note": "Aynı gün TÜİK hizmet ve inşaat üretim endeksleri.",
+    "impact": "medium"
+   },
+   {
+    "when": "Çar 16 Ara",
+    "tag": "TCMB",
+    "event": "Konut fiyat endeksi (Kasım)",
+    "note": "TÜİK tarım ÜFE de açıklanacak.",
+    "impact": "low"
+   },
+   {
+    "when": "Per 17 Ara",
+    "tag": "TCMB",
+    "event": "PPK toplantı özeti",
+    "note": "Faiz patikasına dair ipuçları.",
+    "impact": "medium"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Kitco – Gold jumps nearly 2%, silver surges over 4% after Fed rate hike (PM report, 9 Dec)",
+   "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"
+  },
+  {
+   "title": "Kitco – Precious metals spot prices",
+   "url": "https://www.kitco.com/price/precious-metals"
+  },
+  {
+   "title": "Mitrade – Gold whipsaws after Fed rate hike",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-whipsaws-after-fed-rate-hike"
+  },
+  {
+   "title": "Mitrade – Market news today: Fed hikes, gold retreats below $3,800",
+   "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-10"
+  },
+  {
+   "title": "Yahoo Finance – Stock market today, 9 Dec: Fed signals more hikes in 2027",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+  },
+  {
+   "title": "Newsquawk – Daily Asia-Pac opening news, 10 Dec",
+   "url": "https://stocknow.ai/en/breaking-news/l8g5t5v0u8d1gp7e0bvnuom7/newsquawk-daily-asia-pac-opening-news-10th-december-2026"
+  },
+  {
+   "title": "FinScans – EUR/USD slips as hawkish Fed projections weigh",
+   "url": "https://finscans.com/news/2026/12/10/eurusd-slips-to-10880-as-hawkish-fed-projections-weigh-on"
+  },
+  {
+   "title": "FXStreet – British Pound softens below 1.3050 as Fed raises rates",
+   "url": "https://www.fxstreet.com/news/british-pound-softens-below-13050-as-fed-raises-rates-us-cpi-inflation-data-looms-202612100038"
+  },
+  {
+   "title": "ActionForex – Economic calendar 7–11 Dec",
+   "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
+  },
+  {
+   "title": "Admirals – US CPI preview, 10 Dec 2026",
+   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+  },
+  {
+   "title": "crypto.news – Fed hikes as Bitcoin climbs back above $50,000",
+   "url": "https://crypto.news/fed-rate-hike-bitcoin-50000-december-2026/"
+  },
+  {
+   "title": "Bitcoin.com News – Bitcoin ETFs pull $632M",
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/"
+  },
+  {
+   "title": "Massive – Crypto quotes",
+   "url": "https://massive.com/quote/crypto"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti, 9 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa Aralık'ta TCMB'den hamle beklemiyor",
+   "url": "https://bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121"
+  },
+  {
+   "title": "Para Ajansı – 14-18 Aralık haftasında takip edilecek veriler",
+   "url": "https://paraajansi.com.tr/amp/piyasalar/14-18-aralik-haftasinda-piyasalarin-takip-edecegi-veriler-22232369"
+  }
+ ],
+ "generated_at": "2026-12-10 07:25 TSİ"
+}

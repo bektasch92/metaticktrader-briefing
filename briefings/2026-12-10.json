@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-10",
+ "date_label": "Thu 10 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Hawkish Fed, CPI next.",
+ "lede": "The Fed raised rates to 4.00–4.25% and its dot plot now shows two more hikes in 2027, yet the S&P 500 finished flat as chipmakers rallied. Gold hit a three-week high near $3,854 after the decision but gave much of it back in Asia, with US CPI and the CBRT decision due today.",
+ "snapshot_time": "07:05 TRT",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,783.5",
+   "change_pct": -1.27
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0881",
+   "change_pct": -0.1
+  },
+  {
+   "symbol": "US500 (Wed close)",
+   "price": "7,258.07",
+   "change_pct": 0.01
+  },
+  {
+   "symbol": "Brent",
+   "price": "88.52",
+   "change_pct": -0.65
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Spiked to $3,854 on falling Treasury yields after the Fed, then slid back toward $3,780 in Asia. Sits below its $3,801 pivot; US CPI at 16:30 TRT is today's main risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Recovered toward 1.0900 after the Fed but couldn't hold it; trades near 1.0880. Still below the 20-day average around 1.0970. Main risk: US CPI at 16:30 TRT."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Range",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,800–3,820",
+    "3,850–3,873",
+    "3,885"
+   ],
+   "support": [
+    "3,735–3,750",
+    "3,717",
+    "3,680–3,695"
+   ],
+   "indicators": "RSI(14) back below 50 · pivot 3,801.0",
+   "note": "Wednesday's spike to a three-week high faded quickly, leaving a long upper wick and price back inside the 3,720–3,850 range."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0900–1.0920",
+    "1.0970 (20-day MA)",
+    "1.0990"
+   ],
+   "support": [
+    "1.0850",
+    "1.0789",
+    "1.0778"
+   ],
+   "indicators": "RSI(14) near oversold late last week · below 20/100/200-day MAs (200-day ≈ 1.1456)",
+   "note": "Six straight weekly declines put the pair near 20-month lows; the bounce from 1.0789 has so far stalled under 1.0900."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.3075–1.3089",
+    "1.3137"
+   ],
+   "support": [
+    "1.3000",
+    "1.2918"
+   ],
+   "indicators": "RSI(14) ≈ 40 · below 20-day EMA (1.3089) and 100-day SMA (≈1.3340)",
+   "note": "A four-day winning streak ended after the Fed; the pair is holding just above the 1.3000 handle near 1.3035."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "51,100",
+    "55,650 (20-day EMA)"
+   ],
+   "support": [
+    "48,270",
+    "47,230",
+    "46,290"
+   ],
+   "indicators": "Daily RSI ≈ 25 · below 50-day EMA (≈64,320) and 200-day EMA (≈70,840)",
+   "note": "The rebound from the 5 Dec low near $41,900 is a counter-trend bounce while price stays below the falling daily EMAs."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3747.8",
+   "pivot": "3801.0",
+   "r1": "3884.9",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "EUR",
+   "event": "German CPI final (Nov)",
+   "impact": "low"
+  },
+  {
+   "time": "11:30",
+   "ccy": "CHF",
+   "event": "SNB rate decision (hold at 0% expected)",
+   "impact": "medium"
+  },
+  {
+   "time": "14:00",
+   "ccy": "TRY",
+   "event": "CBRT (TCMB) rate decision (hold at 36% expected)",
+   "impact": "high"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "CPI (Nov) – exp 0.0% m/m, 3.7% y/y; core 0.2% m/m",
+   "impact": "high"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Initial jobless claims – exp 193K, prev 181K",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Unanimous 25 bp hike to 4.00–4.25%; the median dot now sees 4.6% by end-2027, and the 2027 core PCE forecast rose to 2.7%."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "S&P 500 ended flat at 7,258 after a 1.4% post-Fed dip; chip stocks jumped over 3%, Micron about 11%, while Microsoft fell 4%."
+  },
+  {
+   "tag": "EARNINGS",
+   "text": "Broadcom posted revenue of about $35.4B, above estimates, and announced a $20B share buyback."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent's February contract settled near $89.70, down about 1.2%, as US crude and fuel stockpiles rose more than expected."
+  },
+  {
+   "tag": "CAD",
+   "text": "The Bank of Canada also raised its policy rate by a quarter point, to 2.75%."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "06:51 TRT · daily change",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48,930",
+    "change_pct": 3.18
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,481.71",
+    "change_pct": 3.75
+   },
+   {
+    "symbol": "SOL",
+    "price": "60.85",
+    "change_pct": 1.96
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.81",
+    "change_pct": 2.74
+   },
+   {
+    "symbol": "BNB",
+    "price": "451.39",
+    "change_pct": 1.12
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin briefly reclaimed $50,000 for the first time since last week's slide, after dipping near $46,200 early Wednesday; it eased back below $49,000 in Asia."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs took in about $632M on Monday and Tuesday, their first back-to-back inflows since late October; Fidelity's fund led."
+   },
+   {
+    "tag": "ETH ETF",
+    "text": "Ether ETFs saw a small net outflow of about $10M on Tuesday, as BlackRock's inflow was outweighed by Fidelity and Grayscale redemptions."
+   },
+   {
+    "tag": "LEVERAGE",
+    "text": "Bitcoin perpetual open interest dropped to about $25.4B on 6 Dec from $33.3B on 2 Dec after nearly $2B of long liquidations."
+   },
+   {
+    "tag": "SOLANA",
+    "text": "Solana developers set 2027 mainnet targets for post-quantum security, while SOL ETFs recently saw their largest outflows in a month."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Thu 10 Dec 11:30",
+   "tag": "CHF",
+   "event": "SNB rate decision",
+   "note": "Hold at 0% expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 14:00",
+   "tag": "TRY",
+   "event": "CBRT (TCMB) rate decision",
+   "note": "Bloomberg HT survey: 16 of 16 see a hold at 36%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 10 Dec 16:30",
+   "tag": "USD",
+   "event": "US CPI (Nov)",
+   "note": "Exp 0.0% m/m (prev 0.4%), 3.7% y/y; core 0.2% m/m.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 11 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK GDP (Oct)",
+   "note": "Exp +0.1% m/m, prev +0.2%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 11 Dec",
+   "tag": "USD",
+   "event": "US government funding deadline",
+   "note": "House passed a stopgap; Senate action needed to avoid a shutdown.",
+   "impact": "medium"
+  },
+  {
+   "when": "Sat 12 Dec",
+   "tag": "CRYPTO",
+   "event": "RAVE and UB token unlocks",
+   "note": "~313M RAVE and ~312M UB tokens.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 15 Dec",
+   "tag": "USD",
+   "event": "US PPI (Nov); Ethereum Glamsterdam on Hoodi testnet",
+   "note": "Producer prices after CPI; testnet step toward the next ETH hard fork.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 16 Dec",
+   "tag": "USD/GBP",
+   "event": "US retail sales (Nov), UK CPI (Nov)",
+   "note": "Consumer demand and UK inflation ahead of the BoE.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec",
+   "tag": "EUR/GBP",
+   "event": "ECB and BoE rate decisions",
+   "note": "Quarter-point hikes widely expected from both; Micron earnings also due.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 18 Dec",
+   "tag": "JPY",
+   "event": "BoJ rate decision",
+   "note": "Reuters poll: unanimous call for a 25 bp hike to 1.5%.",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kitco – Gold jumps nearly 2%, silver surges over 4% after Fed rate hike (PM report, 9 Dec)",
+   "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm"
+  },
+  {
+   "title": "Kitco – Precious metals spot prices",
+   "url": "https://www.kitco.com/price/precious-metals"
+  },
+  {
+   "title": "Mitrade – Gold whipsaws after Fed rate hike",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-whipsaws-after-fed-rate-hike"
+  },
+  {
+   "title": "Mitrade – Market news today: Fed hikes, gold retreats below $3,800",
+   "url": "https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-10"
+  },
+  {
+   "title": "Yahoo Finance – Stock market today, 9 Dec: Fed signals more hikes in 2027",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+  },
+  {
+   "title": "Newsquawk – Daily Asia-Pac opening news, 10 Dec",
+   "url": "https://stocknow.ai/en/breaking-news/l8g5t5v0u8d1gp7e0bvnuom7/newsquawk-daily-asia-pac-opening-news-10th-december-2026"
+  },
+  {
+   "title": "FinScans – EUR/USD slips as hawkish Fed projections weigh",
+   "url": "https://finscans.com/news/2026/12/10/eurusd-slips-to-10880-as-hawkish-fed-projections-weigh-on"
+  },
+  {
+   "title": "FXStreet – British Pound softens below 1.3050 as Fed raises rates",
+   "url": "https://www.fxstreet.com/news/british-pound-softens-below-13050-as-fed-raises-rates-us-cpi-inflation-data-looms-202612100038"
+  },
+  {
+   "title": "ActionForex – Economic calendar 7–11 Dec",
+   "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
+  },
+  {
+   "title": "Admirals – US CPI preview, 10 Dec 2026",
+   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+  },
+  {
+   "title": "crypto.news – Fed hikes as Bitcoin climbs back above $50,000",
+   "url": "https://crypto.news/fed-rate-hike-bitcoin-50000-december-2026/"
+  },
+  {
+   "title": "Bitcoin.com News – Bitcoin ETFs pull $632M",
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/"
+  },
+  {
+   "title": "Massive – Crypto quotes",
+   "url": "https://massive.com/quote/crypto"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti, 9 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa Aralık'ta TCMB'den hamle beklemiyor",
+   "url": "https://bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121"
+  },
+  {
+   "title": "Para Ajansı – 14-18 Aralık haftasında takip edilecek veriler",
+   "url": "https://paraajansi.com.tr/amp/piyasalar/14-18-aralik-haftasinda-piyasalarin-takip-edecegi-veriler-22232369"
+  }
+ ],
+ "generated_at": "2026-12-10 07:25 TRT"
+}
