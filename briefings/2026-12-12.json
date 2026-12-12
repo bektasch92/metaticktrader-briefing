@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-12",
+ "date_label": "Sat 12 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Relief bounce, dollar still on top.",
+ "lede": "Markets steadied on Friday after Thursday's rout: oil sank 6% to a four-month low, Treasury yields eased and the Nasdaq rose 1.1%, while gold reclaimed $3,700. Still, the dollar booked a seventh straight weekly gain and the S&P 500 lost 3.2% on the week; forex and gold are closed until Monday, while crypto trades quietly near $47,000.",
+ "snapshot_time": "Fri 11 Dec close (markets shut for the weekend)",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,721.1",
+   "change_pct": 0.62
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0783",
+   "change_pct": 0.16
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2915",
+   "change_pct": 0.0
+  },
+  {
+   "symbol": "US500",
+   "price": "7,066.17",
+   "change_pct": 0.28
+  },
+  {
+   "symbol": "Brent",
+   "price": "84.77",
+   "change_pct": -6.0
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Recovered from $3,643 to close near $3,721 as the dollar and yields eased, but still lost about 2% on the week. Opens Monday just above its 3,701.1 pivot; US PPI on Tuesday is next."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Bounced off 20-month lows near 1.0750 to finish at 1.0783 as oil slumped, yet the dollar still logged a seventh weekly gain. Thursday's ECB decision is the week's main risk."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,750–3,780",
+    "3,850–3,880",
+    "3,910–3,920 (50-day SMA)"
+   ],
+   "support": [
+    "3,700",
+    "3,641–3,650",
+    "3,500"
+   ],
+   "indicators": "Daily RSI slightly below 50 · above 20-day SMA, below 50-day SMA · Monday pivot 3,701.1",
+   "note": "Friday's rebound put price back above $3,700, but it remains inside the descending channel and below the $3,850–3,880 zone analysts flag as the line bears are defending."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0880–1.0900 (20-day SMA)",
+    "1.0992",
+    "1.1050"
+   ],
+   "support": [
+    "1.0750–1.0755",
+    "1.0700",
+    "1.0675"
+   ],
+   "indicators": "RSI(14) ≈ 30 · below 20-day and 100-day SMA (≈1.1300)",
+   "note": "The late-week bounce looks like short covering near the lower Bollinger band; the series of lower highs from 1.2081 is intact."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "47,500–48,000",
+    "48,700–48,800",
+    "51,100 (9–10 Dec high)"
+   ],
+   "support": [
+    "46,000–46,300",
+    "45,600 (11 Dec low)",
+    "40,860 (5 Dec low)"
+   ],
+   "indicators": "Fear & Greed ≈ 5 (extreme fear) · far below 200-week MA (≈68,500)",
+   "note": "Price is chopping in the middle of the range between the 5 Dec capitulation low and Wednesday's failed spike to $51,100."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,494",
+    "1,590 (20-day EMA)",
+    "1,840 (50-day EMA)"
+   ],
+   "support": [
+    "1,420",
+    "1,345",
+    "1,300"
+   ],
+   "indicators": "Daily RSI ≈ 33.5 · below 20/50/200-day EMAs (200-day ≈ 2,082)",
+   "note": "The bounce above $1,450 is counter-trend inside a daily downtrend with bearishly stacked moving averages; ETH/BTC has edged higher."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3662.6",
+   "pivot": "3701.1",
+   "r1": "3759.5",
+   "bias": "above"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "STOCKS",
+   "text": "Wall Street steadied Friday: Nasdaq +1.1%, S&P 500 +0.3%, Dow −0.3%. Airlines rallied on cheaper fuel; the S&P still fell 3.2% for the week."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent settled 6% lower at $84.77, lowest since August, as a House vote to curb the Iran war and Israel's leadership change drained the risk premium."
+  },
+  {
+   "tag": "USD",
+   "text": "The dollar index slipped about 0.15% to ~105.5 Friday but still notched a seventh weekly gain; the US 10-year yield fell to about 4.88%."
+  },
+  {
+   "tag": "FED",
+   "text": "Goolsbee backed this week's hike and hinted more aggressiveness may be needed; Waller said he deleted a White House aide's email urging cuts. Markets lean toward a January hike."
+  },
+  {
+   "tag": "US POLITICS",
+   "text": "The Senate moved the House stopgap forward 85–14, keeping most agencies funded to 19 March and making any shutdown short at worst."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "07:00 TRT · 24h (CoinDesk)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "47,394",
+    "change_pct": 1.4
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,457.59",
+    "change_pct": 0.44
+   },
+   {
+    "symbol": "SOL",
+    "price": "57.51",
+    "change_pct": 0.74
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7788",
+    "change_pct": 0.05
+   },
+   {
+    "symbol": "BNB",
+    "price": "447.71",
+    "change_pct": 1.63
+   },
+   {
+    "symbol": "ENA",
+    "price": "0.1040",
+    "change_pct": 11.08
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin is back near $47,400 on a calm Saturday after a Friday dip to about $45,600, still stuck between the 5 Dec low and Wednesday's $51,100 spike."
+   },
+   {
+    "tag": "ETF",
+    "text": "Thursday's flows: spot bitcoin ETFs −$41M (IBIT +$41M, FBTC −$41M, GBTC −$31M); ether ETFs +$19M, solana ETFs +$6.8M, XRP funds flat."
+   },
+   {
+    "tag": "ON-CHAIN",
+    "text": "Glassnode data show wallets holding under 1 BTC added ~17,400 BTC in two weeks, the fastest since the FTX low, while ~28,000 BTC left exchanges."
+   },
+   {
+    "tag": "ETF FILING",
+    "text": "Goldman Sachs pulled its planned Bitcoin Premium Income ETF one day before it was due to become effective."
+   },
+   {
+    "tag": "ZCASH",
+    "text": "Zcash switched on its NU8 upgrade on testnet, adding post-quantum protection for transparent payments; a mainnet date is not set."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "Scheduled today: ~56M MemeCore (M) and ~312.5M Unibase (UB) tokens, worth roughly $28M and $27M; Ethena (ENA) leads 24h gainers at +11%."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Sat 12 Dec",
+   "tag": "CRYPTO",
+   "event": "MemeCore (M) and Unibase (UB) token unlocks",
+   "note": "≈$28M and ≈$27M; flagged as pending verification.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 14 Dec 02:50",
+   "tag": "JPY",
+   "event": "BoJ Tankan survey (Q4)",
+   "note": "Business sentiment ahead of Friday's BoJ decision.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 14 Dec",
+   "tag": "TRY",
+   "event": "Trump–Erdoğan meeting in Miami",
+   "note": "Trade and regional issues on the agenda.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 15 Dec 16:30",
+   "tag": "USD",
+   "event": "US PPI (Nov)",
+   "note": "Headline exp −0.1% m/m (prev +0.3%), core exp +0.2%.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 16 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK CPI (Nov)",
+   "note": "Prev 3.6% y/y; seen rising toward 3.9%.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 16 Dec 16:30",
+   "tag": "USD",
+   "event": "US retail sales (Nov)",
+   "note": "Exp flat, prev +0.2%; flash PMIs also due.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec 15:00",
+   "tag": "GBP",
+   "event": "BoE rate decision",
+   "note": "Markets largely expect +25 bp to 4.25%.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec 16:15",
+   "tag": "EUR",
+   "event": "ECB rate decision",
+   "note": "+25 bp to 2.75% widely expected; new staff projections.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 18 Dec",
+   "tag": "JPY",
+   "event": "BoJ rate decision",
+   "note": "~80% priced for a hike to 1.5%; national CPI due hours before.",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kitco – Gold and silver rebound as crude oil, US dollar and Treasury yields retreat (11 Dec)",
+   "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+  },
+  {
+   "title": "Kitco – Gold holding $3,700 support, strong dollar the biggest obstacle (11 Dec)",
+   "url": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle"
+  },
+  {
+   "title": "MetalCharts – XAU/USD historical data 2026",
+   "url": "https://metalcharts.org/xauusd-historical-data/2026"
+  },
+  {
+   "title": "FXStreet – Gold weekly forecast: hawkish Fed outlook caps upside",
+   "url": "https://www.fxstreet.com/analysis/gold-weekly-forecast-hawkish-fed-outlook-caps-precious-metals-upside-202612111505"
+  },
+  {
+   "title": "AP via Yahoo Finance – How major US stock indexes fared, 11 Dec 2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+  },
+  {
+   "title": "The Library – Forex day close report, 11 Dec 2026",
+   "url": "https://thelibraryestate.com/forex-day-close-report-dollar-extends-weekly-winning-streak-as-oil-plunge-eases-risk-premium-dec-11-2026/"
+  },
+  {
+   "title": "The Library – Oil settles about 6% lower, lowest since August (11 Dec)",
+   "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/"
+  },
+  {
+   "title": "FXStreet – Euro recovers above 1.0750 (EUR/USD technicals)",
+   "url": "https://www.fxstreet.com/news/euro-recovers-above-10750-on-soft-us-cpi-inflation-data-202612110037"
+  },
+  {
+   "title": "FXStreet – GBP/USD holds near YTD low",
+   "url": "https://www.fxstreet.com/news/british-pound-resumes-decline-gbp-usd-holds-near-ytd-low-202612111629"
+  },
+  {
+   "title": "FXStreet – Week ahead: BoE, ECB and BoJ take the spotlight",
+   "url": "https://fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+  },
+  {
+   "title": "Trading Economics – Week Ahead, 14 Dec",
+   "url": "https://tradingeconomics.com/articles/12112026162654.htm"
+  },
+  {
+   "title": "Free Malaysia Today – US Senate clears key hurdle to avert shutdown",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/12/us-senate-clears-key-hurdle-to-avert-christmas-shutdown"
+  },
+  {
+   "title": "CoinDesk – Crypto prices",
+   "url": "https://www.coindesk.com/price"
+  },
+  {
+   "title": "CoinTurk – Bitcoin ETF outflow, altcoin funds rise (10 Dec flows)",
+   "url": "https://en.coin-turk.com/bitcoin-etf-inflows-pause-with-41-million-outflow-as-altcoin-funds-rise/"
+  },
+  {
+   "title": "crypto.news – Bitcoin retail buying hits four-year high",
+   "url": "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026/"
+  },
+  {
+   "title": "Analytics Insight – Goldman withdraws BTC ETF filing; Zcash NU8 testnet",
+   "url": "https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-outflow-goldman-sachs-withdrew-btc-etf-filing-ledger-taproot-flaw"
+  }
+ ],
+ "generated_at": "2026-12-12 07:15 TRT"
+}
