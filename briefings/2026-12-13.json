@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-13",
+ "date_label": "Sun 13 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar firm, crypto rebounds.",
+ "lede": "Forex, gold and stocks are shut after a week in which a hawkish Fed hike and sticky core inflation gave the dollar a seventh straight weekly gain, cost the S&P 500 3.2% and pulled gold back to about $3,721. Bitcoin is the weekend outlier, trading near $48,000 and on track to end a record-tying nine-week losing run.",
+ "snapshot_time": "Fri 11 Dec close (markets shut for the weekend)",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,721.1",
+   "change_pct": 0.62
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0783",
+   "change_pct": 0.16
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2915",
+   "change_pct": 0.0
+  },
+  {
+   "symbol": "US500",
+   "price": "7,066.17",
+   "change_pct": 0.28
+  },
+  {
+   "symbol": "Brent",
+   "price": "84.77",
+   "change_pct": -6.0
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Slid about 2% on the week, from a post-Fed high near $3,854 to $3,641, before Friday's rebound to $3,721. Opens just above its 3,701.1 pivot; Tuesday's US PPI is the first test."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Lost 0.6% on the week to 1.0783 as the dollar kept climbing, bouncing off a 1.0754 low. Sits below last week's 1.0898 pivot; Thursday's ECB decision is the key risk."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,750–3,780",
+    "3,800",
+    "3,850–3,880"
+   ],
+   "support": [
+    "3,700",
+    "3,641–3,662",
+    "3,595"
+   ],
+   "indicators": "Daily RSI just under 50 · below 50-day SMA (≈3,910) · Monday pivot 3,701.1",
+   "note": "Friday's recovery put price back above $3,700, but the week's failure above $3,850 leaves a lower high inside the descending channel."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0850",
+    "1.0898–1.0910",
+    "1.1005"
+   ],
+   "support": [
+    "1.0750–1.0754",
+    "1.0700",
+    "1.0600–1.0667"
+   ],
+   "indicators": "RSI(14) ≈ 30 · below 20-day and 100-day SMA (≈1.1300)",
+   "note": "The late-week bounce came from near the lower Bollinger band; the sequence of lower highs from 1.2081 remains intact."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish bias",
+   "timeframe": "Daily / Weekly",
+   "resistance": [
+    "48,700",
+    "50,000–51,000",
+    "53,600"
+   ],
+   "support": [
+    "46,400–46,500 (last weekly close)",
+    "45,000–45,600",
+    "42,200"
+   ],
+   "indicators": "Fear & Greed ≈ 5–7 (extreme fear) · far below 200-week MA (≈68,500)",
+   "note": "A weekly close above about 46,430 would print the first green week since early October, though price remains capped below Wednesday's failed spike to 51,100."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,518–1,540",
+    "1,590 (20-day EMA)",
+    "1,626"
+   ],
+   "support": [
+    "1,404",
+    "1,333–1,345",
+    "1,243 (5 Dec low)"
+   ],
+   "indicators": "Daily RSI mid-30s · below 20/50/200-day EMAs (200-day ≈ 2,082)",
+   "note": "The rebound from the 5 Dec low is counter-trend so far, with the moving averages still stacked bearishly."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3662.6",
+   "pivot": "3701.1",
+   "r1": "3759.5",
+   "bias": "above"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Week recap: the Fed hiked to 4.00–4.25% and its dots now show two more hikes in 2027, while US core CPI rose to 2.9% y/y."
+  },
+  {
+   "tag": "USD",
+   "text": "The ICE dollar index ended at 105.51, up 0.58% for a seventh weekly gain; USD/JPY closed near 161.4, close to the week's 161.74 high."
+  },
+  {
+   "tag": "US POLITICS",
+   "text": "The Senate passed the stopgap 82–14 on Friday and Trump signed it Saturday, funding most agencies to 19 March without new Iran-war limits."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent closed the week at $84.77, about 7.5% lower, after the House Iran-war vote and Netanyahu's ouster drained the risk premium."
+  },
+  {
+   "tag": "CENTRAL BANKS",
+   "text": "A heavy week follows: the ECB is seen hiking 25 bp to 2.75%, a BoE move to 4.25% is mostly priced, and the BoJ is expected to lift to 1.5%."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "Sat 12 Dec 19:35 TRT · 24h (CoinMarketCap)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48,186",
+    "change_pct": 3.17
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,470.64",
+    "change_pct": 1.95
+   },
+   {
+    "symbol": "SOL",
+    "price": "57.98",
+    "change_pct": 1.6
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7856",
+    "change_pct": 2.07
+   },
+   {
+    "symbol": "BNB",
+    "price": "452.18",
+    "change_pct": 2.33
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin climbed back to around $48,000 from a Friday dip near $45,600; a weekly close above roughly $46,430 would end its nine-week losing streak."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs saw $197M of net outflows on Friday (FBTC −$121M, IBIT −$76M), a second outflow day; December is about −$800M so far."
+   },
+   {
+    "tag": "SECURITY",
+    "text": "Ledger widened its Taproot warning to more apps on older Bitcoin app versions; Galaxy counts 22 drained addresses holding about 1.1 BTC combined."
+   },
+   {
+    "tag": "QUANTUM",
+    "text": "Coinbase aims to move all customer bitcoin into quantum-resistant storage by 19 January, and 83 firms signed on to post-quantum roadmaps."
+   },
+   {
+    "tag": "DEFI",
+    "text": "Solana-based Hylo paused after an exploit worth about $5.2M and offered a 10% bounty for the return of the funds."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "Monday brings PIEVERSE (≈$139M), Starknet (≈$9.6M) and Sei (≈$2.9M) unlocks; Arbitrum (≈$9.4M) follows Tuesday. KITE fell 18% on Saturday."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Mon 14 Dec 02:50",
+   "tag": "JPY",
+   "event": "BoJ Tankan survey (Q4)",
+   "note": "Business sentiment ahead of Friday's BoJ decision.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 14 Dec",
+   "tag": "CRYPTO",
+   "event": "PIEVERSE, STRK and SEI token unlocks",
+   "note": "PIEVERSE the largest at ≈$139M.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 14 Dec 16:30",
+   "tag": "CAD",
+   "event": "Canada CPI (Nov)",
+   "note": "Prev 3.1% y/y; a monthly decline expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 15 Dec 00:05",
+   "tag": "STOCKS",
+   "event": "Oracle earnings",
+   "note": "AI-capex bellwether after a week of tech selling.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 15 Dec 16:30",
+   "tag": "USD",
+   "event": "US PPI (Nov)",
+   "note": "Headline seen slightly negative m/m on cheaper energy.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 16 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK CPI (Nov)",
+   "note": "Prev 3.6% y/y; seen edging higher.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 16 Dec 16:30",
+   "tag": "USD",
+   "event": "US retail sales (Nov)",
+   "note": "Exp flat; flash PMIs follow at 17:45.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec 15:00",
+   "tag": "GBP",
+   "event": "BoE rate decision",
+   "note": "Hike to 4.25% about 80% priced.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec 16:15",
+   "tag": "EUR",
+   "event": "ECB rate decision",
+   "note": "+25 bp to 2.75% expected; new staff projections.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 18 Dec",
+   "tag": "JPY",
+   "event": "BoJ rate decision",
+   "note": "Hike to 1.50% from 1.25% expected; quarterly triple witching in the US.",
+   "impact": "high"
+  }
+ ],
+ "weekly_summary": {
+  "period": "7–11 Dec",
+  "summary": "The Fed delivered a unanimous quarter-point hike and signalled two more in 2027, and a jump in US core inflation to 2.9% reinforced that path. Thursday's tech-led rout knocked the S&P 500 down 2.9% in a day and sent the dollar to its strongest since April 2025, with gold falling to $3,641. Friday brought relief as oil slumped 6% on easing Iran-war risk premium, while crypto bounced from its lows and Congress averted a shutdown.",
+  "performance": [
+   {
+    "symbol": "XAUUSD",
+    "close": "3,721.1",
+    "change_pct": -2.0,
+    "note": "Hawkish Fed and strong dollar; Friday rebound"
+   },
+   {
+    "symbol": "EURUSD",
+    "close": "1.0783",
+    "change_pct": -0.58,
+    "note": "Dollar's seventh weekly gain"
+   },
+   {
+    "symbol": "GBPUSD",
+    "close": "1.2915",
+    "change_pct": -0.56,
+    "note": "Near a one-year low after flat UK growth"
+   },
+   {
+    "symbol": "US500",
+    "close": "7,066.17",
+    "change_pct": -3.16,
+    "note": "AI-funding worries and higher-for-longer rates"
+   },
+   {
+    "symbol": "Brent",
+    "close": "84.77",
+    "change_pct": -7.49,
+    "note": "Iran-war risk premium unwound"
+   },
+   {
+    "symbol": "BTC",
+    "close": "48,186",
+    "change_pct": 10.32,
+    "note": "Sun 6 Dec → Sat 12 Dec evening; rebound from capitulation lows"
+   },
+   {
+    "symbol": "ETH",
+    "close": "1,470.64",
+    "change_pct": 7.83,
+    "note": "Same window; still near 2022 lows"
+   }
+  ],
+  "top_stories": [
+   {
+    "tag": "FED",
+    "text": "Unanimous 25 bp hike to 4.00–4.25%; the median 2027 dot rose to about 4.6%."
+   },
+   {
+    "tag": "CPI",
+    "text": "US core inflation climbed to 2.9% y/y in November even as headline prices dipped on cheaper fuel."
+   },
+   {
+    "tag": "STOCKS",
+    "text": "Thursday's 2.9% S&P 500 drop was the worst in months; Nvidia slid and US bank stocks entered a bear market."
+   },
+   {
+    "tag": "OIL",
+    "text": "Brent fell to a four-month low after a House vote to rein in the Iran war and Israel's leadership change."
+   },
+   {
+    "tag": "CENTRAL BANKS",
+    "text": "The Bank of Canada and RBNZ also hiked, while the SNB held at 0% and Turkey's central bank kept 36%."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin swung between $45,600 and $51,100 as quantum-security fears and ETF outflows met dip buying."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "CoinDesk – Bitcoin rebounds toward $48,000, nears end of nine-week slide (12 Dec)",
+   "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+  },
+  {
+   "title": "CoinMarketCap – Crypto prices",
+   "url": "https://coinmarketcap.com/"
+  },
+  {
+   "title": "The Company Chronicle – Crypto prices, Saturday 12 Dec",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-12-2026"
+  },
+  {
+   "title": "KuCoin – Daily crypto/Web3 briefing, 12 Dec 2026",
+   "url": "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
+  },
+  {
+   "title": "BitDigest – Saturday, December 12, 2026",
+   "url": "https://bitdigest.substack.com/p/saturday-december-12-2026"
+  },
+  {
+   "title": "IT Times – Crypto prices on 13 Dec",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88469"
+  },
+  {
+   "title": "The Library – Forex day close report, 11 Dec 2026",
+   "url": "https://thelibraryestate.com/forex-day-close-report-dollar-extends-weekly-winning-streak-as-oil-plunge-eases-risk-premium-dec-11-2026/"
+  },
+  {
+   "title": "CapitalStreetFX – Daily forex report, 12 Dec 2026",
+   "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-12-dec-2026/"
+  },
+  {
+   "title": "NordFX – Forex and crypto forecast, 14–18 Dec 2026",
+   "url": "https://nordfx.com/market-news/forex-cryptocurrency-forecast-december-14-18-2026"
+  },
+  {
+   "title": "MQL5 – Weekly gold/FX recap and BTC weekend flow (12 Dec)",
+   "url": "https://www.mql5.com/en/blogs/post/784267"
+  },
+  {
+   "title": "Thrive in Markets – Calendar, week of 14 Dec 2026",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-14/"
+  },
+  {
+   "title": "Political.org – Trump signs stopgap bill funding agencies through 19 March",
+   "url": "https://political.org/2026/12/12/trump-signs-stopgap-bill-averting-shutdown-funding-most-agencies-through-march-19/"
+  },
+  {
+   "title": "Yahoo Finance – Weekly wrap: bitcoin's struggles continue",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-struggles-continue-221700279.html"
+  },
+  {
+   "title": "QNB Invest – TCMB Aralık faiz kararı: politika faizi %36'da sabit",
+   "url": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/tcmb-aralik-ayi-faiz-kararini-acikladi-politika-faizi-36da-sabit-tutuldu"
+  },
+  {
+   "title": "Ekoturk – Borsa İstanbul haftayı kayıpla tamamladı (11 Ara)",
+   "url": "https://www.ekoturk.com/borsa/borsa-istanbul-haftayi-kayipla-tamamladi"
+  },
+  {
+   "title": "Bloomberg HT – Resmi Gazete'de bugün (13.12.2026)",
+   "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-13122026-3797548"
+  }
+ ],
+ "generated_at": "2026-12-13 07:35 TRT"
+}
