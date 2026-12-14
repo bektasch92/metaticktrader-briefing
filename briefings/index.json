@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-14",
+  "date_label": "Mon 14 Dec",
+  "date_label_tr": "Pzt 14 Ara",
+  "headline": "Market mood: Hike week, calm open.",
+  "headline_tr": "Piyasa havası: Faiz haftası, sakin açılış.",
+  "extras": [
+   "week ahead"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "date_label": "Sun 13 Dec",
   "date_label_tr": "Paz 13 Ara",
