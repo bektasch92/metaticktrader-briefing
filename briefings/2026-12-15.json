@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-15",
+ "date_label": "Tue 15 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar bid, tech sold.",
+ "lede": "The dollar holds near a 21-month high after Monday's tech-led 1.15% drop in the S&P 500, with gold back under $3,700 and bitcoin near $45,600. Weak Chinese data kept Asian shares lower this morning, and US PPI at 16:30 TRT is today's main release.",
+ "snapshot_time": "Tue Asia, 04:05–05:00 TRT · US500 = Mon close · currency strength = Mon 14 Dec session",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,682.0",
+   "change_pct": 0.5
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0738",
+   "change_pct": -0.07
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2840",
+   "change_pct": -0.03
+  },
+  {
+   "symbol": "US500",
+   "price": "6,984.58",
+   "change_pct": -1.15
+  },
+  {
+   "symbol": "Brent",
+   "price": "84.09",
+   "change_pct": -0.81
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Near $3,682 after Monday's 1.8% fall on a firmer dollar and Fed-hike bets. It sits just below the 3,689.3 pivot; US PPI at 16:30 TRT is the key risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Hovers at 1.0738, its weakest since March 2025, after broad dollar buying. It trades under ActionForex's published 1.0756 daily pivot; US PPI today, then Thursday's ECB decision."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,690–3,700",
+    "3,740–3,753",
+    "3,878 (50-day EMA)"
+   ],
+   "support": [
+    "3,640–3,654",
+    "3,625–3,629",
+    "3,571–3,590"
+   ],
+   "indicators": "RSI(14) ≈ 40 · below 14/50/200-day EMAs (≈3,750 / 3,878 / 4,144) · daily ADX ≈ 31",
+   "note": "Monday's slide from 3,750 to 3,654 turned the former 3,690–3,700 floor into resistance; price sits between that band and Friday's 3,643 low."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "H4 / Daily",
+   "resistance": [
+    "1.0756–1.0760",
+    "1.0845",
+    "1.0880–1.0900"
+   ],
+   "support": [
+    "1.0690 (161.8% Fib ext.)",
+    "1.0650",
+    "1.0602 (Mar 2025 low)"
+   ],
+   "indicators": "RSI(14) ≈ 33 (Mon) · below 50/200-day MAs (≈1.1046 / 1.1203) · ADX ≈ 33",
+   "note": "Price closed beneath last week's 1.0754 low, so the 1.0756–1.0760 area has flipped from support to nearby resistance."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "46,800–47,110",
+    "50,000",
+    "51,800 (23.6% Fib)"
+   ],
+   "support": [
+    "45,000–45,050",
+    "43,009 (30-day closing low)",
+    "40,800 (2026 low)"
+   ],
+   "indicators": "RSI(14) ≈ 32 (Mon) · MACD histogram positive, line negative · below 20/50/200-day EMAs (≈52,570 / 61,340 / 69,600)",
+   "note": "The rebound stalled under 48,750 and price lost the 46,800 shelf; the 24-hour low near 45,050 sits just above the round 45,000 level."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.2900",
+    "1.2946–1.2965",
+    "1.3010"
+   ],
+   "support": [
+    "1.2776 (61.8% Fib)",
+    "1.2709–1.2716",
+    "1.2632"
+   ],
+   "indicators": "Daily momentum testing the 30 line · weakest price since April 2025",
+   "note": "The 1.2900 floor gave way on Monday, leaving the 61.8% retracement of the 2025 advance at 1.2776 as the next charted reference."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,490–1,505",
+    "1,787 (50-day EMA)"
+   ],
+   "support": [
+    "1,366 (24h low)",
+    "1,243 (5 Dec low)"
+   ],
+   "indicators": "RSI(14) ≈ 37 before the drop · below 50/100/200-day EMAs (≈1,787 / 1,979 / 2,110)",
+   "note": "Ether was rejected at the 1,500 area and fell faster than bitcoin, with every major moving average still stacked above price."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3628.7",
+   "pivot": "3689.3",
+   "r1": "3724.4",
+   "bias": "below"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "USD",
+   "value": 0.46
+  },
+  {
+   "ccy": "JPY",
+   "value": 0.24
+  },
+  {
+   "ccy": "EUR",
+   "value": 0.04
+  },
+  {
+   "ccy": "CHF",
+   "value": -0.03
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.14
+  },
+  {
+   "ccy": "AUD",
+   "value": -0.59
+  }
+ ],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "05:00",
+   "ccy": "CNY",
+   "event": "China activity (Nov) – released: retail sales +0.5% (exp 0.7%), industrial output +4.6% (exp 4.9%)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "GBP",
+   "event": "UK jobless rate & wages – exp 4.6% / 3.4%, prev 4.6% / 3.6%",
+   "impact": "high"
+  },
+  {
+   "time": "11:00",
+   "ccy": "TRY",
+   "event": "Turkey central government budget (Nov) – prev TRY 481.1bn deficit",
+   "impact": "medium"
+  },
+  {
+   "time": "13:00",
+   "ccy": "EUR",
+   "event": "German ZEW sentiment (Dec) – exp 31.2, prev 35.6",
+   "impact": "medium"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "US PPI (Nov) – exp −0.2% m/m, core +0.2%; prev +0.3% / +0.3%",
+   "impact": "high"
+  },
+  {
+   "time": "21:15",
+   "ccy": "USD",
+   "event": "Fed's Williams speaks",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "CHINA",
+   "text": "November retail sales rose 0.5% y/y and industrial output 4.6%, both short of forecasts; year-to-date investment fell 8.9%. The Aussie sits near a one-year low."
+  },
+  {
+   "tag": "FED",
+   "text": "St. Louis Fed's Musalem said a few more hikes look necessary; futures price about 83% odds of a January move, and the 10-year yields near 4.86%."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "The S&P 500 lost 1.15% to 6,984.58 as chips and banks slid, with Nvidia down 3.1%. Oracle beat on revenue ($22.1B) and rose after hours."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent slips toward $84: an expected 2027 surplus outweighs a 12% drop in Saudi output and tanker fires in Hormuz, whose cause Iran and the US dispute."
+  },
+  {
+   "tag": "G20",
+   "text": "Trump hosts Xi for a private dinner in Miami this evening (US time). Washington expects no major announcements; the trade truce runs out on 10 January."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "04:00 TRT · 24h (CoinMarketCap)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "45,652",
+    "change_pct": -4.31
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,389.07",
+    "change_pct": -5.85
+   },
+   {
+    "symbol": "SOL",
+    "price": "55.78",
+    "change_pct": -3.08
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7477",
+    "change_pct": -5.1
+   },
+   {
+    "symbol": "BNB",
+    "price": "435.53",
+    "change_pct": -3.31
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin fell about 4% to the mid-45,000s, touching roughly 45,050, as US tech stocks sold off. The Fear & Greed index is at 5, extreme fear."
+   },
+   {
+    "tag": "ETF",
+    "text": "Preliminary figures show US spot funds losing about $135M (bitcoin) and $37M (ether) on Monday, after bitcoin ETFs' $571M inflow last week."
+   },
+   {
+    "tag": "LIQUIDATIONS",
+    "text": "Around $169M of crypto futures were wiped out in 24 hours, two-thirds of them longs; bitcoin accounted for about $82M and ether $24M."
+   },
+   {
+    "tag": "STABLECOIN",
+    "text": "The US bank regulator OCC began taking applications for payment-stablecoin licences under the GENIUS Act, which takes effect on 18 January 2027."
+   },
+   {
+    "tag": "ZCASH",
+    "text": "Zcash's NU8 upgrade is due around 06:20 TRT on Thursday, adding quantum-resistant addresses and closing the Sapling pool to new deposits."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "Starknet releases about $4.8M of STRK today; Arbitrum (≈$9.3M) follows Wednesday and Cronos (≈$39M) Thursday."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Wed 16 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK CPI (Nov)",
+   "note": "Prev 3.6% y/y; expected to tick higher.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 16 Dec 16:30",
+   "tag": "USD",
+   "event": "US retail sales (Nov)",
+   "note": "Seen flat m/m; prev +0.2%. Flash PMIs at 17:45.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec ~06:20",
+   "tag": "CRYPTO",
+   "event": "Zcash NU8 mainnet upgrade",
+   "note": "Post-quantum addresses; timing depends on block height.",
+   "impact": "low"
+  },
+  {
+   "when": "Thu 17 Dec 15:00",
+   "tag": "GBP",
+   "event": "BoE rate decision",
+   "note": "Markets price ~86% odds of a hike to 4.25%; in a Reuters poll 30 of 56 economists saw a hold.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 17 Dec 16:15",
+   "tag": "EUR",
+   "event": "ECB rate decision",
+   "note": "Deposit rate seen up 25 bp to 2.75%.",
+   "impact": "high"
+  },
+  {
+   "when": "Fri 18 Dec 00:30",
+   "tag": "STOCKS",
+   "event": "Micron earnings",
+   "note": "Company guided to about $61.5B revenue; key read on chip demand.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 18 Dec 02:30",
+   "tag": "JPY",
+   "event": "Japan CPI (Nov)",
+   "note": "Core seen ~2.6%, prev 2.2%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 18 Dec",
+   "tag": "JPY",
+   "event": "BoJ rate decision",
+   "note": "Hike to 1.50% from 1.25% almost fully priced; USD/JPY near 162.",
+   "impact": "high"
+  },
+  {
+   "when": "Sun 20 Dec",
+   "tag": "CRYPTO",
+   "event": "LayerZero (ZRO) token unlock",
+   "note": "About $16M, 3.9% of circulating supply.",
+   "impact": "low"
+  }
+ ],
+ "sources": [
+  {
+   "title": "MQL5 – XAUUSD outlook, 15 Dec 2026",
+   "url": "https://www.mql5.com/en/blogs/post/784765"
+  },
+  {
+   "title": "Babypips – Financial & forex market recap, 14 Dec 2026",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+  },
+  {
+   "title": "Reuters/AOL – Asia stocks near 3-week low as Oracle offers little relief",
+   "url": "https://www.aol.com/articles/asia-stocks-near-3-week-015954000.html"
+  },
+  {
+   "title": "Reuters/AOL – Dollar at one-year high ahead of central bank moves",
+   "url": "https://www.aol.com/articles/dollar-one-high-pressure-ahead-012128000.html"
+  },
+  {
+   "title": "Saxo – Asia Market Quick Take, 15 Dec 2026",
+   "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+  },
+  {
+   "title": "Angel One – Crude oil prices, 15 Dec 2026",
+   "url": "https://www.angelone.in/news/commodities/crude-oil-prices-fall-today-as-supply-surplus-concerns-offset-saudi-output-cuts-december-15-2026"
+  },
+  {
+   "title": "TMGM – China retail sales and industrial production, November",
+   "url": "https://www.tmgm.com/en/analysis/market-news/article/chinas-retail-sales-rise-05-in-november-industrial-production-up-46-202612150206"
+  },
+  {
+   "title": "ActionForex – EUR/USD pivot points",
+   "url": "https://www.actionforex.com/markets/pivot-points/eurusd/"
+  },
+  {
+   "title": "Tickmill – EURUSD H4, 15 Dec 2026",
+   "url": "https://www.tickmill.com/blog/eurusd-h4-bearish-momentum-to-extend-15th-december-2026"
+  },
+  {
+   "title": "FOREX.com – Weekly technical outlook, 14 Dec 2026",
+   "url": "https://www.forex.com/en-au/news-and-analysis/us-dollar-gbp-usd-aud-usd-usd-jpy-gold-weekly-technical-outlook-12-14-2026/"
+  },
+  {
+   "title": "FXNX – Economic calendar, 15 Dec 2026",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "title": "CoinMarketCap – Cryptocurrency prices",
+   "url": "https://coinmarketcap.com/"
+  },
+  {
+   "title": "ChainCatcher/Bitget – Daily report, 15 Dec 2026",
+   "url": "https://www.chaincatcher.com/en/article/2312979"
+  },
+  {
+   "title": "FXStreet – Bitcoin's recovery stalls: what could drive BTC this week",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-recovery-stalls-what-could-drive-btc-this-week-202612141457"
+  },
+  {
+   "title": "KuCoin – Crypto market report, 15 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
+  }
+ ],
+ "generated_at": "2026-12-15 07:05 TRT"
+}

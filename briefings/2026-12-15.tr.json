@@ -1,0 +1,523 @@
+{
+ "lang": "tr",
+ "date": "2026-12-15",
+ "date_label": "Sal 15 Ara",
+ "headline1": "Piyasa havası:",
+ "headline2": "Dolar güçlü, teknolojide satış.",
+ "lede": "S&P 500'ün pazartesi teknoloji öncülüğünde %1,15 düşmesinin ardından dolar 21 ayın zirvesine yakın; altın 3.700 doların altında, bitcoin 45.600 dolar civarında. Zayıf Çin verileriyle Asya borsaları sabah ekside; günün ana verisi 16:30'daki ABD ÜFE.",
+ "snapshot_time": "Sal Asya seansı, 04:05–05:00 TSİ · US500 = Pzt kapanış · döviz gücü = 14 Ara Pzt seansı",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3.682,0",
+   "change_pct": 0.5
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1,0738",
+   "change_pct": -0.07
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1,2840",
+   "change_pct": -0.03
+  },
+  {
+   "symbol": "US500",
+   "price": "6.984,58",
+   "change_pct": -1.15
+  },
+  {
+   "symbol": "Brent",
+   "price": "84,09",
+   "change_pct": -0.81
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Güçlü dolar ve Fed artırım beklentisiyle pazartesi %1,8 düştükten sonra 3.682 dolarda dengeleniyor. 3.689,3 pivotunun hemen altında; ana risk 16:30'daki ABD ÜFE."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Yaygın dolar alımıyla Mart 2025'ten bu yana en zayıf seviyesi olan 1,0738'de. ActionForex'in yayımladığı 1,0756 günlük pivotunun altında; bugün ABD ÜFE, perşembe ECB kararı izleniyor."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Düşüş eğilimli",
+   "timeframe": "Günlük",
+   "resistance": [
+    "3.690–3.700",
+    "3.740–3.753",
+    "3.878 (50 günlük EMA)"
+   ],
+   "support": [
+    "3.640–3.654",
+    "3.625–3.629",
+    "3.571–3.590"
+   ],
+   "indicators": "RSI(14) ≈ 40 · 14/50/200 günlük EMA'ların (≈3.750 / 3.878 / 4.144) altında · günlük ADX ≈ 31",
+   "note": "Pazartesi 3.750'den 3.654'e gelen düşüş, eski 3.690–3.700 desteğini dirence çevirdi; fiyat bu bant ile cuma dibi 3.643 arasında."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Düşüş",
+   "timeframe": "4 saatlik / Günlük",
+   "resistance": [
+    "1,0756–1,0760",
+    "1,0845",
+    "1,0880–1,0900"
+   ],
+   "support": [
+    "1,0690 (%161,8 Fib uzantısı)",
+    "1,0650",
+    "1,0602 (Mart 2025 dibi)"
+   ],
+   "indicators": "RSI(14) ≈ 33 (Pzt) · 50/200 günlük ortalamaların (≈1,1046 / 1,1203) altında · ADX ≈ 33",
+   "note": "Fiyat geçen haftanın 1,0754 dibinin altında kapandı; 1,0756–1,0760 bölgesi destekten yakın dirence döndü."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "46.800–47.110",
+    "50.000",
+    "51.800 (%23,6 Fib)"
+   ],
+   "support": [
+    "45.000–45.050",
+    "43.009 (30 günün en düşük kapanışı)",
+    "40.800 (2026 dibi)"
+   ],
+   "indicators": "RSI(14) ≈ 32 (Pzt) · MACD histogramı pozitif, çizgi negatif · 20/50/200 günlük EMA'ların (≈52.570 / 61.340 / 69.600) altında",
+   "note": "Tepki 48.750 altında tıkandı ve fiyat 46.800 desteğini kaybetti; 24 saatlik dip 45.050, 45.000 seviyesinin hemen üzerinde."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,2900",
+    "1,2946–1,2965",
+    "1,3010"
+   ],
+   "support": [
+    "1,2776 (%61,8 Fib)",
+    "1,2709–1,2716",
+    "1,2632"
+   ],
+   "indicators": "Günlük momentum 30 çizgisini test ediyor · Nisan 2025'ten bu yana en zayıf fiyat",
+   "note": "1,2900 tabanı pazartesi kırıldı; grafikteki sonraki referans, 2025 yükselişinin %61,8 düzeltmesi olan 1,2776."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1.490–1.505",
+    "1.787 (50 günlük EMA)"
+   ],
+   "support": [
+    "1.366 (24 saatlik dip)",
+    "1.243 (5 Ara dibi)"
+   ],
+   "indicators": "RSI(14) düşüş öncesi ≈ 37 · 50/100/200 günlük EMA'ların (≈1.787 / 1.979 / 2.110) altında",
+   "note": "Ether 1.500 bölgesinden döndü ve bitcoin'den hızlı düştü; tüm ana hareketli ortalamalar fiyatın üzerinde."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3628.7",
+   "pivot": "3689.3",
+   "r1": "3724.4",
+   "bias": "below"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "USD",
+   "value": 0.46
+  },
+  {
+   "ccy": "JPY",
+   "value": 0.24
+  },
+  {
+   "ccy": "EUR",
+   "value": 0.04
+  },
+  {
+   "ccy": "CHF",
+   "value": -0.03
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.14
+  },
+  {
+   "ccy": "AUD",
+   "value": -0.59
+  }
+ ],
+ "tz": "TSİ",
+ "calendar": [
+  {
+   "time": "05:00",
+   "ccy": "CNY",
+   "event": "Çin aktivite verileri (Kasım) – açıklandı: perakende %0,5 (bekl. %0,7), sanayi üretimi %4,6 (bekl. %4,9)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "GBP",
+   "event": "İngiltere işsizlik ve ücretler – bekl. %4,6 / %3,4, önceki %4,6 / %3,6",
+   "impact": "high"
+  },
+  {
+   "time": "11:00",
+   "ccy": "TRY",
+   "event": "Merkezi yönetim bütçe dengesi (Kasım) – önceki 481,1 mlr TL açık",
+   "impact": "medium"
+  },
+  {
+   "time": "13:00",
+   "ccy": "EUR",
+   "event": "Almanya ZEW beklenti endeksi (Aralık) – bekl. 31,2, önceki 35,6",
+   "impact": "medium"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "ABD ÜFE (Kasım) – bekl. aylık −%0,2, çekirdek +%0,2; önceki +%0,3 / +%0,3",
+   "impact": "high"
+  },
+  {
+   "time": "21:15",
+   "ccy": "USD",
+   "event": "Fed üyesi Williams konuşuyor",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "ÇİN",
+   "text": "Kasımda perakende satışlar yıllık %0,5, sanayi üretimi %4,6 artarak beklentinin altında kaldı; yatırımlar yılbaşından bu yana %8,9 düştü. Avustralya doları bir yılın dibine yakın."
+  },
+  {
+   "tag": "FED",
+   "text": "St. Louis Fed Başkanı Musalem birkaç artışın daha gerekli göründüğünü söyledi; piyasa ocak artışına ~%83 olasılık veriyor, 10 yıllık getiri %4,86 civarında."
+  },
+  {
+   "tag": "HİSSE",
+   "text": "S&P 500, çip ve banka hisselerinin baskısıyla %1,15 düşüp 6.984,58'e geriledi; Nvidia %3,1 kaybetti. Oracle 22,1 milyar dolarlık gelirle beklentiyi aştı, seans sonrası yükseldi."
+  },
+  {
+   "tag": "PETROL",
+   "text": "Brent 84 dolara geriledi: 2027 arz fazlası beklentisi, Suudi üretimindeki %12'lik düşüşe ve Hürmüz'de nedeni İran ile ABD arasında tartışmalı tanker yangınlarına baskın geliyor."
+  },
+  {
+   "tag": "G20",
+   "text": "Trump bu akşam (ABD saatiyle) Miami'de Şi ile özel yemekte buluşuyor. Washington büyük bir duyuru beklemiyor; ticaret ateşkesi 10 Ocak'ta doluyor."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "04:00 TSİ · 24 saat (CoinMarketCap)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "45.652",
+    "change_pct": -4.31
+   },
+   {
+    "symbol": "ETH",
+    "price": "1.389,07",
+    "change_pct": -5.85
+   },
+   {
+    "symbol": "SOL",
+    "price": "55,78",
+    "change_pct": -3.08
+   },
+   {
+    "symbol": "XRP",
+    "price": "0,7477",
+    "change_pct": -5.1
+   },
+   {
+    "symbol": "BNB",
+    "price": "435,53",
+    "change_pct": -3.31
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin, ABD teknoloji hisselerindeki satışla yaklaşık %4 düşüp 45.000'li seviyelerin ortasına indi, 45.050'yi gördü. Korku & Açgözlülük endeksi 5'te."
+   },
+   {
+    "tag": "ETF",
+    "text": "Öncü verilere göre ABD spot fonlarından pazartesi yaklaşık 135 mn $ (bitcoin) ve 37 mn $ (ether) çıktı; bitcoin ETF'leri geçen hafta 571 mn $ giriş almıştı."
+   },
+   {
+    "tag": "LİKİDASYON",
+    "text": "24 saatte yaklaşık 169 mn $'lık kripto vadeli pozisyonu tasfiye oldu; üçte ikisi uzun pozisyondu. Bitcoin'in payı ~82 mn $, ether'in 24 mn $."
+   },
+   {
+    "tag": "STABLECOIN",
+    "text": "ABD bankacılık düzenleyicisi OCC, 18 Ocak 2027'de yürürlüğe girecek GENIUS Yasası kapsamında stablecoin ihraç lisansı başvurularını almaya başladı."
+   },
+   {
+    "tag": "ZCASH",
+    "text": "Zcash'in NU8 güncellemesi perşembe 06:20 TSİ civarında bekleniyor; kuantuma dayanıklı adresler geliyor, Sapling havuzu yeni yatırımlara kapanıyor."
+   },
+   {
+    "tag": "KİLİT AÇILIMI",
+    "text": "Bugün yaklaşık 4,8 mn $'lık STRK kilidi açılıyor; çarşamba Arbitrum (≈9,3 mn $), perşembe Cronos (≈39 mn $) sırada."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Çar 16 Ara 10:00",
+   "tag": "GBP",
+   "event": "İngiltere TÜFE (Kasım)",
+   "note": "Önceki yıllık %3,6; bir miktar yükseliş bekleniyor.",
+   "impact": "high"
+  },
+  {
+   "when": "Çar 16 Ara 16:30",
+   "tag": "USD",
+   "event": "ABD perakende satışlar (Kasım)",
+   "note": "Aylık değişim beklenmiyor; önceki +%0,2. Öncü PMI'lar 17:45'te.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 17 Ara ~06:20",
+   "tag": "KRİPTO",
+   "event": "Zcash NU8 ana ağ güncellemesi",
+   "note": "Kuantum sonrası adresler; saat blok yüksekliğine bağlı.",
+   "impact": "low"
+  },
+  {
+   "when": "Per 17 Ara 14:00",
+   "tag": "TCMB",
+   "event": "Aralık PPK toplantı özeti",
+   "note": "Faiz %36'da sabit; indirim zamanlamasına dair ipuçları aranacak.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 17 Ara 15:00",
+   "tag": "GBP",
+   "event": "BoE faiz kararı",
+   "note": "Piyasa %4,25'e artırıma ~%86 olasılık veriyor; Reuters anketinde 56 ekonomistin 30'u sabit bekliyor.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 17 Ara 16:15",
+   "tag": "EUR",
+   "event": "ECB faiz kararı",
+   "note": "Mevduat faizinin 25 bp artışla %2,75'e çıkması bekleniyor.",
+   "impact": "high"
+  },
+  {
+   "when": "Cum 18 Ara 00:30",
+   "tag": "HİSSE",
+   "event": "Micron bilançosu",
+   "note": "Şirketin gelir öngörüsü ~61,5 mlr $; çip talebi için kritik gösterge.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 18 Ara 02:30",
+   "tag": "JPY",
+   "event": "Japonya TÜFE (Kasım)",
+   "note": "Çekirdek ~%2,6 bekleniyor, önceki %2,2.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 18 Ara",
+   "tag": "JPY",
+   "event": "BoJ faiz kararı",
+   "note": "%1,25'ten %1,50'ye artırım neredeyse tam fiyatlandı; USD/JPY 162'ye yakın.",
+   "impact": "high"
+  }
+ ],
+ "turkey": {
+  "snapshot_time": "14 Ara kapanış (Aposto, 23:41) · Borsa İstanbul bugün 10:00'da açılıyor",
+  "summary": "BIST 100 haftanın ilk gününü %1,04 yükselişle 10.888,30 puandan tamamladı; gün içinde 10.988'i görse de 11.000'i aşamadı, bankacılık endeksi ise %0,48 geriledi. Gece Miami'deki Erdoğan–Trump görüşmesinin ardından Trump, F-35 konusunda anlaşıldığını söyledi; ayrıntılar henüz resmileşmedi. Bugün 09:00'da asgari ücret komisyonu toplanıyor, 11:00'de Kasım bütçe dengesi açıklanıyor.",
+  "snapshot": [
+   {
+    "symbol": "USD/TRY",
+    "price": "51,23",
+    "change_pct": 0.08
+   },
+   {
+    "symbol": "EUR/TRY",
+    "price": "55,07",
+    "change_pct": -0.11
+   },
+   {
+    "symbol": "BIST 100",
+    "price": "10.888,30",
+    "change_pct": 1.04
+   },
+   {
+    "symbol": "BIST BANKA",
+    "price": "14.016,92",
+    "change_pct": -0.48
+   },
+   {
+    "symbol": "GRAM ALTIN",
+    "price": "6.075 ₺",
+    "change_pct": -1.38
+   }
+  ],
+  "news": [
+   {
+    "tag": "DİPLOMASİ",
+    "text": "Trump, Miami'deki görüşmede F-35'te Türkiye ile anlaştıklarını ve S-400'lerin Türkiye'de kalmayacağını söyledi; uçak sayısı ve takvim açıklanmadı."
+   },
+   {
+    "tag": "BORSA",
+    "text": "Holding endeksi %1,73, sanayi %1,24 yükseldi, madencilik %2,95 düştü; endekse en çok katkı Tüpraş, ASELSAN ve BİM'den geldi. Analistlerin izlediği bölgeler 10.700–10.800 ve 11.000–11.100."
+   },
+   {
+    "tag": "TCMB",
+    "text": "Hesaplamalara göre TCMB toplam rezervleri 11 Aralık haftasında 4,2 milyar dolar artarak 144,4 milyar dolara çıktı; ocak zirvesi 218,2 milyar dolardı."
+   },
+   {
+    "tag": "VERGİ",
+    "text": "Bakan Şimşek, 2027'de vergi ve harçların yeniden değerleme oranı yerine enflasyon hedefine göre artırılmasını bütçe imkânları dahilinde değerlendireceklerini söyledi."
+   },
+   {
+    "tag": "KAP",
+    "text": "İş Bankası yıllık yurt dışı ihraç tavanları için SPK'ya başvurdu (6 mlr $ tahvil, 3 mlr $ sürdürülebilir borçlanma); Zorlu Enerji, Zorlu Yenilenebilir'i kolaylaştırılmış usulde devralmak istiyor."
+   },
+   {
+    "tag": "REGÜLASYON",
+    "text": "Bugünkü Resmî Gazete'de zorunlu trafik sigortası tarife ve genel şartları ile sigorta ve emeklilik şirketlerinin sermaye yeterliliği kuralları değişti."
+   }
+  ],
+  "upcoming": [
+   {
+    "when": "Sal 15 Ara 09:00",
+    "tag": "ÇALIŞMA",
+    "event": "Asgari Ücret Tespit Komisyonu 2. toplantısı",
+    "note": "2027 asgari ücret görüşmeleri.",
+    "impact": "medium"
+   },
+   {
+    "when": "Sal 15 Ara 11:00",
+    "tag": "HAZİNE",
+    "event": "Kasım merkezi yönetim bütçe dengesi",
+    "note": "Önceki 481,1 mlr TL açık; Ocak–Ekim açığı 2,32 trn TL.",
+    "impact": "medium"
+   },
+   {
+    "when": "Çar 16 Ara 10:00",
+    "tag": "TCMB",
+    "event": "Konut fiyat endeksi (Kasım)",
+    "note": "Ekim: aylık %0,7, yıllık %21,1.",
+    "impact": "low"
+   },
+   {
+    "when": "Per 17 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "Konut satış istatistikleri (Kasım)",
+    "note": "Önceki: 131.072 adet, yıllık −%23,3.",
+    "impact": "low"
+   },
+   {
+    "when": "Per 17 Ara 14:00",
+    "tag": "TCMB",
+    "event": "Aralık PPK toplantı özeti",
+    "note": "Politika faizi %36'da sabit tutulmuştu.",
+    "impact": "medium"
+   },
+   {
+    "when": "Per 17 Ara 14:30",
+    "tag": "TCMB",
+    "event": "Haftalık rezerv ve yabancı işlemleri",
+    "note": "Önceki hafta brüt rezerv 140,3 mlr $.",
+    "impact": "low"
+   },
+   {
+    "when": "Paz 20 Ara",
+    "tag": "BÜTÇE",
+    "event": "2027 bütçesi TBMM Genel Kurulu oylaması",
+    "note": "Yeni yıl mali çerçevesi.",
+    "impact": "low"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "MQL5 – XAUUSD outlook, 15 Dec 2026",
+   "url": "https://www.mql5.com/en/blogs/post/784765"
+  },
+  {
+   "title": "Babypips – Financial & forex market recap, 14 Dec 2026",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+  },
+  {
+   "title": "Reuters/AOL – Asia stocks near 3-week low as Oracle offers little relief",
+   "url": "https://www.aol.com/articles/asia-stocks-near-3-week-015954000.html"
+  },
+  {
+   "title": "Saxo – Asia Market Quick Take, 15 Dec 2026",
+   "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+  },
+  {
+   "title": "Angel One – Crude oil prices, 15 Dec 2026",
+   "url": "https://www.angelone.in/news/commodities/crude-oil-prices-fall-today-as-supply-surplus-concerns-offset-saudi-output-cuts-december-15-2026"
+  },
+  {
+   "title": "ActionForex – EUR/USD pivot points",
+   "url": "https://www.actionforex.com/markets/pivot-points/eurusd/"
+  },
+  {
+   "title": "Tickmill – EURUSD H4, 15 Dec 2026",
+   "url": "https://www.tickmill.com/blog/eurusd-h4-bearish-momentum-to-extend-15th-december-2026"
+  },
+  {
+   "title": "FOREX.com – Weekly technical outlook, 14 Dec 2026",
+   "url": "https://www.forex.com/en-au/news-and-analysis/us-dollar-gbp-usd-aud-usd-usd-jpy-gold-weekly-technical-outlook-12-14-2026/"
+  },
+  {
+   "title": "FXNX – Economic calendar, 15 Dec 2026",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "title": "CoinMarketCap – Cryptocurrency prices",
+   "url": "https://coinmarketcap.com/"
+  },
+  {
+   "title": "ChainCatcher/Bitget – Daily report, 15 Dec 2026",
+   "url": "https://www.chaincatcher.com/en/article/2312979"
+  },
+  {
+   "title": "FXStreet – Bitcoin's recovery stalls: what could drive BTC this week",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-recovery-stalls-what-could-drive-btc-this-week-202612141457"
+  },
+  {
+   "title": "Aposto – 14 Aralık 2026 piyasa kapanışı",
+   "url": "https://aposto.com/piyasalar/kapanis/2026-12-14"
+  },
+  {
+   "title": "BS Finans – Borsa İstanbul akşam baskısı, 14 Aralık 2026",
+   "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-14-aralik-2026/"
+  },
+  {
+   "title": "Bloomberg HT – Şimşek: vergi ve harçlarda enflasyon hedefi",
+   "url": "https://www.bloomberght.com/simsek-vergi-ve-harclarda-enflasyon-hedeflerini-esas-almayi-degerlendirecegiz-3797546"
+  },
+  {
+   "title": "Yeni Şafak – Erdoğan ve Trump görüştü",
+   "url": "https://yenisafak.com/dunya/erdogan-ve-trump-gorustu-f-35te-anlastik-4882945"
+  }
+ ],
+ "generated_at": "2026-12-15 07:05 TSİ"
+}
