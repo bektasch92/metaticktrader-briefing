@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-18",
+ "date_label": "Fri 18 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Central banks split, dollar eases.",
+ "lede": "The ECB raised its deposit rate to 2.75%, the Bank of England unexpectedly held at 4% on a 5-4 vote, and the Bank of Japan lifted rates to 1.5% overnight, the highest since 1995. Wall Street had its second-best day of 2026 on a chip rally, but Nasdaq futures slipped in Asia after Micron's revenue outlook fell short.",
+ "snapshot_time": "Fri Asian session, ~05:00–06:00 TRT · US500 and Brent = Thu close · currency strength = Thu 17 Dec session",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,680",
+   "change_pct": -0.4
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0731",
+   "change_pct": 0.01
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2785",
+   "change_pct": -0.06
+  },
+  {
+   "symbol": "US500",
+   "price": "7,196.60",
+   "change_pct": 3.19
+  },
+  {
+   "symbol": "Brent",
+   "price": "87.51",
+   "change_pct": 1.54
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Gained about 1% on Thursday to near 3,713 as the dollar eased, then slipped to about 3,680 in Asia, below the 3,692.1 pivot. US Michigan sentiment and inflation expectations (18:00 TRT) are today's main risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Bounced from Wednesday's 21-month low after the ECB hike and a softer dollar, closing near 1.0730. Flat in Asia; no confirmed daily pivot today. The US Michigan release at 18:00 TRT is the main event."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "3,692–3,700",
+    "3,720",
+    "3,741–3,750"
+   ],
+   "support": [
+    "3,664",
+    "3,643",
+    "3,614"
+   ],
+   "indicators": "RSI(14) ≈ 50 on 4H · below daily 50/200 EMAs (≈3,856 / 4,130)",
+   "note": "Thursday's rebound stalled just under 3,720 and price has slipped back below the pivot; the 3,614–3,750 range from this week still frames the chart."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "1.0755 (38.2% Fib)",
+    "1.0766–1.0768",
+    "1.0790"
+   ],
+   "support": [
+    "1.0720 (23.6% Fib)",
+    "1.0700",
+    "1.0663"
+   ],
+   "indicators": "4H: below 50-period EMA (≈1.0768) · daily RSI was oversold (≈28) on Wednesday",
+   "note": "The pair has recovered from the 1.0663 cycle low but remains under Wednesday's 1.0766 high, which capped the latest leg lower."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "45,700–45,900",
+    "46,300",
+    "47,750"
+   ],
+   "support": [
+    "44,800",
+    "43,000",
+    "42,500"
+   ],
+   "indicators": "Daily RSI(14) ≈ 27 on Thu · below 20/50/200-day EMAs (≈50,500 / 59,450 / 68,940)",
+   "note": "Thursday's bounce topped near 46,300 and faded back towards 44,500 in Asia; price remains far below every major moving average."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.2800",
+    "1.2815",
+    "1.2900"
+   ],
+   "support": [
+    "1.2730",
+    "1.2714",
+    "1.2700"
+   ],
+   "indicators": "Momentum near oversold after five straight down sessions · 4H RSI(14) ≈ 29 on Wednesday",
+   "note": "Sterling spiked to 1.2714 after the BoE hold, a 20-month low, then recovered to the 1.2790 area; 1.2800–1.2815 is the first ceiling."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3664.3",
+   "pivot": "3692.1",
+   "r1": "3741.3",
+   "bias": "below"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "AUD",
+   "value": 0.52
+  },
+  {
+   "ccy": "CHF",
+   "value": 0.18
+  },
+  {
+   "ccy": "EUR",
+   "value": 0.06
+  },
+  {
+   "ccy": "JPY",
+   "value": -0.06
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.2
+  },
+  {
+   "ccy": "USD",
+   "value": -0.49
+  }
+ ],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "09:30",
+   "ccy": "JPY",
+   "event": "BoJ Governor Ueda press conference after hike to 1.50%",
+   "impact": "high"
+  },
+  {
+   "time": "10:00",
+   "ccy": "GBP",
+   "event": "UK retail sales (Nov) – exp −0.2% m/m, prev +0.7%",
+   "impact": "medium"
+  },
+  {
+   "time": "14:00",
+   "ccy": "GBP",
+   "event": "CBI industrial trends orders (Dec) – exp −13, prev −12",
+   "impact": "low"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "US current account (Q3) – exp −$328bn, prev −$246bn",
+   "impact": "low"
+  },
+  {
+   "time": "18:00",
+   "ccy": "USD",
+   "event": "Michigan sentiment, final (Dec) – exp 55.7, prev 51.5; 1-yr inflation exp 3.5%",
+   "impact": "medium"
+  },
+  {
+   "time": "18:00",
+   "ccy": "USD",
+   "event": "US leading index (Nov) – exp −0.1%, prev −0.3%",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "CENTRAL BANKS",
+   "text": "ECB lifted its deposit rate to 2.75% and sees 3.1% inflation in 2026 and 2027. The BoE held at 4% with four members voting to hike."
+  },
+  {
+   "tag": "BOJ",
+   "text": "The Bank of Japan raised rates a quarter point to 1.5%, its third hike this year. The yen stayed weak near 161.4 per dollar."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "S&P 500 rose 3.19% and Nvidia 11.75% as chips rebounded. Micron fell about 7% after hours on a revenue forecast below estimates."
+  },
+  {
+   "tag": "US DATA",
+   "text": "Jobless claims fell to 181K against 190K expected, while the Philly Fed index slid to 2.3. The 10-year yield rose to around 4.99%."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent added 1.5% to $87.51 after another tanker was lost near Bab al-Mandab, keeping Middle East shipping risk in focus."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "05:09 TRT · 24h (Benzinga)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "44,922",
+    "change_pct": 0.34
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,441",
+    "change_pct": 0.39
+   },
+   {
+    "symbol": "SOL",
+    "price": "55.79",
+    "change_pct": -0.43
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7669",
+    "change_pct": 0.75
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.0458",
+    "change_pct": 0.52
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin rose about 4.5% on Thursday to near $46,000 with the tech rally, then eased towards $44,500 in Asia. Sentiment remains in extreme fear."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin funds lost $281.6m on Wednesday, a fifth day of outflows worth about $1.06bn; their holdings are at the lowest since May 2025."
+   },
+   {
+    "tag": "ETHEREUM",
+    "text": "Ether jumped nearly 10% on Thursday after SEC staff said some DeFi lending is not a securities transaction; the view is non-binding."
+   },
+   {
+    "tag": "SECURITY",
+    "text": "Ethereum Foundation researchers flagged a possible new attack on elliptic-curve cryptography. It is theoretical; Circle launched post-quantum key registration."
+   },
+   {
+    "tag": "ALTCOINS",
+    "text": "MultiversX (EGLD) surged roughly 28% after Upbit lifted its warning, and Zcash activated its NU8 network upgrade."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "LayerZero (ZRO, about $16m, 3.9% of supply) and BR (about $11m, 13.7%) have token unlocks on Sunday 20 Dec."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Sun 20 Dec",
+   "tag": "CRYPTO",
+   "event": "ZRO and BR token unlocks",
+   "note": "About $16m and $11m respectively.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 21 Dec 04:15",
+   "tag": "CNY",
+   "event": "China loan prime rate",
+   "note": "Prev 3.00%; no change expected.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 22 Dec 03:30",
+   "tag": "AUD",
+   "event": "RBA meeting minutes",
+   "note": "Detail on the December decision.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 22 Dec 18:00",
+   "tag": "USD",
+   "event": "US consumer confidence (Dec)",
+   "note": "Conference Board survey.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "US core PCE and final Q3 GDP",
+   "note": "Core PCE prev 3.3% y/y; the Fed's preferred inflation gauge.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 24 Dec",
+   "tag": "JPY",
+   "event": "Speech by BoJ Governor Ueda",
+   "note": "First remarks after Friday's hike; holiday-thin trading.",
+   "impact": "low"
+  },
+  {
+   "when": "Fri 25 Dec",
+   "tag": "HOLIDAY",
+   "event": "Christmas Day",
+   "note": "Most Western markets closed; liquidity very thin.",
+   "impact": "low"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bloomberg/Swissinfo – Asian stocks rise, yen pares gain as BoJ hikes, 18 Dec 2026",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-rise,-yen-pares-gain-as-boj-hikes:-markets-wrap/92564074"
+  },
+  {
+   "title": "Reuters/Yahoo – Asian stocks rise after US tech rally, 18 Dec 2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html"
+  },
+  {
+   "title": "Babypips – Financial & forex market recap, 17 Dec 2026",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+  },
+  {
+   "title": "The Company Chronicle – US close, 17 Dec 2026",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+  },
+  {
+   "title": "FXStreet – BoJ raises rates to 1.5%, 18 Dec 2026",
+   "url": "https://www.fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"
+  },
+  {
+   "title": "FinScans – BoE holds at 4% in 5-4 vote",
+   "url": "https://finscans.com/news/2026/12/17/eurgbp-rallies-to-08396-as-boe-holds-rates-at-4-in-surprise"
+  },
+  {
+   "title": "MQL5 – XAUUSD outlook, 18 Dec 2026",
+   "url": "https://www.mql5.com/en/blogs/post/785269"
+  },
+  {
+   "title": "Mitrade – Gold rebounds above 3,700 as ECB hikes",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes"
+  },
+  {
+   "title": "TMGM/FXStreet – Euro extends ECB-driven recovery, 18 Dec 2026",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-extends-hawkish-ecb-inspired-recovery-from-ytd-low-vs-retreating-usd-202612180122"
+  },
+  {
+   "title": "TradingNews – GBP/USD after the BoE hold",
+   "url": "https://www.tradingnews.com/news/gbp-usd-1-2762-sinks-to-12-month-low-as-boe-holds-at-4-percent-on-5-4-vote-1-2900-usd-target-needs-1-2815"
+  },
+  {
+   "title": "Investing.com – Friday's US economic slate",
+   "url": "https://in.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5763653"
+  },
+  {
+   "title": "Kaohoon – Economic calendar 14–18 Dec 2026",
+   "url": "https://www.kaohooninternational.com/economics/596418"
+  },
+  {
+   "title": "Benzinga – Crypto market recap, 17 Dec 2026",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64280909/bitcoin-ethereum-xrp-dogecoin-crypto-market-recap-7"
+  },
+  {
+   "title": "Bitcoin.com – Bitcoin ETF outflows hit $1.06B",
+   "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 18 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+  },
+  {
+   "title": "TokenPost – Bitcoin daily trend, 17 Dec 2026",
+   "url": "https://tokenpost.com/news/investing/77332"
+  }
+ ],
+ "generated_at": "2026-12-18 07:20 TRT"
+}
