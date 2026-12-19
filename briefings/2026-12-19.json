@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-19",
+ "date_label": "Sat 19 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar firm, crypto bounces.",
+ "lede": "Gold and the euro ended the week lower as bets on another Fed hike and US 10-year yields near 5% kept the dollar firm, even as Wall Street rallied for a third day and the S&P 500 gained 3.3% on the week. Forex and gold are shut for the weekend; bitcoin climbed back towards $47,000 overnight with ether leading the crypto rebound.",
+ "snapshot_time": "Fri 18 Dec close · forex, gold and stocks closed for the weekend",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,656.9",
+   "change_pct": -0.99
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0665",
+   "change_pct": -0.55
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2764",
+   "change_pct": -0.24
+  },
+  {
+   "symbol": "US500",
+   "price": "7,301.33",
+   "change_pct": 1.46
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.01",
+   "change_pct": 0.39
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Lost about 1% on Friday to 3,656.9 as Fed hike bets and higher yields lifted the dollar, a second weekly fall. It closed below Monday's 3,665.8 pivot; US PCE on Wednesday is next week's key risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Slipped 0.55% to about 1.0665 on Friday, back near its 21-month low of 1.0662 as the Fed–ECB gap favoured the dollar. No confirmed pivot; Wednesday's US PCE is the main risk."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,704–3,713",
+    "3,767",
+    "3,854"
+   ],
+   "support": [
+    "3,612–3,627",
+    "3,600",
+    "3,455"
+   ],
+   "indicators": "Below 50-week EMA (~4,132) · above 200-week EMA (~3,337) · Mon pivot 3,665.8",
+   "note": "Friday's rejection from 3,713 keeps price inside a range above the mid-December low, within a broader downtrend from the November high."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily / Weekly",
+   "resistance": [
+    "1.0746–1.0755",
+    "1.0905 (61.8% Fib)"
+   ],
+   "support": [
+    "1.0662 (21-month low)",
+    "1.0585 (78.6% Fib)",
+    "1.0509"
+   ],
+   "indicators": "Weekly RSI at its lowest since 2015 · ~2.8% below 50-day average",
+   "note": "Friday's failed bounce from 1.0746 returned price to the floor of its multi-week downtrend, testing the lower edge of the 2022 uptrend."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "47,400",
+    "49,100–49,200",
+    "50,000"
+   ],
+   "support": [
+    "45,550",
+    "43,800–44,000",
+    "42,600"
+   ],
+   "indicators": "RSI(14) ≈ 30 on 18 Dec · below 20-day (~49,200), 50-day (~60,900) and 200-day (~69,050) SMA",
+   "note": "Weekend rebound from the 43,800 area is so far a correction inside a descending channel; all main averages slope lower overhead."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.2809–1.2818",
+    "1.3025",
+    "1.3100 (50-day EMA)"
+   ],
+   "support": [
+    "1.2700–1.2713",
+    "1.2636",
+    "1.2552"
+   ],
+   "indicators": "Below 50-day EMA (~1.31) and 200-day EMA (~1.33) since 9 Nov",
+   "note": "Three weekly declines leave the pound about half a cent above a 20-month low, with Friday's spike above 1.28 quickly faded."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3618.2",
+   "pivot": "3665.8",
+   "r1": "3704.4",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "New York Fed's Williams said AI-driven inflation may call for higher rates; futures price roughly an 85% chance of a January hike."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "S&P 500 rose 1.46% to 7,301 on Friday, a third straight gain and +3.3% for the week, even as Micron fell 6.2% on a slower growth outlook."
+  },
+  {
+   "tag": "RATES",
+   "text": "US 10-year yield ended near 4.98%, up from 4.88% a week earlier; the dollar index held above 106, near a 21-month high."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent settled at $90.01, up 0.4% on the day and about 6.2% on the week, as attacks on Middle East tankers revived supply worries."
+  },
+  {
+   "tag": "BOJ",
+   "text": "The Bank of Japan lifted rates to 1.5% on a 7-2 vote without signalling timing for the next move; USD/JPY stayed near 162."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "~07:00 TRT Sat · 24h (CoinGecko)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "46,930",
+    "change_pct": 3.4
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,558.55",
+    "change_pct": 7.3
+   },
+   {
+    "symbol": "SOL",
+    "price": "59.86",
+    "change_pct": 5.6
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7907",
+    "change_pct": 2.2
+   },
+   {
+    "symbol": "BNB",
+    "price": "451.59",
+    "change_pct": 2.8
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.0495",
+    "change_pct": 6.8
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin dipped near $44,000 on Friday, then recovered to around $47,000 by Saturday morning as about $162m of short positions were liquidated."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin funds lost about $236m on Friday (SoSoValue), taking seven-day outflows to roughly $1.13bn; ether funds took in about $34m."
+   },
+   {
+    "tag": "ETHEREUM",
+    "text": "Ether led the rebound, up about 7% over 24 hours to above $1,550, extending gains after SEC staff's non-binding view on some DeFi lending."
+   },
+   {
+    "tag": "POSITIONING",
+    "text": "JPMorgan says short interest in BlackRock's IBIT reached a record of about 4.2% of shares outstanding, showing heavy hedging."
+   },
+   {
+    "tag": "CORPORATE",
+    "text": "Block agreed a $1bn settlement over Bank Secrecy Act breaches; Metaplanet adjourned its shareholder meeting to 30 Dec after missing quorum."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "LayerZero (ZRO, about $16m) and BR (about $11m) token unlocks are due on Sunday 20 Dec."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Sun 20 Dec",
+   "tag": "CRYPTO",
+   "event": "ZRO and BR token unlocks",
+   "note": "About $16m and $11m respectively.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 21 Dec 04:15",
+   "tag": "CNY",
+   "event": "China loan prime rates",
+   "note": "Expected unchanged at 3.00% (1y) and 3.50% (5y).",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 21 Dec 18:00",
+   "tag": "EUR",
+   "event": "Euro-zone flash consumer confidence (Dec)",
+   "note": "First read on household mood after the ECB hike.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 22 Dec 03:30",
+   "tag": "AUD",
+   "event": "RBA meeting minutes",
+   "note": "RBA held the cash rate at 4.85% in December.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 22 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK final Q3 GDP",
+   "note": "Comes after the BoE's 5-4 hold at 4%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 22 Dec 18:00",
+   "tag": "USD",
+   "event": "US consumer confidence (Dec)",
+   "note": "Conference Board survey.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "US PCE (Nov), final Q3 GDP, durable goods",
+   "note": "Core PCE seen +0.2% m/m, 3.3% y/y; key input for a January Fed hike.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 24 Dec 02:30",
+   "tag": "JPY",
+   "event": "Tokyo CPI (Dec)",
+   "note": "Prev 2.8% headline, 2.9% core.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 24 Dec",
+   "tag": "HOLIDAY",
+   "event": "Christmas Eve",
+   "note": "German and Swiss markets shut; early close in US and UK.",
+   "impact": "low"
+  },
+  {
+   "when": "Fri 25 Dec",
+   "tag": "HOLIDAY",
+   "event": "Christmas Day",
+   "note": "US, UK and European markets closed; very thin liquidity.",
+   "impact": "low"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kitco – Gold spot price chart (Fri 18 Dec close, high/low)",
+   "url": "https://www.kitco.com/charts/gold"
+  },
+  {
+   "title": "FinanceFeeds – Gold slips for a second weekly loss on Fed hike bets",
+   "url": "https://financefeeds.com/gold-price-today-3656-friday-second-weekly-loss-fed-hike-bets-bull-3854-bear-3611/"
+  },
+  {
+   "title": "FXEmpire – Gold near $3,600 as hawkish Fed outlook weighs",
+   "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643"
+  },
+  {
+   "title": "Trading Economics – EUR/USD",
+   "url": "https://tradingeconomics.com/euro-area/currency"
+  },
+  {
+   "title": "FOREX.com – Euro 2027 outlook: EUR/USD near 21-month lows",
+   "url": "https://forex.com/ie/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026"
+  },
+  {
+   "title": "FXStreet – Three weekly falls take the pound from 1.31 to 1.28",
+   "url": "https://www.fxstreet.com/news/three-weekly-falls-in-a-row-take-the-pound-from-131-to-128-202612182230"
+  },
+  {
+   "title": "FXNX – Market notes, 18 Dec 2026",
+   "url": "https://fxnx.com/en/analysis/archive/2026-12-18"
+  },
+  {
+   "title": "RoboForex – Weekly technical forecast 21–25 December 2026",
+   "url": "https://roboforex.com/beginners/analytics/forex-forecast/forex-technical-analysis/technical-forecast-weekly-2026-12-18/"
+  },
+  {
+   "title": "The Company Chronicle – Stocks close higher for a third day (18 Dec)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "title": "EnergyNow – Oil rebounds more than 5% this week on tanker attacks",
+   "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+  },
+  {
+   "title": "Newsquawk – Week in Focus 21–24 December 2026",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  },
+  {
+   "title": "CoinDesk – Live updates, 18 Dec 2026",
+   "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+  },
+  {
+   "title": "CoinGecko – Cryptocurrency prices",
+   "url": "https://coingecko.com/en"
+  },
+  {
+   "title": "CoinCodex – BTC ETF outflows and realized losses",
+   "url": "https://coincodex.com/article/97226/bitcoin-price-update-btc-etf-outflows-hit-115b-as-realized-losses-reach-15-year-high/"
+  },
+  {
+   "title": "TokenPost – Bitcoin below key moving averages (18 Dec)",
+   "url": "https://www.tokenpost.com/news/investing/77968"
+  }
+ ],
+ "generated_at": "2026-12-19 07:15 TRT"
+}
