@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-20",
+  "date_label": "Sun 20 Dec",
+  "date_label_tr": "Paz 20 Ara",
+  "headline": "Market mood: Dollar takes the week.",
+  "headline_tr": "Piyasa havası: Haftanın galibi dolar.",
+  "extras": [
+   "weekly"
+  ]
+ },
+ {
   "date": "2026-12-19",
   "date_label": "Sat 19 Dec",
   "date_label_tr": "Cmt 19 Ara",
