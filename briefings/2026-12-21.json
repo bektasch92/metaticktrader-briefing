@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-21",
+ "date_label": "Mon 21 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar eases, oil firm.",
+ "lede": "Asian stocks opened Christmas week higher and the dollar slipped slightly after eight straight weekly gains, lifting gold about 0.5% and EUR/USD off its 21-month low. Brent climbed above $90 on fresh Middle East tanker attacks, while bitcoin drifted back towards $46,000.",
+ "snapshot_time": "05:00–06:15 TRT, Asian session · US500 = S&P 500 futures",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,675",
+   "change_pct": 0.5
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0689",
+   "change_pct": 0.22
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2791",
+   "change_pct": 0.14
+  },
+  {
+   "symbol": "US500",
+   "price": "7,381",
+   "change_pct": 0.1
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.77",
+   "change_pct": 0.8
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Up about 0.5% near 3,675 as the dollar eases, sitting just above its 3,666.7 pivot after a 2% weekly drop. Wednesday's US PCE is the main risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Bouncing to about 1.0689 from Friday's 21-month low of 1.0662, a touch below its 1.0691 pivot. Thin pre-holiday trade; Wednesday's US PCE is the key test."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,705–3,716",
+    "3,767",
+    "3,875–3,912"
+   ],
+   "support": [
+    "3,628–3,617",
+    "3,590",
+    "3,432–3,485"
+   ],
+   "indicators": "Below 20-day average (~3,689) · inside March downtrend channel · pivot 3,666.7",
+   "note": "Two weeks of selling pulled gold back to the middle of its descending channel; the late-November rebound has stalled below the 3,875–3,912 zone."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0719 (R1)",
+    "1.0746–1.0755",
+    "1.0886"
+   ],
+   "support": [
+    "1.0662 (21-month low)",
+    "1.0635 (S1)",
+    "1.0613"
+   ],
+   "indicators": "About 2.8% below 50-day average · below mid-line of descending channel",
+   "note": "Price is holding just above Friday's 21-month low after a ninth straight weekly loss, with 1.0755 capping recent bounces."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "46,541 (pivot)",
+    "47,350–47,450",
+    "49,100"
+   ],
+   "support": [
+    "45,555–45,640",
+    "42,450–42,600",
+    "39,900"
+   ],
+   "indicators": "Below 20-day (~47,900) and 50-day (~59,600) averages · ~34% below 200-day MA",
+   "note": "Sunday's failed push to about 47,450 left another lower high inside the descending channel that has framed December's decline."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Range",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,540–1,576",
+    "1,600",
+    "1,650–1,700"
+   ],
+   "support": [
+    "1,500",
+    "1,450",
+    "1,400"
+   ],
+   "indicators": "Above 20-day average (~1,474), below 50-day (~1,738)",
+   "note": "Ether broke a late-November falling trendline last week and is now retesting the 1,500 area after failing near 1,576."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3616.9",
+   "pivot": "3666.7",
+   "r1": "3704.8",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0635",
+   "pivot": "1.0691",
+   "r1": "1.0719",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "45,640",
+   "pivot": "46,541",
+   "r1": "47,344",
+   "bias": "below"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "AUD",
+   "value": 0.12
+  },
+  {
+   "ccy": "CHF",
+   "value": 0.09
+  },
+  {
+   "ccy": "EUR",
+   "value": 0.06
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.02
+  },
+  {
+   "ccy": "JPY",
+   "value": -0.11
+  },
+  {
+   "ccy": "USD",
+   "value": -0.16
+  }
+ ],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "04:00",
+   "ccy": "CNY",
+   "event": "PBoC loan prime rates (held at 3.0% / 3.5%)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "Consumer confidence, real-sector confidence & capacity use",
+   "impact": "low"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Chicago Fed National Activity Index",
+   "impact": "low"
+  },
+  {
+   "time": "18:00",
+   "ccy": "EUR",
+   "event": "Euro-zone flash consumer confidence (Dec)",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Futures price about an 83% chance of another Fed hike on 27 January; the 10-year Treasury yield sits near 4.99% ahead of Wednesday's PCE."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent rose to about $90.8 after Iran stepped up attacks on tankers and the Houthis struck a port in Saudi Arabia's Jazan."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "Asian shares extended Friday's Wall Street rally, with the Nikkei up 1.5%; Anthropic joins the Nasdaq 100 today after a 13% jump."
+  },
+  {
+   "tag": "TECH",
+   "text": "The US Senate approved tighter AI-chip export controls, sending the bill to the House as scrutiny of Nvidia's China sales grows."
+  },
+  {
+   "tag": "CHINA",
+   "text": "The PBoC left its one- and five-year loan prime rates at 3.0% and 3.5% for a 19th month."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "04:50 TRT · daily % change (Trading Economics)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "46,085",
+    "change_pct": -0.73
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,518.00",
+    "change_pct": -1.52
+   },
+   {
+    "symbol": "SOL",
+    "price": "58.98",
+    "change_pct": -0.84
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7707",
+    "change_pct": -0.87
+   },
+   {
+    "symbol": "ADA",
+    "price": "0.1310",
+    "change_pct": -1.08
+   },
+   {
+    "symbol": "LTC",
+    "price": "43.12",
+    "change_pct": -0.42
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin dipped to about $45,700 in Asian trade after failing near $47,450 on Sunday; the Fear & Greed gauge sits at 13, still extreme fear."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin funds lost about $902m in the week to 18 Dec, led by IBIT and FBTC; ether funds took in roughly $48m."
+   },
+   {
+    "tag": "OPTIONS",
+    "text": "Around $9.9bn of bitcoin options on Deribit expire on Christmas Day at 11:00 TRT, a potential source of volatility in thin markets."
+   },
+   {
+    "tag": "ALTCOINS",
+    "text": "Ether gained about 5% last week and ETH/BTC hit its strongest since late January; Hyperliquid, Chainlink and Litecoin rose 9–10%."
+   },
+   {
+    "tag": "QUANTUM",
+    "text": "Bitcoin developers are debating rival post-quantum upgrade proposals; Hyperliquid enabled SLH-DSA signatures on testnet and Starknet targets Q1 2027."
+   },
+   {
+    "tag": "REGULATION",
+    "text": "France's 2027 budget bill dropped planned taxes on stablecoin conversion gains and self-custody wallet reporting, though related proposals continue separately."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Tue 22 Dec 10:00",
+   "tag": "GBP",
+   "event": "UK final Q3 GDP",
+   "note": "Expected 0.7%; follows the BoE's 5–4 hold at 4%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 22 Dec 18:00",
+   "tag": "USD",
+   "event": "Conference Board consumer confidence (Dec)",
+   "note": "Household mood after the Fed's December hike.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "US PCE inflation (Nov), personal income/spending",
+   "note": "Core PCE seen +0.2% m/m after +0.3%; key input for a January hike.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "Final Q3 GDP & durable goods (Nov)",
+   "note": "GDP seen confirming 4.3% annualised; durables seen −0.5%.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 23 Dec 21:30",
+   "tag": "CAD",
+   "event": "Bank of Canada summary of deliberations",
+   "note": "Released after Canada's October GDP at 16:30.",
+   "impact": "low"
+  },
+  {
+   "when": "Thu 24 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "US stocks close early at 21:00 TRT; German and Swiss markets shut.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec 02:30",
+   "tag": "JPY",
+   "event": "Tokyo CPI (Dec) & jobless rate",
+   "note": "Tokyo core CPI seen at 3.2%; first data after the BoJ hike to 1.5%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec 11:00",
+   "tag": "CRYPTO",
+   "event": "Deribit quarterly BTC options expiry",
+   "note": "About $9.9bn notional; open interest ~210k BTC.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec",
+   "tag": "HOLIDAY",
+   "event": "Christmas Day",
+   "note": "US, UK and European markets closed; crypto keeps trading.",
+   "impact": "low"
+  }
+ ],
+ "week_ahead": {
+  "period": "21–25 Dec",
+  "intro": "A holiday-shortened week with thin liquidity: US PCE on Wednesday is the only top-tier release before markets close early on Christmas Eve and shut on Christmas Day. Fed hike pricing, Middle East shipping risks and a large bitcoin options expiry are the main swing factors.",
+  "themes": [
+   {
+    "tag": "FED",
+    "text": "Markets lean towards a January hike; a soft or hot core PCE could reshape that pricing and the dollar's eight-week winning run."
+   },
+   {
+    "tag": "LIQUIDITY",
+    "text": "Thin Christmas trading can exaggerate moves in gold and FX, especially around Wednesday's US data."
+   },
+   {
+    "tag": "OIL",
+    "text": "Attacks on tankers and Saudi infrastructure keep Brent above $90 and inflation worries alive."
+   },
+   {
+    "tag": "AI / TECH",
+    "text": "Anthropic's Nasdaq 100 debut and the House vote on chip export controls keep the AI trade in focus."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin's ~$9.9bn options expiry on 25 Dec and ETF flows follow a $902m weekly outflow."
+   }
+  ],
+  "events": [
+   {
+    "day": "Mon",
+    "time": "04:00",
+    "ccy": "CNY",
+    "event": "Loan prime rates",
+    "note": "Held at 3.0% (1y) and 3.5% (5y).",
+    "impact": "medium"
+   },
+   {
+    "day": "Mon",
+    "time": "18:00",
+    "ccy": "EUR",
+    "event": "Flash consumer confidence (Dec)",
+    "note": "First read after the ECB hike.",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "03:30",
+    "ccy": "AUD",
+    "event": "RBA meeting minutes",
+    "note": "Cash rate held at 4.85%.",
+    "impact": "low"
+   },
+   {
+    "day": "Tue",
+    "time": "10:00",
+    "ccy": "GBP",
+    "event": "Final Q3 GDP, public borrowing",
+    "note": "GDP exp 0.7%; borrowing seen ~£11bn.",
+    "impact": "medium"
+   },
+   {
+    "day": "Tue",
+    "time": "18:00",
+    "ccy": "USD",
+    "event": "Conference Board consumer confidence",
+    "note": "December survey.",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "02:50",
+    "ccy": "JPY",
+    "event": "BoJ October meeting minutes",
+    "note": "Policy rate now 1.5%.",
+    "impact": "low"
+   },
+   {
+    "day": "Wed",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "PCE inflation (Nov)",
+    "note": "Core exp +0.2% m/m, prev +0.3%; headline exp flat.",
+    "impact": "high"
+   },
+   {
+    "day": "Wed",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Final Q3 GDP, durable goods",
+    "note": "GDP exp 4.3%; durables exp −0.5%.",
+    "impact": "high"
+   },
+   {
+    "day": "Wed",
+    "time": "16:30",
+    "ccy": "CAD",
+    "event": "GDP (Oct)",
+    "note": "BoC summary of deliberations at 21:30.",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Initial jobless claims",
+    "note": "Early US close at 21:00 TRT.",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "02:30",
+    "ccy": "JPY",
+    "event": "Tokyo CPI (Dec)",
+    "note": "Core exp 3.2%.",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "11:00",
+    "ccy": "BTC",
+    "event": "Deribit options expiry",
+    "note": "~$9.9bn notional.",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "—",
+    "ccy": "ALL",
+    "event": "Christmas Day",
+    "note": "Most Western markets closed.",
+    "impact": "low"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Bloomberg via SWI swissinfo – Asian stocks track US peers higher, oil advances (21 Dec)",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-track-us-peers-higher,-oil-advances:-markets-wrap/92575480"
+  },
+  {
+   "title": "Reuters via Business Recorder – Shares rise in Asia; inflation and Nvidia remain a risk (21 Dec)",
+   "url": "https://www.brecorder.com/news/40454582/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk"
+  },
+  {
+   "title": "Saxo – Asia Market Quick Take, 21 Dec 2026",
+   "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+  },
+  {
+   "title": "Trading Economics – BTCUSD and cross rates",
+   "url": "https://tradingeconomics.com/btcusd:cur"
+  },
+  {
+   "title": "Myfxbook – EURUSD historical data",
+   "url": "https://www.myfxbook.com/forex-market/currencies/EURUSD-historical-data"
+  },
+  {
+   "title": "MetalCharts – XAU/USD historical data 2026",
+   "url": "https://metalcharts.org/xauusd-historical-data/2026"
+  },
+  {
+   "title": "CoinGlass – BTC price and daily candles",
+   "url": "https://www.coinglass.com/currencies/BTC"
+  },
+  {
+   "title": "FOREX.com – Gold price forecast: two-week selloff puts recovery at risk (19 Dec)",
+   "url": "https://www.forex.com/en/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk-12-19-2026/"
+  },
+  {
+   "title": "RoboForex – Weekly forecast 21–25 Dec: EURUSD, GBPUSD, USDJPY, gold, bitcoin",
+   "url": "https://roboforex.com/beginners/analytics/forex-forecast/forex-technical-analysis/technical-forecast-weekly-2026-12-18/"
+  },
+  {
+   "title": "DailyForex – Crypto market 21–25 Dec: altcoins rally as bitcoin lags",
+   "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/21st-to-25th-crypto-market-altcoins-rally-as-bitcoin-lags/252975"
+  },
+  {
+   "title": "CryptoTicker – Crypto market week 51: winners, losers and options expiry",
+   "url": "https://cryptoticker.io/en/crypto-market-week-51-2026-winners-losers-options-expiry/"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 21 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+  },
+  {
+   "title": "Newsquawk – Weekly economic release 21–25 Dec 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+  },
+  {
+   "title": "Trading Economics – Week ahead, 21 Dec",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+  },
+  {
+   "title": "FXStreet – PBOC leaves loan prime rates unchanged in December",
+   "url": "https://www.fxstreet.com/news/confirmed-pboc-leaves-loan-prime-rates-unchanged-in-december-202612210105"
+  }
+ ],
+ "generated_at": "2026-12-21 07:10 TRT"
+}
