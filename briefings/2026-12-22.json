@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-22",
+ "date_label": "Tue 22 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Yields bite.",
+ "lede": "US 10-year yields climbed back above 5% as traders priced a January Fed hike, knocking gold to a three-week low while Wall Street still logged a fourth straight gain. The dollar eased from its 21-month high but stays firm ahead of Wednesday's PCE inflation data.",
+ "snapshot_time": "Mon 21 Dec close (24:00 TRT)",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,617.8",
+   "change_pct": -1.08
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0696",
+   "change_pct": 0.29
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2771",
+   "change_pct": 0.01
+  },
+  {
+   "symbol": "US500",
+   "price": "7,349.2",
+   "change_pct": 0.66
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.61",
+   "change_pct": 0.66
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Rising Treasury yields and January hike bets dragged gold to about 3,612, its lowest since 2 Dec; it trades near 3,620, below the 3,640 pivot. Watch US consumer confidence at 18:00."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Recovered about half of Friday's drop as the dollar eased, then dipped back under 1.0700 in Asia; 1.0660 is the 21-month low. UK GDP 10:00, US confidence 18:00, PCE Wednesday."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,668 (R1)",
+    "3,675–3,690",
+    "3,745"
+   ],
+   "support": [
+    "3,600–3,612",
+    "3,580",
+    "3,525"
+   ],
+   "indicators": "RSI(14) ≈ 41 · below 20-day (~3,680) and 100-day (~4,100) averages · pivot 3,640.0",
+   "note": "Monday's bounce failed near 3,690, leaving another lower high, and price is now pressing the 3,600–3,612 floor."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0715–1.0720",
+    "1.0746–1.0755",
+    "1.0829 (21-day SMA)"
+   ],
+   "support": [
+    "1.0660–1.0665",
+    "1.0613",
+    "1.0533"
+   ],
+   "indicators": "RSI(14) ≈ 33 · below 50-day (~1.0961) and 200-day (~1.1327) SMAs · bullish RSI divergence on 4h",
+   "note": "The pair is holding just above its 21-month low; the slide from 1.0900 stays intact while 1.0750 caps rebounds."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish bias",
+   "timeframe": "4H",
+   "resistance": [
+    "1.2797–1.2803 (23.6% Fib)",
+    "1.2842–1.2847",
+    "1.2887"
+   ],
+   "support": [
+    "1.2716",
+    "1.2625",
+    "1.2553"
+   ],
+   "indicators": "Daily RSI ≈ 27 (oversold) · below 4h 50-SMA (~1.2842) and 200-EMA (~1.3041)",
+   "note": "Cable is basing in the mid-1.27s after a steep fall, with bounces repeatedly stalling near the 1.2800 area."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "45,500",
+    "46,800–47,000",
+    "48,700"
+   ],
+   "support": [
+    "44,500–44,700",
+    "43,400–43,800",
+    "42,550"
+   ],
+   "indicators": "Fear & Greed 12 (extreme fear) · below 20- and 50-day averages · ~64% under record high",
+   "note": "Monday's break below 45,500 extended the run of lower highs since Saturday's 47,440; Friday's 43,774 low is the next reference."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3589.9",
+   "pivot": "3640.0",
+   "r1": "3668.0",
+   "bias": "below"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "AUD",
+   "value": 0.35
+  },
+  {
+   "ccy": "CHF",
+   "value": 0.13
+  },
+  {
+   "ccy": "EUR",
+   "value": 0.09
+  },
+  {
+   "ccy": "USD",
+   "value": -0.16
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.17
+  },
+  {
+   "ccy": "JPY",
+   "value": -0.23
+  }
+ ],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "03:30",
+   "ccy": "AUD",
+   "event": "RBA meeting minutes (released)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "GBP",
+   "event": "UK final Q3 GDP (exp 0.7% q/q)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "Financial services confidence (Dec)",
+   "impact": "low"
+  },
+  {
+   "time": "18:00",
+   "ccy": "USD",
+   "event": "Conference Board consumer confidence (Dec)",
+   "impact": "high"
+  },
+  {
+   "time": "18:00",
+   "ccy": "USD",
+   "event": "Richmond Fed manufacturing index (Dec)",
+   "impact": "low"
+  },
+  {
+   "time": "21:00",
+   "ccy": "USD",
+   "event": "$16bn 20-year Treasury auction",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "The 10-year Treasury yield closed at 5.02% and the 2-year at 4.86%; futures put roughly 83–85% odds on a January Fed hike after hawkish Williams remarks."
+  },
+  {
+   "tag": "GOLD",
+   "text": "Spot gold fell about 1% to a three-week low; the RBA disclosed selling around 36 tonnes, its first sale in nearly three decades."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent settled at $90.61, up 0.66%, as vessels were hit near the Strait of Hormuz and Houthi strikes on southern Saudi Arabia intensified."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "The S&P 500 rose 0.66% to 7,349.16 for a fourth straight gain; Anthropic slid in its Nasdaq-100 debut amid lingering AI worries."
+  },
+  {
+   "tag": "FX",
+   "text": "The dollar index slipped about 0.2% to 106.2 but held near its 21-month peak; USD/JPY stays near 161.7 despite the BoJ's move to 1.5%."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "05:15 TRT · 24h (Benzinga ticker)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "45,074",
+    "change_pct": 0.19
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,488.76",
+    "change_pct": 0.2
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7528",
+    "change_pct": -0.1
+   },
+   {
+    "symbol": "SOL",
+    "price": "57.72",
+    "change_pct": -0.41
+   },
+   {
+    "symbol": "DOGE",
+    "price": "0.0475",
+    "change_pct": -0.51
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin lost about 3% on Monday, briefly touching roughly $44,550 before a late bounce; the Fear & Greed index sits at 12, extreme fear."
+   },
+   {
+    "tag": "ETF",
+    "text": "Preliminary Farside data show about $115m left US spot bitcoin ETFs on Monday, led by Fidelity's FBTC, after a $902m weekly outflow."
+   },
+   {
+    "tag": "TREASURY",
+    "text": "Strategy bought 1,500 BTC for $68.3m at about $45,551 each, triple its prior weekly pace; holdings now total 855,000 BTC."
+   },
+   {
+    "tag": "SECURITY",
+    "text": "A dozen DeFi and bridge exploits drained over $18m last week; Gala Games' bridge lost about $5.8m and GalaChain was paused."
+   },
+   {
+    "tag": "QUANTUM",
+    "text": "Aptos approved optional SLH-DSA post-quantum signatures and Sei passed a proposal to adopt ML-DSA-44, as quantum worries weigh on sentiment."
+   },
+   {
+    "tag": "OPTIONS",
+    "text": "Roughly $9.8bn of bitcoin options expire on Deribit on Christmas Day at 11:00 TRT, with holiday liquidity already thin."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Tue 22 Dec 18:00",
+   "tag": "USD",
+   "event": "Conference Board consumer confidence (Dec)",
+   "note": "First household mood read since the Fed's December hike.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "PCE inflation (Nov), personal income & spending",
+   "note": "Core seen +0.2% m/m, around 3.3–3.4% y/y; key for January hike odds.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 23 Dec 16:30",
+   "tag": "USD",
+   "event": "Q3 GDP (third estimate) & durable goods (Nov)",
+   "note": "Released alongside PCE.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 23 Dec 18:00",
+   "tag": "USD",
+   "event": "New home sales (Nov)",
+   "note": "Housing check with mortgage rates elevated.",
+   "impact": "low"
+  },
+  {
+   "when": "Thu 24 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "US stocks close early at 21:00 TRT; CME December bitcoin futures expire.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 24 Dec",
+   "tag": "JPY",
+   "event": "BoJ Governor Ueda speaks",
+   "note": "First remarks since the hike to 1.5%; yen near intervention-watch levels.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec 02:30",
+   "tag": "JPY",
+   "event": "Tokyo CPI (Dec) & jobless rate",
+   "note": "Early read on Japanese inflation after the BoJ move.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec 11:00",
+   "tag": "CRYPTO",
+   "event": "Deribit quarterly bitcoin options expiry",
+   "note": "About $9.8bn notional; token unlocks for MON (24 Dec) and XPL (25 Dec) too.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 25 Dec",
+   "tag": "HOLIDAY",
+   "event": "Christmas Day",
+   "note": "US, UK and most European markets closed; crypto trades 24/7.",
+   "impact": "low"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kitco – Gold and silver ease as Treasury yields breach 5%",
+   "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+  },
+  {
+   "title": "FXBrokerTrust – Gold hits three-week low as 10-year yield breaks 5%",
+   "url": "https://www.fxbrokertrust.com/insights/gold-hits-threeweek-low-as-10year-us-yield-breaks-5"
+  },
+  {
+   "title": "FXStreet via Mitrade – Gold falls to near $3,600 ahead of PCE",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612220928"
+  },
+  {
+   "title": "FXNX – Market notes, 21 Dec 2026",
+   "url": "https://fxnx.com/en/analysis/archive/2026-12-21"
+  },
+  {
+   "title": "Babypips – Financial & forex market recap, 21 Dec 2026",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+  },
+  {
+   "title": "FXStreet – Euro softens below 1.0700 on hawkish Fed rhetoric",
+   "url": "https://www.fxstreet.com/news/euro-softens-below-10700-on-hawkish-fed-rhetoric-us-pce-inflation-data-looms-202612220153"
+  },
+  {
+   "title": "TradingNews – EUR/USD bounces off 21-month low",
+   "url": "https://www.tradingnews.com/news/eur-usd-price-forecast-euro-bounces-to-1-0686-off-21-month-low-1-0784-usd-target-rides-on-pce"
+  },
+  {
+   "title": "FXStreet – British Pound holds near mid-1.2700s ahead of UK GDP, US PCE",
+   "url": "https://fxstreet.com/news/british-pound-struggles-near-mid-12700s-vs-usd-as-traders-eye-uk-gdp-us-pce-202612220210"
+  },
+  {
+   "title": "Saxo – Asia market quick take, 22 Dec 2026",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"
+  },
+  {
+   "title": "Eurasia Business News – Stock market today, 21 Dec 2026",
+   "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+  },
+  {
+   "title": "Iran International – Oil rises as attacks fuel supply concerns",
+   "url": "https://www.iranintl.com/en/202612215343"
+  },
+  {
+   "title": "Benzinga – Bitcoin, Ethereum, XRP slide amid extreme fear",
+   "url": "https://benzinga.com/crypto/cryptocurrency/26/12/64364064/bitcoin-ethereum-xrp-dogecoin-crypto-market-11"
+  },
+  {
+   "title": "Invezz – Bitcoin slips from weekend high as Strategy triples weekly buy",
+   "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 22 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-22-2026"
+  },
+  {
+   "title": "The Vanderbilt Report – Week ahead, 21–27 Dec 2026",
+   "url": "https://vanderbiltreport.com/week-ahead-december-21-27-2026/"
+  }
+ ],
+ "generated_at": "2026-12-22 07:25 TRT"
+}
