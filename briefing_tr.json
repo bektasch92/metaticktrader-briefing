@@ -1,46 +1,41 @@
 {
  "lang": "tr",
- "date": "2026-12-23",
- "date_label": "Çar 23 Ara",
+ "date": "2026-12-24",
+ "date_label": "Per 24 Ara",
  "headline1": "Piyasa havası:",
- "headline2": "Petrol yukarı, teknoloji aşağı.",
- "lede": "Körfez'deki tanker saldırıları Brent'i %3,6 artışla 93,90 dolara taşırken çip ihracatı yasası Wall Street'in dört günlük yükseliş serisini bitirdi. Ons altın bir ayın dibinden toparlanıp 3.600 dolar civarında dengelenirken bitcoin bugünkü ABD PCE verisi öncesinde 48.000 doların üzerine fırladı.",
- "snapshot_time": "06:30 TSİ · US500 ve Brent salı kapanışı",
+ "headline2": "Bayram sakinliği.",
+ "lede": "Yapay zekâ hisselerindeki toparlanma ve Trump'ın çip yasasına mesafeli duruşuyla Wall Street %0,8 yükselirken, İran'a yakın vadede saldırı olmayacağı açıklamasıyla Brent %3,5 geriledi. Beklentiyle uyumlu ama üç yılın zirvesindeki çekirdek PCE, Fed'in ocakta faiz artırma olasılığını %86 civarında tutarken piyasalar Noel öncesi sığlaşıyor.",
+ "snapshot_time": "07:00 TSİ · US500 ve Brent: çarşamba kapanışı",
  "snapshot": [
   {
    "symbol": "XAUUSD",
-   "price": "3.604,0",
-   "change_pct": -0.06
+   "price": "3.620,3",
+   "change_pct": 0.01
   },
   {
    "symbol": "EURUSD",
-   "price": "1,0702",
+   "price": "1,0670",
    "change_pct": 0.0
   },
   {
-   "symbol": "GBPUSD",
-   "price": "1,2783",
-   "change_pct": -0.1
-  },
-  {
    "symbol": "US500",
-   "price": "7.318,1",
-   "change_pct": -0.42
+   "price": "7.378,4",
+   "change_pct": 0.82
   },
   {
    "symbol": "Brent",
-   "price": "93,90",
-   "change_pct": 3.69
+   "price": "90,65",
+   "change_pct": -3.46
   }
  ],
  "focus": [
   {
    "symbol": "XAUUSD",
-   "text": "%5'lik ABD tahvil faizleri ve ocak faiz artırımı beklentisi onsu bir ayın en düşüğü olan 3.568'e itti; fiyat 3.604 civarına toparlanarak 3.600,6 pivotunun hemen üzerine çıktı. PCE ve GSYH 16:30'da."
+   "text": "Zayıflayan dolar ve sert düşen dayanıklı mal siparişleriyle 3.568 dolarlık aylık dipten 3.620 civarına toparlandı; 21 günlük ortalamanın (~3.680) altında. Noel arifesinde işlemler sığ, ABD borsaları erken kapanıyor."
   },
   {
    "symbol": "EURUSD",
-   "text": "Dolar endeksi 21 ayın zirvesine yakın 106 civarında dururken parite 1,0702'de yatay; 1,0698 pivotunun hemen üzerinde, 2026 dibi 1,0663. PCE, GSYH ve işsizlik başvuruları 16:30'da."
+   "text": "Bu hafta üç kez test edilen 1,0658–1,0669 tabanının hemen üzerinde, 1,0670'te yatay. Sıcak PCE doları destekliyor; Almanya tatilde, günün ana riski BoJ Başkanı Ueda'nın konuşması."
   }
  ],
  "technicals": [
@@ -49,57 +44,58 @@
    "trend": "Düşüş eğilimli",
    "timeframe": "Günlük",
    "resistance": [
-    "3.633 (R1)",
-    "3.677 (21 günlük SMA)",
-    "3.837 (50 günlük SMA)"
+    "3.625–3.635",
+    "3.680 (21 günlük SMA)",
+    "3.826 (50 günlük SMA)"
    ],
    "support": [
-    "3.568 (aralık dibi)",
-    "3.450"
+    "3.565–3.582",
+    "3.550",
+    "3.511–3.528"
    ],
-   "indicators": "RSI(14) ≈ 40 · 21, 50, 100 ve 200 günlük SMA'ların altında (200 günlük ≈ 4.243)",
-   "note": "Fiyat yeni aylık dibin ardından 3.600 civarında dengeleniyor; aralıktaki tepkiler 21 günlük ortalamanın altında tıkandı."
+   "indicators": "RSI(14) ≈ 43 · 21, 50, 100 ve 200 günlük SMA'ların altında (200 günlük ≈ 4.237)",
+   "note": "3.565–3.582 bölgesinde olası bir ikili dip oluşuyor; ancak yükselen kamanın aşağı kırılmasının ardından fiyat tüm ana ortalamaların altında kalıyor."
   },
   {
    "symbol": "EURUSD",
    "trend": "Düşüş",
-   "timeframe": "Günlük",
+   "timeframe": "Günlük / 4S",
    "resistance": [
-    "1,0723",
-    "1,0746–1,0753",
-    "1,0827 (21 günlük ort.)"
+    "1,0700–1,0721 (Kijun-sen)",
+    "1,0757",
+    "1,0778–1,0781"
    ],
    "support": [
-    "1,0663 (2026 dibi)",
-    "1,0625",
-    "1,0587 (%78,6 Fib)"
+    "1,0658–1,0669",
+    "1,0600 (%127,2 Fib uzantısı)",
+    "1,0585"
    ],
-   "indicators": "RSI(14) ≈ 35 · haftalık RSI ≈ 20 · düşen 21/50/100/200 günlük ortalamaların altında",
-   "note": "Üst üste dokuz haftalık kayıp ve alçalan tepki tepeleri; 1,0663'teki ikili dip olası bir çift dip oluşturuyor, tamamlanması için 1,0746 üzerinde kapanış gerekiyor."
+   "indicators": "4S RSI ≈ 40 · 4S MACD sıfır civarında · günlükte Kijun-sen ve Senkou Span B'nin altında",
+   "note": "21 ayın en düşük bölgesi bir haftada üç kez tuttu; tepkiler ise 1,0700–1,0720 civarında sönümleniyor."
   },
   {
    "symbol": "BTCUSDT",
    "trend": "Düşüş eğilimli",
    "timeframe": "Günlük",
    "resistance": [
-    "48.150",
-    "51.800 (%23,6 Fib)",
-    "56.265 (50 günlük EMA)"
+    "47.000–47.300",
+    "49.500–49.600",
+    "51.000–52.000"
    ],
    "support": [
+    "46.370 (20 günlük SMA)",
     "45.000",
-    "42.450",
-    "40.830 (5 Ara dibi)"
+    "42.450"
    ],
-   "indicators": "RSI(14) ≈ 41 · MACD sinyal çizgisinin üzerinde · 50 ve 200 günlük EMA'ların altında",
-   "note": "Salı günkü 48.000 üzeri sıçrama 47.000'e doğru söndü; fiyat 50.000'in altında kalan aralık bandının içinde."
+   "indicators": "RSI(14) ≈ 41 · 20 günlük SMA etrafında · üst Bollinger ≈ 49.600",
+   "note": "Salı günkü 49.588'e uzanan sıkışma hareketi geri püskürtüldü; fiyat ayın büyük bölümünde geçerli olan 44.000–47.500 bandına döndü."
   },
   {
    "symbol": "ETHUSDT",
    "trend": "Düşüş eğilimli",
    "timeframe": "Günlük",
    "resistance": [
-    "1.612 (%23,6 Fib)",
+    "1.600",
     "1.694 (50 günlük EMA)",
     "2.025"
    ],
@@ -107,396 +103,391 @@
     "1.450",
     "1.243 (4 Ara dibi)"
    ],
-   "indicators": "RSI(14) ≈ 47 · MACD pozitif · 50 ve 200 günlük EMA'ların altında",
-   "note": "Ether 1.500'lerin başında yatay seyrediyor; aralık dibinin epey üzerinde ama 50 günlük EMA'nın altında sınırlı."
+   "indicators": "RSI(14) ≈ 47 · 50 ve 200 günlük EMA'ların altında",
+   "note": "1.600'deki toparlanma denemesi başarısız oldu; ether aralık dibinin epey üzerinde, 1.500'lerin başında yatay seyrediyor."
   }
  ],
- "levels": [
-  {
-   "symbol": "XAUUSD",
-   "s1": "3573.5",
-   "pivot": "3600.6",
-   "r1": "3633.3",
-   "bias": "above"
-  },
-  {
-   "symbol": "EURUSD",
-   "s1": "1.0678",
-   "pivot": "1.0698",
-   "r1": "1.0723",
-   "bias": "above"
-  },
-  {
-   "symbol": "GBPUSD",
-   "s1": "1.2755",
-   "pivot": "1.2784",
-   "r1": "1.2825",
-   "bias": "below"
-  }
- ],
+ "levels": [],
  "strength": [
   {
    "ccy": "AUD",
-   "value": 0.11
-  },
-  {
-   "ccy": "GBP",
-   "value": 0.09
+   "value": 0.14
   },
   {
    "ccy": "CHF",
-   "value": -0.01
-  },
-  {
-   "ccy": "JPY",
-   "value": -0.04
-  },
-  {
-   "ccy": "EUR",
-   "value": -0.08
+   "value": 0.11
   },
   {
    "ccy": "USD",
-   "value": -0.08
+   "value": 0.09
+  },
+  {
+   "ccy": "JPY",
+   "value": 0.0
+  },
+  {
+   "ccy": "EUR",
+   "value": -0.12
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.23
   }
  ],
  "tz": "TSİ",
  "calendar": [
   {
-   "time": "10:00",
-   "ccy": "TRY",
-   "event": "TCMB sektörel enflasyon beklentileri (Ara)",
-   "impact": "medium"
-  },
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "Çekirdek PCE fiyat endeksi (Kas)",
-   "impact": "high"
-  },
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "3. çeyrek GSYH, üçüncü tahmin",
-   "impact": "high"
-  },
-  {
-   "time": "16:30",
-   "ccy": "USD",
-   "event": "Dayanıklı mal siparişleri (Kas) ve işsizlik başvuruları",
-   "impact": "medium"
-  },
-  {
-   "time": "18:00",
-   "ccy": "USD",
-   "event": "Yeni konut satışları (Kas)",
+   "time": "02:50",
+   "ccy": "JPY",
+   "event": "Hizmet ÜFE (Kas)",
    "impact": "low"
   },
   {
-   "time": "18:30",
-   "ccy": "USD",
-   "event": "EIA ham petrol stokları",
+   "time": "Belirsiz",
+   "ccy": "JPY",
+   "event": "BoJ Başkanı Ueda konuşuyor (Keidanren)",
    "impact": "medium"
+  },
+  {
+   "time": "14:00",
+   "ccy": "TRY",
+   "event": "BDDK haftalık bankacılık verileri",
+   "impact": "low"
+  },
+  {
+   "time": "14:30",
+   "ccy": "TRY",
+   "event": "TCMB haftalık menkul kıymet ve rezerv verileri",
+   "impact": "low"
+  },
+  {
+   "time": "21:00",
+   "ccy": "USD",
+   "event": "ABD borsaları erken kapanıyor (tahvil 22:00)",
+   "impact": "low"
   }
  ],
  "news": [
   {
-   "tag": "ÇİP",
-   "text": "ABD Temsilciler Meclisi yapay zekâ çiplerine ihracat kısıtlamasını 331–0 kabul etti; Nasdaq %1,1, çip hisseleri %4,6 düştü. Trump yasayı hâlâ incelediğini söyledi."
-  },
-  {
-   "tag": "PETROL",
-   "text": "Basra açıkları dahil Körfez'de yeni tanker saldırıları Brent'i yaklaşık %3,6 artışla 93,90 dolara çıkardı, enflasyon kaygısını tazeledi."
-  },
-  {
    "tag": "ABD VERİ",
-   "text": "Conference Board tüketici güveni aralıkta 102,4'ten 92,2'ye geriledi; beklentinin çok altında kaldı."
+   "text": "Kasımda çekirdek PCE aylık %0,2, yıllık %3,4 arttı; beklentiyle uyumlu ama 2023 sonundan bu yana en yüksek. 3. çeyrek büyümesi %4,3'te teyit edildi."
   },
   {
    "tag": "FED",
-   "text": "Vadeli piyasalar ocakta faiz artırımına yaklaşık %83 olasılık veriyor; 10 yıllık ABD tahvil faizi %5,02 civarında."
+   "text": "Vadeli piyasalar ocakta faiz artırımına yaklaşık %86 olasılık veriyor; ABD 10 yıllık tahvil faizi %5,02 civarında."
   },
   {
-   "tag": "İNGİLTERE",
-   "text": "İngiltere'de 3. çeyrek büyüme %0,6'ya revize edildi, %0,7 beklentinin hafif altında; sterlin yine de sınırlı değer kazandı."
+   "tag": "PETROL",
+   "text": "Trump'ın İran'a şimdilik askeri harekât planlanmadığını söylemesiyle Brent yaklaşık %3,5 düşüşle 90,65 dolara indi."
+  },
+  {
+   "tag": "HİSSE",
+   "text": "S&P 500 %0,8, Nasdaq %1,1 yükseldi; Nvidia %4,4 kazandı. Trump çip yasasında kararsız kalırken ABD-Çin ateşkesi Temmuz 2027'ye uzatıldı."
+  },
+  {
+   "tag": "YEN",
+   "text": "USD/JPY, Ueda'nın konuşması öncesi 162 civarında; müdahale endişesi bu seviyenin üzerindeki dolar kazançlarını sınırlıyor."
   }
  ],
  "crypto": {
-  "snapshot_time": "04:00 TSİ · 24 saat (CoinMarketCap)",
+  "snapshot_time": "04:00 TSİ · 24 saat",
   "snapshot": [
    {
     "symbol": "BTC",
-    "price": "47.287",
-    "change_pct": 5.42
+    "price": "47.014",
+    "change_pct": -0.56
    },
    {
     "symbol": "ETH",
-    "price": "1.521,34",
-    "change_pct": 2.92
-   },
-   {
-    "symbol": "SOL",
-    "price": "59,15",
-    "change_pct": 2.81
+    "price": "1.525,41",
+    "change_pct": 0.26
    },
    {
     "symbol": "XRP",
-    "price": "0,7703",
-    "change_pct": 2.68
+    "price": "0,7743",
+    "change_pct": 0.52
+   },
+   {
+    "symbol": "SOL",
+    "price": "59,06",
+    "change_pct": -0.16
    },
    {
     "symbol": "DOGE",
-    "price": "0,0500",
-    "change_pct": 5.58
+    "price": "0,0496",
+    "change_pct": -0.82
    }
   ],
   "news": [
    {
     "tag": "BTC",
-    "text": "Bitcoin, Anthropic'in Claude'a ait kriptografi araştırma notlarını yayımlamasının ardından salı akşamı 48.000 doları aştı, ardından 47.300 civarına geriledi."
-   },
-   {
-    "tag": "ZEC",
-    "text": "Aynı notlarda kriptografisi övülen Zcash 24 saatte yaklaşık %24 yükseldi."
+    "text": "Salı günkü sıkışma rallisi 49.600 dolar civarında tıkanınca bitcoin yeniden 47 bin dolar dolaylarına geriledi; Korku ve Açgözlülük endeksi 13'e çıktı ama hâlâ aşırı korkuda."
    },
    {
     "tag": "ETF",
-    "text": "ABD spot bitcoin ETF'lerinden pazartesi 216,6 milyon dolar çıktı, aralıktaki çıkış 1,93 milyar dolara yaklaştı; ether fonlarına üst üste üçüncü gün 26,6 milyon dolar giriş oldu."
+    "text": "ABD spot bitcoin ETF'lerinden salı günü 77,4 milyon dolar çıktı, aralıktaki toplam çıkış 2 milyar dolara yaklaştı; ether fonlarında 32,5 milyon dolarlık çıkışla üç günlük giriş serisi bitti."
    },
    {
-    "tag": "TASFİYE",
-    "text": "Son 24 saatte yaklaşık 670 milyon dolarlık pozisyon tasfiye edildi; bunun %61'i sıçramaya yakalanan short pozisyonlardı."
+    "tag": "OPSİYON",
+    "text": "Noel sabahı Deribit'te yaklaşık 10 milyar dolarlık bitcoin opsiyonunun vadesi doluyor; tatil nedeniyle likidite çok zayıf."
    },
    {
-    "tag": "DUYARLILIK",
-    "text": "Korku ve Açgözlülük endeksi toparlanmaya rağmen 10'da, aşırı korku bölgesinde."
+    "tag": "ETH",
+    "text": "Ethereum geliştiricileri, 2027 başını hedefleyen ve kuantum sonrası mutabakata hızlı geçişi öngören PQ-Orbit planını destekliyor."
    },
    {
     "tag": "REGÜLASYON",
-    "text": "Güney Kore, stablecoin'leri denetime alacak Dijital Varlık Yasası'nın ikinci aşamasını 2027'de planlıyor; Robinhood da gelecek yıl kuantum sonrası güvenlik güncellemesi hazırlıyor."
+    "text": "CFTC başkanı, kripto sürekli vadeli kontratları ve tokenize teminat için kural taslağı hazırlanmasını istedi; ABD Hazinesi GENIUS Yasası'nın nihai kurallarını yayımladı."
+   },
+   {
+    "tag": "ALTCOIN",
+    "text": "Venice Token (VVV), 5 Ocak'taki emisyon kesintisi öncesi yaklaşık %12 yükseldi; DIA ise Upbit listelemesiyle yaklaşık iki katına çıktı."
    }
   ]
  },
  "upcoming": [
   {
-   "when": "Çar 23 Ara 10:00",
-   "tag": "TCMB",
-   "event": "Sektörel enflasyon beklentileri (Ara)",
-   "note": "Kasımda hanehalkının 12 ay sonrası beklentisi %43,24'tü.",
-   "impact": "medium"
-  },
-  {
-   "when": "Çar 23 Ara 16:30",
-   "tag": "USD",
-   "event": "PCE enflasyonu (Kas), 3. çeyrek GSYH ve dayanıklı mallar",
-   "note": "Çekirdek PCE'nin yıllık %3,3–3,4 civarında gelmesi bekleniyor; ocak faiz artırımı için kritik.",
-   "impact": "high"
-  },
-  {
-   "when": "Çar 23 Ara 16:30",
-   "tag": "USD",
-   "event": "Haftalık işsizlik başvuruları",
-   "note": "Tatil nedeniyle bir gün öne alındı; önceki yaklaşık 181 bin.",
-   "impact": "medium"
-  },
-  {
-   "when": "Çar 23 Ara 18:30",
-   "tag": "PETROL",
-   "event": "EIA ham petrol stokları",
-   "note": "Tanker saldırılarıyla Brent 94 dolara yakınken yakından izleniyor.",
-   "impact": "medium"
-  },
-  {
-   "when": "Per 24 Ara",
-   "tag": "JPY",
-   "event": "BoJ Başkanı Ueda konuşuyor",
-   "note": "%1,5'e faiz artırımından sonraki ilk açıklamalar; USD/JPY 161,5 civarında.",
-   "impact": "medium"
-  },
-  {
    "when": "Per 24 Ara 21:00",
    "tag": "USD",
-   "event": "ABD borsaları erken kapanıyor",
-   "note": "Noel arifesi yarım gün; tüm varlıklarda likidite zayıf.",
+   "event": "ABD borsaları erken kapanış",
+   "note": "Noel arifesi yarım gün; tahvil piyasası 22:00 TSİ'de kapanıyor.",
    "impact": "low"
   },
   {
    "when": "Cum 25 Ara 02:30",
    "tag": "JPY",
    "event": "Tokyo TÜFE (Ara)",
-   "note": "Çekirdekte yıllık %3,2 bekleniyor, önceki %2,9.",
+   "note": "Çekirdekte beklenti yıllık %3,2, önceki %2,9; BoJ'un %1,5'e artırımı sonrası kritik.",
    "impact": "medium"
   },
   {
    "when": "Cum 25 Ara 11:00",
    "tag": "KRİPTO",
-   "event": "Deribit çeyreklik bitcoin opsiyon vadesi",
-   "note": "Yaklaşık 9,8 milyar dolarlık nominal, tatil likiditesinde sona eriyor.",
+   "event": "Deribit üç aylık bitcoin opsiyon vadesi",
+   "note": "Yaklaşık 10 milyar dolar nominal; en büyük put yoğunluğu 40.000 dolar civarında.",
    "impact": "medium"
   },
   {
    "when": "Cum 25 Ara",
    "tag": "TATİL",
    "event": "Noel",
-   "note": "ABD, İngiltere ve Avrupa piyasalarının çoğu kapalı; kripto 7/24 işlem görüyor.",
+   "note": "ABD, İngiltere ve Avrupa piyasalarının çoğu kapalı; Borsa İstanbul açık, kripto 7/24 işlemde.",
+   "impact": "low"
+  },
+  {
+   "when": "Cum 25 Ara",
+   "tag": "KRİPTO",
+   "event": "XPL token kilit açılımı",
+   "note": "Arzın yaklaşık %4,6'sı (~5,9 milyon dolar).",
+   "impact": "low"
+  },
+  {
+   "when": "Çar 30 Ara 22:00",
+   "tag": "FED",
+   "event": "FOMC tutanakları (8–9 Ara toplantısı)",
+   "note": "Ocak ve mart için ek artırım eğiliminin gücü izlenecek.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 31 Ara",
+   "tag": "CNY",
+   "event": "Çin resmi PMI verileri (Ara)",
+   "note": "Çin imalatına dair yıl sonu ilk gösterge.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 31 Ara 16:30",
+   "tag": "USD",
+   "event": "Haftalık işsizlik başvuruları",
+   "note": "Son veri 181 bin, beklentinin altında.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 1 Oca",
+   "tag": "TATİL",
+   "event": "Yılbaşı",
+   "note": "Borsa İstanbul dahil küresel piyasaların çoğu kapalı.",
    "impact": "low"
   }
  ],
  "turkey": {
-  "snapshot_time": "22 Ara kapanış (18:15) · Borsa bugün 10:00'da açılıyor",
-  "summary": "Borsa İstanbul salı günü satış baskısıyla BIST 100'de %1,52 kayıpla 10.930 puana geriledi, bankacılık endeksi de %1,25 düştü. Dolar/TL 51,46'da yatay seyrederken 2027 asgari ücreti %30 artışla net 36.521 TL olarak belirlendi. Bugün TCMB'nin sektörel enflasyon beklentileri ve akşam saatlerindeki ABD PCE verisi izlenecek.",
+  "snapshot_time": "23 Ara kapanış (18:30) · Borsa bugün açık",
+  "summary": "Borsa İstanbul çarşamba günü bankacılık hisselerinin desteğiyle BIST 100'de %0,18 artışla 10.949 puana yükseldi; banka endeksi %1,92 kazandı. Dolar/TL 51,49'da yatay seyrederken TCMB anketinde piyasa katılımcıları ve hanehalkının 12 ay sonrası enflasyon beklentisi sınırlı yükseldi. Bugün BDDK ve TCMB'nin haftalık verileri izlenecek; Avrupa ve ABD'deki tatil nedeniyle işlem hacminin düşük kalması bekleniyor.",
   "snapshot": [
    {
     "symbol": "USD/TRY",
-    "price": "51,46",
-    "change_pct": 0.28
+    "price": "51,49",
+    "change_pct": 0.06
    },
    {
     "symbol": "EUR/TRY",
-    "price": "55,13",
-    "change_pct": 0.47
+    "price": "55,10",
+    "change_pct": -0.02
    },
    {
     "symbol": "BIST 100",
-    "price": "10.929,59",
-    "change_pct": -1.52
+    "price": "10.949,43",
+    "change_pct": 0.18
    },
    {
     "symbol": "BIST BANKA",
-    "price": "14.114,16",
-    "change_pct": -1.25
+    "price": "14.385,54",
+    "change_pct": 1.92
    },
    {
     "symbol": "GRAM ALTIN",
-    "price": "6.001 ₺",
-    "change_pct": 0.04
+    "price": "5.920,88 ₺",
+    "change_pct": -0.6
    }
   ],
   "news": [
    {
-    "tag": "ASGARİ ÜCRET",
-    "text": "Tespit Komisyonu 2027 asgari ücretini %30 artışla net 36.521 TL olarak belirledi; mevcut net ücret 28.075,50 TL idi."
+    "tag": "TCMB",
+    "text": "Aralık anketinde 12 ay sonrası enflasyon beklentisi piyasa katılımcılarında %24,11'e, hanehalkında %43,37'ye çıktı; reel sektörde %31,50'ye indi."
    },
    {
     "tag": "BORSA",
-    "text": "BIST 100 %1,52 düşüşle 11 bin puanın altına indi; endeks değişikliğinin etkisiyle ASTOR %9,94 kaybederken HALKB %2,70 yükseldi."
+    "text": "BIST 100 gün içinde 11.016'yı gördükten sonra 10.949'dan kapandı; banka endeksi %1,92, holding endeksi %0,74 yükselirken finansal kiralama-faktoring %2,21 geriledi."
    },
    {
-    "tag": "TCMB",
-    "text": "Fitch ve S&P, şu anda %36 olan politika faizinin 2027 sonuna kadar %29'a inmesini bekliyor."
+    "tag": "ŞİMŞEK",
+    "text": "Bakan Şimşek, önümüzdeki çeyreklerde iç talebin ve büyümenin ılımlı seyretmeye devam edeceğini söyledi."
    },
    {
-    "tag": "GÜVEN",
-    "text": "Aralıkta tüketici güveni 85,6'ya, reel kesim güveni 97,5'e geriledi; iki gösterge de iç talepte yavaşlamaya işaret ediyor."
+    "tag": "PPK",
+    "text": "TCMB 2027'de sekiz PPK toplantısı yapacak; ilk faiz kararı 21 Ocak'ta. Politika faizi şu anda %36."
    },
    {
     "tag": "ŞİRKET",
-    "text": "Hepsiburada, ABD'de halka açık kalmanın maliyetlerini gerekçe göstererek Nasdaq'tan ayrılma kararı aldı."
+    "text": "Türk Telekom ortalama 40,19 TL'den 1,12 milyon payını geri aldı; SPK, SEGYO'nun %100 bedelli sermaye artırımını onayladı."
    }
   ],
   "upcoming": [
    {
-    "when": "Çar 23 Ara 10:00",
-    "tag": "TCMB",
-    "event": "Sektörel enflasyon beklentileri (Ara)",
-    "note": "Kasımda hanehalkı 12 ay sonrası beklentisi %43,24.",
-    "impact": "medium"
-   },
-   {
-    "when": "Çar 23 Ara 10:00",
-    "tag": "TÜİK",
-    "event": "Hizmet, perakende ve inşaat güven endeksleri (Ara)",
-    "note": "Tüketici ve reel kesim güvenindeki düşüşün ardından.",
+    "when": "Per 24 Ara 14:00",
+    "tag": "BDDK",
+    "event": "Haftalık bankacılık verileri",
+    "note": "Kredi, mevduat ve takipteki alacak eğilimleri.",
     "impact": "low"
    },
    {
     "when": "Per 24 Ara 14:30",
     "tag": "TCMB",
-    "event": "Haftalık rezervler ve menkul kıymet istatistikleri",
+    "event": "Haftalık menkul kıymet istatistikleri ve rezervler",
     "note": "Yabancıların hisse ve tahvil akımları izlenecek.",
     "impact": "low"
    },
    {
-    "when": "Per 24 Ara",
-    "tag": "BDDK",
-    "event": "Haftalık bankacılık verileri",
-    "note": "Kredi büyümesi ve mevduat eğilimleri.",
+    "when": "Per 24 Ara 17:30",
+    "tag": "SANAYİ",
+    "event": "Yatırım teşvik istatistikleri (Eki)",
+    "note": "Sanayi ve Teknoloji Bakanlığı verisi.",
     "impact": "low"
    },
    {
-    "when": "Cum 25 Ara 11:00",
+    "when": "Cum 25 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "Bitkisel üretim istatistikleri (2026)",
+    "note": "Tarım ürünleri arzına dair yıllık tablo.",
+    "impact": "low"
+   },
+   {
+    "when": "Cum 25 Ara",
     "tag": "TURİZM",
     "event": "Yabancı ziyaretçi istatistikleri (Kas)",
     "note": "Önceki ay yıllık %5,23 düşüş.",
+    "impact": "low"
+   },
+   {
+    "when": "Cum 1 Oca",
+    "tag": "TATİL",
+    "event": "Yılbaşı tatili",
+    "note": "Borsa İstanbul kapalı.",
     "impact": "low"
    }
   ]
  },
  "sources": [
   {
-   "title": "Babypips – Financial & forex market recap, 22 Dec 2026",
-   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+   "title": "Eurasia Business News – Wall Street edges higher as Trump casts doubt on chip bill (23 Dec)",
+   "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
   },
   {
-   "title": "Guardian Gold – Overnight precious metals summary, 23 Dec 2026",
-   "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-23-12-2026/"
+   "title": "investingLive Americas FX news wrap, 23 Dec",
+   "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-23-dec-its-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
   },
   {
-   "title": "FXStreet – Gold forecast ahead of US PCE data",
-   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-bulls-come-for-air-ahead-of-critical-us-pce-inflation-data-202612230323"
+   "title": "Trend & Ticker – November core PCE rises to 3.4%",
+   "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-23/november-pce-inflation-core-prices-3-4-percent"
   },
   {
-   "title": "Eurasia Business News – Wall Street ends winning streak on chip curbs",
-   "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+   "title": "FXStreet – Gold holds $3,600 amid thin Christmas Eve trading",
+   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322"
   },
   {
-   "title": "Business Recorder (Reuters) – Asia stocks edge higher as Trump questions chip curbs",
-   "url": "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs"
+   "title": "Mitrade – Gold rebounds on mixed US data before Christmas",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
   },
   {
-   "title": "FXStreet – AUD/USD steady ahead of US PCE",
-   "url": "https://www.fxstreet.com/news/australian-dollar-holds-steady-above-06500-as-traders-await-us-pce-inflation-release-202612230236"
+   "title": "MQL5 – XAUUSD quote",
+   "url": "https://www.mql5.com/en/quotes/metals/xauusd"
   },
   {
-   "title": "TraderWai – XAUUSD prior-day range",
-   "url": "https://traderwai.com/en/markets/xauusd"
+   "title": "FXStreet – Euro steadies in thin pre-holiday trade",
+   "url": "https://www.fxstreet.com/news/euro-steadies-in-thin-pre-holiday-trade-as-inflation-geopolitics-clash-202612240117"
   },
   {
-   "title": "TraderWai – EURUSD prior-day range",
-   "url": "https://traderwai.com/en/markets/eurusd"
+   "title": "FX.co – EUR/USD, 24 December",
+   "url": "https://www.fx.co/en/analysis/468043"
   },
   {
-   "title": "TraderWai – GBPUSD prior-day range",
-   "url": "https://traderwai.com/en/markets/gbpusd"
+   "title": "FXStreet – EUR/USD nears 21-month lows",
+   "url": "https://www.fxstreet.com/news/10662-at-hand-eur-usd-nears-21-month-lows-with-us-inflation-data-in-focus-202612231247"
   },
   {
-   "title": "TradingNews – EUR/USD retakes 1.0700 ahead of PCE",
-   "url": "https://www.tradingnews.com/news/eur-usd-retakes-1-0700-eyes-1-0827-usd-target-bund-yields-3-23-percent-ahead-of-pce"
+   "title": "investingLive – Asia calendar, 24 Dec: BoJ's Ueda speaks",
+   "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
   },
   {
-   "title": "CoinDesk – Bitcoin tops $48,000 after Anthropic research notes",
-   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+   "title": "IT Times – Crypto prices on Dec. 24",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88661"
   },
   {
-   "title": "IT Times (CoinMarketCap data) – Crypto prices on 23 Dec",
-   "url": "https://www.ittimes.com/news/articleView.html?idxno=88642"
+   "title": "KuCoin – Crypto daily market report, 24 Dec",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
   },
   {
-   "title": "Aposto – 22 Aralık 2026 piyasa kapanışı",
-   "url": "https://aposto.com/piyasalar/kapanis/2026-12-22"
+   "title": "crypto.news – Bitcoin weekly gain as $50,000 rally fades",
+   "url": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/"
   },
   {
-   "title": "Bloomberg HT – Piyasalarda günün özeti, 22 Aralık 2026",
-   "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516"
+   "title": "Briefs – Bitcoin near $47K as inflation lifts hike odds (ETF flows)",
+   "url": "https://www.briefs.co/news/bitcoin-near-47k-as-us-inflation-stokes-rate-hike-odds/"
   },
   {
-   "title": "Cumhuriyet – 2027 asgari ücreti belli oldu",
-   "url": "https://www.cumhuriyet.com.tr/ekonomi/2027-yili-asgari-ucreti-belli-oldu-milyonlarin-bekledigi-yeni-rakam-aciklandi-2567156"
+   "title": "QuantumVest – December 2026 economic calendar",
+   "url": "https://quantumvest.io/uploads/1796159173_December_2026_Economic_Calendar_byWeek.pdf"
   },
   {
-   "title": "Endeks24 – Noel haftasında veri takvimi",
-   "url": "https://www.endeks24.com/noel-haftasinda-guven-endeksleri-abd-pce-ve-tcmb-rezervleri-aciklaniyor"
+   "title": "Bloomberg HT – Piyasa özeti, 23 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-23-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798665"
+  },
+  {
+   "title": "bsfinans – Borsa İstanbul akşam baskısı, 23 Aralık",
+   "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-23-aralik-2026/"
+  },
+  {
+   "title": "Oksijen – TCMB aralık sektörel enflasyon beklentileri",
+   "url": "https://gazeteoksijen.com/ekonomi/tcmb-duyurdu-enflasyon-beklentisi-hane-halkinda-ve-piyasada-yukseldi-reel-sektorde-geriledi-300461"
+  },
+  {
+   "title": "Borsa Gündem – TCMB 2027 PPK takvimi",
+   "url": "https://www.borsagundem.com.tr/tcmb-2027-ppk-takvimini-acikladi-8-toplanti-yapilacak"
+  },
+  {
+   "title": "Demokrat Gündem – Haftanın ekonomik takvimi 21–25 Aralık",
+   "url": "https://demokratgundem.com/haftanin-ekonomik-takvimi-21-25-aralik-2026/"
   }
  ],
- "generated_at": "2026-12-23 07:09 TSİ"
+ "generated_at": "2026-12-24 07:20 TSİ"
 }
