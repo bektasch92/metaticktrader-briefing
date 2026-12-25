@@ -1,40 +1,45 @@
 {
- "date": "2026-12-24",
- "date_label": "Thu 24 Dec",
+ "date": "2026-12-25",
+ "date_label": "Fri 25 Dec",
  "headline1": "Market mood:",
- "headline2": "Holiday calm.",
- "lede": "Wall Street rose 0.8% as AI shares rebounded and Trump hedged on the China chip bill, while Brent fell 3.5% after he ruled out near-term strikes on Iran. In-line core PCE at a three-year high kept January Fed-hike odds near 86%, and markets are now thinning out for Christmas.",
- "snapshot_time": "07:00 TRT · US500 & Brent: Wed close",
+ "headline2": "Holiday risk-on.",
+ "lede": "Wall Street closed its shortened Christmas Eve session at the highest level since mid-November after the US-China trade truce was extended, while a softer dollar lifted gold to about $3,640. Most Western markets are shut today, and bitcoin pushed close to $50,000 ahead of a roughly $10bn options expiry.",
+ "snapshot_time": "XAUUSD 04:30 TRT · FX: Thu London fix · US500 & Brent: Thu close",
  "snapshot": [
   {
    "symbol": "XAUUSD",
-   "price": "3,620.3",
-   "change_pct": 0.01
+   "price": "3,639.7",
+   "change_pct": 0.08
   },
   {
    "symbol": "EURUSD",
-   "price": "1.0670",
-   "change_pct": 0.0
+   "price": "1.0715",
+   "change_pct": 0.38
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2819",
+   "change_pct": 0.51
   },
   {
    "symbol": "US500",
-   "price": "7,378.4",
-   "change_pct": 0.82
+   "price": "7,431.1",
+   "change_pct": 0.71
   },
   {
    "symbol": "Brent",
-   "price": "90.65",
-   "change_pct": -3.46
+   "price": "90.80",
+   "change_pct": 0.17
   }
  ],
  "focus": [
   {
    "symbol": "XAUUSD",
-   "text": "Bounced from the $3,568 monthly low to about $3,620 on a softer dollar and weak durable goods; still below the 21-day SMA (~3,680). Thin Christmas Eve trade, US stocks shut early."
+   "text": "Gained on Thursday as the dollar eased, and sits just above its 3,635 pivot in quiet Asian trade. With the US and Europe closed, thin-liquidity spikes are the main risk."
   },
   {
    "symbol": "EURUSD",
-   "text": "Flat near 1.0670, just above the 1.0658–1.0669 floor tested three times this week. Hot core PCE keeps the dollar firm; Germany is closed and BoJ Governor Ueda's remarks are the main risk."
+   "text": "Rebounded to about 1.0715 on a softer dollar but stays close to 21-month lows as Fed-hike bets persist. No euro or US data today; holiday liquidity is very thin."
   }
  ],
  "technicals": [
@@ -43,51 +48,51 @@
    "trend": "Bearish bias",
    "timeframe": "Daily",
    "resistance": [
-    "3,625–3,635",
-    "3,680 (21-day SMA)",
+    "3,665 (R1)",
+    "3,681 (21-day SMA)",
     "3,826 (50-day SMA)"
    ],
    "support": [
-    "3,565–3,582",
-    "3,550",
-    "3,511–3,528"
+    "3,600–3,607",
+    "3,568 (Dec low)",
+    "3,427"
    ],
-   "indicators": "RSI(14) ≈ 43 · below the 21-, 50-, 100- and 200-day SMAs (200-day ≈ 4,237)",
-   "note": "A possible double bottom is forming at 3,565–3,582, but price is still below every major average after breaking down from a rising wedge."
+   "indicators": "RSI(14) ≈ 43 · below the 21-, 50-, 100- and 200-day SMAs · daily MACD turning up",
+   "note": "The bounce from the 3,568 monthly low is running into the 21-day SMA, while the larger downtrend below the 50-day average remains in place."
   },
   {
    "symbol": "EURUSD",
    "trend": "Bearish",
-   "timeframe": "Daily / 4H",
+   "timeframe": "4H / Daily",
    "resistance": [
-    "1.0700–1.0721 (Kijun-sen)",
+    "1.0719–1.0740",
     "1.0757",
-    "1.0778–1.0781"
+    "1.0813 (20-day average)"
    ],
    "support": [
-    "1.0658–1.0669",
-    "1.0600 (127.2% Fib ext.)",
-    "1.0585"
+    "1.0664",
+    "1.0619",
+    "1.0592"
    ],
-   "indicators": "4H RSI ≈ 40 · 4H MACD near zero · daily below Kijun-sen and Senkou Span B",
-   "note": "The 21-month-low zone has held three times in a week, while rebounds keep stalling around 1.0700–1.0720."
+   "indicators": "4H MACD below zero · price below the 20-day average",
+   "note": "Price is moving inside a descending 4-hour channel; the 1.0660 area near 21-month lows has held several times this week."
   },
   {
    "symbol": "BTCUSDT",
    "trend": "Bearish bias",
    "timeframe": "Daily",
    "resistance": [
-    "47,000–47,300",
-    "49,500–49,600",
-    "51,000–52,000"
+    "49,950–50,000",
+    "51,000",
+    "52,500"
    ],
    "support": [
-    "46,370 (20-day SMA)",
-    "45,000",
-    "42,450"
+    "48,170",
+    "47,550–47,600",
+    "46,100"
    ],
-   "indicators": "RSI(14) ≈ 41 · hovering at the 20-day SMA · upper Bollinger ≈ 49,600",
-   "note": "Tuesday's squeeze to 49,588 was rejected and price is back inside the 44,000–47,500 range that has held most of the month."
+   "indicators": "RSI(14) ≈ 41 · about 19% below the 50-day MA and 32% below the 200-day MA",
+   "note": "A short squeeze carried price to the top of December's range, where the 50,000 area capped it; the larger trend stays below the key averages."
   },
   {
    "symbol": "ETHUSDT",
@@ -103,267 +108,254 @@
     "1,243 (4 Dec low)"
    ],
    "indicators": "RSI(14) ≈ 47 · below the 50- and 200-day EMAs",
-   "note": "A recovery attempt failed at 1,600 and ether is consolidating in the low 1,500s, well above its December low."
+   "note": "Ether is holding in the mid-1,500s, just under the 1,600 barrier that capped last week's recovery attempt."
   }
  ],
- "levels": [],
- "strength": [
+ "levels": [
   {
-   "ccy": "AUD",
-   "value": 0.14
-  },
-  {
-   "ccy": "CHF",
-   "value": 0.11
-  },
-  {
-   "ccy": "USD",
-   "value": 0.09
-  },
-  {
-   "ccy": "JPY",
-   "value": 0.0
-  },
-  {
-   "ccy": "EUR",
-   "value": -0.12
-  },
-  {
-   "ccy": "GBP",
-   "value": -0.23
+   "symbol": "XAUUSD",
+   "s1": "3606.9",
+   "pivot": "3635.1",
+   "r1": "3665.0",
+   "bias": "above"
   }
  ],
+ "strength": [],
  "tz": "TRT",
  "calendar": [
   {
-   "time": "02:50",
+   "time": "02:30",
    "ccy": "JPY",
-   "event": "Services PPI (Nov)",
-   "impact": "low"
-  },
-  {
-   "time": "TBC",
-   "ccy": "JPY",
-   "event": "BoJ Governor Ueda speaks (Keidanren)",
+   "event": "Tokyo CPI (Dec): core 3.1% vs 3.2% expected",
    "impact": "medium"
   },
   {
-   "time": "14:30",
+   "time": "10:00",
    "ccy": "TRY",
-   "event": "CBRT weekly securities & reserves data",
+   "event": "TurkStat crop production statistics (2026)",
    "impact": "low"
   },
   {
-   "time": "21:00",
-   "ccy": "USD",
-   "event": "US stock markets close early (bonds 22:00)",
+   "time": "11:00",
+   "ccy": "BTC",
+   "event": "Deribit quarterly bitcoin options expiry (~$9.6bn)",
+   "impact": "medium"
+  },
+  {
+   "time": "All day",
+   "ccy": "ALL",
+   "event": "Christmas: US, UK and most European markets closed",
    "impact": "low"
   }
  ],
  "news": [
   {
-   "tag": "US DATA",
-   "text": "Core PCE rose 0.2% m/m and 3.4% y/y in November, matching forecasts but the highest since late 2023; Q3 GDP was confirmed at 4.3%."
+   "tag": "TRADE",
+   "text": "Washington and Beijing confirmed a six-month extension of their trade truce to July 2027, lifting all 11 S&P 500 sectors on Thursday."
+  },
+  {
+   "tag": "CHIPS",
+   "text": "Reports that Trump will sign a ban on top-end AI chip sales to China drew threats of retaliation from Beijing; chip stocks lagged with the semiconductor index down 0.9%."
   },
   {
    "tag": "FED",
-   "text": "Futures now price about an 86% chance of a January hike; the 10-year Treasury yield is holding near 5.02%."
+   "text": "After core PCE hit a three-year high of 3.4%, futures still price about an 85% chance of a January hike; the 10-year yield is near 5.03%."
   },
   {
    "tag": "OIL",
-   "text": "Brent dropped about 3.5% to $90.65 after Trump said no military action against Iran is planned for now."
-  },
-  {
-   "tag": "STOCKS",
-   "text": "The S&P 500 gained 0.8% and Nasdaq 1.1%, led by Nvidia (+4.4%), as Trump wavered on the China chip-export bill and the US–China truce was extended to July 2027."
+   "text": "Brent settled at $90.80, a touch higher after Wednesday's 3% drop, as attacks on two tankers off Oman offset Trump ruling out immediate strikes on Iran."
   },
   {
    "tag": "JPY",
-   "text": "USD/JPY sits near 162 ahead of Ueda's speech; intervention fears are limiting dollar gains above that level."
+   "text": "Tokyo core inflation rose to 3.1%, just under forecasts, leaving USD/JPY near 162 and intervention risk in focus during thin holiday trade."
   }
  ],
  "crypto": {
-  "snapshot_time": "04:00 TRT · 24h",
+  "snapshot_time": "04:00 TRT · 24h (CoinMarketCap)",
   "snapshot": [
    {
     "symbol": "BTC",
-    "price": "47,014",
-    "change_pct": -0.56
+    "price": "49,382",
+    "change_pct": 4.88
    },
    {
     "symbol": "ETH",
-    "price": "1,525.41",
-    "change_pct": 0.26
+    "price": "1,563.30",
+    "change_pct": 2.38
    },
    {
     "symbol": "XRP",
-    "price": "0.7743",
-    "change_pct": 0.52
+    "price": "0.8124",
+    "change_pct": 4.92
    },
    {
     "symbol": "SOL",
-    "price": "59.06",
-    "change_pct": -0.16
+    "price": "61.34",
+    "change_pct": 3.88
    },
    {
     "symbol": "DOGE",
-    "price": "0.0496",
-    "change_pct": -0.82
+    "price": "0.0501",
+    "change_pct": 0.83
    }
   ],
   "news": [
    {
     "tag": "BTC",
-    "text": "Bitcoin slipped back to around $47,000 after Tuesday's short squeeze stalled near $49,600; the Fear & Greed index edged up to 13, still extreme fear."
-   },
-   {
-    "tag": "ETF",
-    "text": "US spot bitcoin ETFs saw $77.4m of outflows on Tuesday, taking December's total near $2bn; ether funds lost $32.5m, ending a three-day inflow run."
+    "text": "Bitcoin climbed to about $49,960 on Binance, its highest since early December, as short positions were squeezed; shorts made up roughly 82% of $284m in liquidations."
    },
    {
     "tag": "OPTIONS",
-    "text": "Roughly $10bn of bitcoin options expire on Deribit on Christmas morning, in very thin holiday liquidity."
+    "text": "About $9.6bn of Deribit bitcoin options expire at 11:00 TRT today, with calls outnumbering puts (put/call ratio ≈ 0.58)."
    },
    {
-    "tag": "ETH",
-    "text": "Ethereum developers are backing the PQ-Orbit plan, a fast track to post-quantum consensus targeted for early 2027."
-   },
-   {
-    "tag": "POLICY",
-    "text": "The CFTC chair told staff to draft rules for crypto perpetuals and tokenized collateral, and the Treasury released final GENIUS Act stablecoin rules."
+    "tag": "ETF",
+    "text": "Spot bitcoin ETFs took in $19.8m on 23 Dec while ether funds lost $13.7m; 21Shares and ProShares will close eight small crypto ETFs in early January."
    },
    {
     "tag": "ALTS",
-    "text": "Venice Token (VVV) rose about 12% ahead of a 5 January emission cut, while DIA roughly doubled after an Upbit listing."
+    "text": "XRP spot ETFs have gathered about $1.76bn since launch and Solana funds about $1.4bn; Grayscale's Zcash fund has drawn roughly $200m in four months."
+   },
+   {
+    "tag": "EXCHANGES",
+    "text": "Binance put a monitoring tag on eight tokens including MANTRA, JOE and TNSR, while Russia's Sberbank opened BTC and ETH trading to retail clients."
+   },
+   {
+    "tag": "SENTIMENT",
+    "text": "The Fear & Greed index edged up to 15 but remains in extreme fear despite the bounce; STRK led top-100 gainers, up about 19%."
    }
   ]
  },
  "upcoming": [
   {
-   "when": "Thu 24 Dec 21:00",
-   "tag": "USD",
-   "event": "US stocks close early",
-   "note": "Christmas Eve half-day; bonds shut at 22:00 TRT.",
-   "impact": "low"
-  },
-  {
-   "when": "Fri 25 Dec 02:30",
-   "tag": "JPY",
-   "event": "Tokyo CPI (Dec)",
-   "note": "Core seen 3.2% y/y vs 2.9% prior; key after the BoJ hike to 1.5%.",
-   "impact": "medium"
-  },
-  {
    "when": "Fri 25 Dec 11:00",
    "tag": "CRYPTO",
    "event": "Deribit quarterly bitcoin options expiry",
-   "note": "About $10bn notional; largest put interest near $40,000.",
+   "note": "About $9.6bn notional, ~39% of Deribit BTC open interest.",
    "impact": "medium"
   },
   {
    "when": "Fri 25 Dec",
    "tag": "HOLIDAY",
    "event": "Christmas Day",
-   "note": "US, UK and most European markets closed; crypto trades 24/7.",
+   "note": "US, UK and most European markets closed; Borsa Istanbul open; crypto trades 24/7.",
    "impact": "low"
   },
   {
-   "when": "Fri 25 Dec",
-   "tag": "CRYPTO",
-   "event": "XPL token unlock",
-   "note": "About 4.6% of supply (~$5.9m).",
+   "when": "Mon 28 Dec",
+   "tag": "HOLIDAY",
+   "event": "Boxing Day (substitute)",
+   "note": "UK, Canada, Australia and New Zealand markets closed.",
    "impact": "low"
+  },
+  {
+   "when": "Tue 29 Dec",
+   "tag": "USD",
+   "event": "House price index; Dallas Fed services",
+   "note": "Light data in year-end trade.",
+   "impact": "low"
+  },
+  {
+   "when": "Wed 30 Dec",
+   "tag": "EUR",
+   "event": "Spain flash CPI (Dec)",
+   "note": "Last German trading day of 2026.",
+   "impact": "medium"
   },
   {
    "when": "Wed 30 Dec 22:00",
    "tag": "FED",
    "event": "FOMC minutes (8–9 Dec meeting)",
-   "note": "Read for how firmly officials back more hikes in January and March.",
+   "note": "Read for how firmly officials back further hikes in January and March.",
    "impact": "high"
   },
   {
    "when": "Thu 31 Dec",
    "tag": "CNY",
-   "event": "China official PMIs (Dec)",
-   "note": "First year-end read on Chinese factory activity.",
+   "event": "China official NBS PMIs (Dec)",
+   "note": "Year-end read on Chinese factory and services activity.",
    "impact": "medium"
   },
   {
    "when": "Thu 31 Dec 16:30",
    "tag": "USD",
    "event": "Weekly jobless claims",
-   "note": "Latest reading 181k, below forecasts.",
+   "note": "Previous reading 181k. UK early close; Germany, Switzerland and Japan shut.",
    "impact": "medium"
   },
   {
    "when": "Fri 1 Jan",
    "tag": "HOLIDAY",
    "event": "New Year's Day",
-   "note": "Most global markets closed.",
+   "note": "Global markets closed, including Borsa Istanbul.",
    "impact": "low"
   }
  ],
  "sources": [
   {
-   "title": "Eurasia Business News – Wall Street edges higher as Trump casts doubt on chip bill (23 Dec)",
-   "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+   "title": "Global-View – Christmas Eve wrap: Santa rally lifts stocks as dollar slips",
+   "url": "https://global-view.com/market-desk/christmas-eve-market-wrap-santa-rally/"
   },
   {
-   "title": "investingLive Americas FX news wrap, 23 Dec",
-   "url": "https://www.louisvelazquez.com/investinglive-americas-fx-news-wrap-23-dec-its-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
+   "title": "Stock Titan – US stocks close higher on Christmas Eve (24 Dec 2026)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
   },
   {
-   "title": "Trend & Ticker – November core PCE rises to 3.4%",
-   "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-23/november-pce-inflation-core-prices-3-4-percent"
+   "title": "FXStreet – Gold gains above $3,600 but hawkish Fed outlook a headwind",
+   "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"
   },
   {
-   "title": "FXStreet – Gold holds $3,600 amid thin Christmas Eve trading",
-   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322"
+   "title": "Twelve Data – XAU/USD daily historical data",
+   "url": "https://twelvedata.com/markets/300755/commodity/xau-usd/historical-data"
   },
   {
-   "title": "Mitrade – Gold rebounds on mixed US data before Christmas",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+   "title": "TipRanks – Dollar eyes strongest year since 2022 as Christmas Eve pullback lifts peers",
+   "url": "https://www.tipranks.com/news/u-s-dollar-eyes-strongest-year-since-2022-as-christmas-eve-pullback-lifts-yuan-and-major-peers"
   },
   {
-   "title": "MQL5 – XAUUSD quote",
-   "url": "https://www.mql5.com/en/quotes/metals/xauusd"
+   "title": "FXStreet – EUR/USD under Christmas pressure",
+   "url": "https://www.fxstreet.com/analysis/eur-usd-under-christmas-pressure-could-the-euro-hit-fresh-lows-before-year-end-202612240825"
   },
   {
-   "title": "FXStreet – Euro steadies in thin pre-holiday trade",
-   "url": "https://www.fxstreet.com/news/euro-steadies-in-thin-pre-holiday-trade-as-inflation-geopolitics-clash-202612240117"
+   "title": "The Company Chronicle – Oil steady as tankers are hit off Oman (24 Dec settle)",
+   "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
   },
   {
-   "title": "FX.co – EUR/USD, 24 December",
-   "url": "https://www.fx.co/en/analysis/468043"
+   "title": "investingLive – Tokyo core inflation tops 3% in December",
+   "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
   },
   {
-   "title": "FXStreet – EUR/USD nears 21-month lows",
-   "url": "https://www.fxstreet.com/news/10662-at-hand-eur-usd-nears-21-month-lows-with-us-inflation-data-in-focus-202612231247"
+   "title": "Newsquawk – Weekly economic calendar 28 Dec – 1 Jan 2027",
+   "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
   },
   {
-   "title": "investingLive – Asia calendar, 24 Dec: BoJ's Ueda speaks",
-   "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
+   "title": "IT Times – Crypto prices on 25 Dec (CoinMarketCap data)",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88678"
   },
   {
-   "title": "IT Times – Crypto prices on Dec. 24",
-   "url": "https://www.ittimes.com/news/articleView.html?idxno=88661"
+   "title": "TokenPost – Bitcoin reaches $49,964 ahead of $9.6bn options expiry",
+   "url": "https://www.tokenpost.com/news/investing/82152"
   },
   {
-   "title": "KuCoin – Crypto daily market report, 24 Dec",
-   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+   "title": "fxnx – Bitcoin (BTCUSD) analysis, 24 Dec 2026",
+   "url": "https://fxnx.com/en/analysis/btcusd-2026-12-24"
   },
   {
-   "title": "crypto.news – Bitcoin weekly gain as $50,000 rally fades",
-   "url": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/"
+   "title": "The Crypto Basic – What happened in crypto on 24 Dec 2026",
+   "url": "https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026/"
   },
   {
-   "title": "Briefs – Bitcoin near $47K as inflation lifts hike odds (ETF flows)",
-   "url": "https://www.briefs.co/news/bitcoin-near-47k-as-us-inflation-stokes-rate-hike-odds/"
+   "title": "The Block – XRP and SOL dominate altcoin ETF flows in 2026",
+   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
   },
   {
-   "title": "QuantumVest – December 2026 economic calendar",
-   "url": "https://quantumvest.io/uploads/1796159173_December_2026_Economic_Calendar_byWeek.pdf"
+   "title": "Bloomberg HT – Piyasalarda günün özeti, 24 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757"
+  },
+  {
+   "title": "CNBC-e – Borsa günü yükselişle kapadı (24 Aralık 2026)",
+   "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-24-aralik-2026-h44745"
   }
  ],
- "generated_at": "2026-12-24 07:20 TRT"
+ "generated_at": "2026-12-25 07:04 TRT"
 }
