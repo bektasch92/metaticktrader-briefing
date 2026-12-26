@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-26",
+ "date_label": "Sat 26 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Holiday lull.",
+ "lede": "Forex, gold and Wall Street are shut for the weekend after the Christmas break, with gold quoted near $3,640 and the euro around 1.071 following Thursday's softer-dollar session. Bitcoin briefly topped $50,000 on Christmas Day but has eased back to about $49,300.",
+ "snapshot_time": "Weekend · FX & gold: last holiday quotes vs Thu 24 Dec close · US500 & Brent: Thu close",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,639.8",
+   "change_pct": 0.08
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0710",
+   "change_pct": 0.32
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2804",
+   "change_pct": 0.38
+  },
+  {
+   "symbol": "US500",
+   "price": "7,430.9",
+   "change_pct": 0.71
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.80",
+   "change_pct": 0.17
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Recovered from December lows on Thursday as the dollar eased and sits a few dollars above its 3,635 pivot in thin holiday quotes. Monday's reopening and Wednesday's FOMC minutes are the next tests."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Closed Thursday at 1.0710, just above its 1.0700 pivot but still close to the 1.0662 low for 2026. Fed-hike pricing stays the main weight; FOMC minutes come Wednesday."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish bias",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "3,652 (4H 50-SMA)",
+    "3,663–3,665 (Thu high / R1)",
+    "3,680 (channel top)"
+   ],
+   "support": [
+    "3,605–3,607 (Thu low / S1)",
+    "3,568–3,569 (Dec low / channel base)"
+   ],
+   "indicators": "4H RSI ≈ 50 · 4H MACD turned positive · price inside a descending channel",
+   "note": "The bounce off the 3,568 monthly low has stalled under the 4-hour 50-period average, keeping price inside its falling channel."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0717–1.0727 (Thu high / R1)",
+    "1.0800",
+    "1.0827 (21-day average)"
+   ],
+   "support": [
+    "1.0662–1.0664 (2026 low)",
+    "1.0602 (Mar 2025 low)"
+   ],
+   "indicators": "Daily RSI ≈ 35 · weekly RSI ≈ 19 · below the 21-day average",
+   "note": "Lower highs since August (1.1711 → 1.0898) define the downtrend; the pair is bouncing inside a tight range just above the yearly low."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Range",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "50,600–50,700 (Christmas high)",
+    "52,750",
+    "55,360"
+   ],
+   "support": [
+    "49,170–49,890 (S1 / pivot)",
+    "47,815",
+    "46,510"
+   ],
+   "indicators": "4H RSI ≈ 69 earlier on Friday · 38.2% Fib of the Nov–Dec drop ≈ 49,890 · short-term MAs at 47,815 and 47,070 turning up",
+   "note": "Price was rejected just above 50,000 after the options expiry and is back below the 38.2% retracement, holding the upper half of its December range."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3606.9",
+   "pivot": "3635.1",
+   "r1": "3665.0",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0683",
+   "pivot": "1.0700",
+   "r1": "1.0727",
+   "bias": "above"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2760",
+   "pivot": "1.2792",
+   "r1": "1.2835",
+   "bias": "above"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "49,173",
+   "pivot": "49,889",
+   "r1": "50,624",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "STOCKS",
+   "text": "The S&P 500 finished Thursday's short session up 0.71% at 7,430.9, gaining 1.8% on the week after Washington and Beijing extended their trade truce to July 2027."
+  },
+  {
+   "tag": "FED",
+   "text": "Following last week's hike to 4.00–4.25% and sticky core PCE at 3.4%, futures still imply roughly an 85% chance of another quarter-point move in January."
+  },
+  {
+   "tag": "GOLD",
+   "text": "Holiday quotes keep gold near $3,640, yet with 10-year yields around 5% the metal is heading for its weakest calendar year since 2013."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent held near $90.80 into the break; tanker attacks in Gulf waters offset worries about a 2027 surplus, and February Brent expires Wednesday."
+  },
+  {
+   "tag": "CHIPS",
+   "text": "Chip-equipment makers fell over 8% on the week as new US limits on AI chip sales to China drew threats of retaliation from Beijing."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "06:58 TRT · 24h (CoinLore)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "49,272",
+    "change_pct": -0.2
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,570",
+    "change_pct": 0.3
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.8081",
+    "change_pct": -0.3
+   },
+   {
+    "symbol": "BNB",
+    "price": "462.70",
+    "change_pct": -0.53
+   },
+   {
+    "symbol": "SOL",
+    "price": "60.33",
+    "change_pct": -1.84
+   },
+   {
+    "symbol": "XMR",
+    "price": "405.72",
+    "change_pct": 4.11
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin topped $50,600 on Christmas Day, its first move above $50,000 in two weeks, then drifted back toward $49,300 by Saturday morning."
+   },
+   {
+    "tag": "OPTIONS",
+    "text": "Roughly $9.5bn of Deribit options expired Friday; settlement near $49,700, below the $50,000 strike, left those calls worthless."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs drew $281.7m on 24 Dec, their best day since early December, leaving the holiday week slightly positive; trading resumes Monday."
+   },
+   {
+    "tag": "ON-CHAIN",
+    "text": "Glassnode notes BTC has usually retested its crash low within three months, flagging about $41,000, while CryptoQuant points to improving ETF and Coinbase-premium signals."
+   },
+   {
+    "tag": "ALTS",
+    "text": "Privacy coins lead: Zcash is up about 18% over seven days and Monero gained around 4% in 24 hours, while Solana lagged."
+   },
+   {
+    "tag": "SECURITY",
+    "text": "A Butter Network Router V3 approval exploit drained about $3.2m; users are advised to revoke token approvals. Sberbank has opened BTC and ETH trading in rubles."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Mon 28 Dec",
+   "tag": "HOLIDAY",
+   "event": "Boxing Day (substitute)",
+   "note": "UK markets closed; US markets and spot crypto ETFs reopen after Christmas.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 28 Dec 16:30",
+   "tag": "USD",
+   "event": "Advance goods trade balance (Nov)",
+   "note": "Previous −$149.5bn.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 28 Dec 18:30",
+   "tag": "USD",
+   "event": "Dallas Fed manufacturing index",
+   "note": "Previous 6.8.",
+   "impact": "low"
+  },
+  {
+   "when": "Wed 30 Dec",
+   "tag": "OIL",
+   "event": "EIA inventories; February Brent expiry",
+   "note": "Supply headlines from the Gulf remain the swing factor.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec 22:00",
+   "tag": "FED",
+   "event": "FOMC minutes (December meeting)",
+   "note": "Read for how firmly officials back another hike in January.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 31 Dec",
+   "tag": "CNY",
+   "event": "China official NBS PMIs (Dec)",
+   "note": "New orders above 50 would support AUD and commodities.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 31 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "Previous 181k; thin year-end trading.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "tag": "HOLIDAY",
+   "event": "New Year's Day",
+   "note": "Global markets closed, including Borsa Istanbul; crypto trades 24/7.",
+   "impact": "low"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Twelve Data – XAU/USD daily historical data",
+   "url": "https://twelvedata.com/markets/300755/commodity/xau-usd/historical-data"
+  },
+  {
+   "title": "FXStreet – Gold news and forecasts",
+   "url": "https://www.fxstreet.com/markets/commodities/metals/gold"
+  },
+  {
+   "title": "USAGOLD – Daily precious metals report, 25 Dec 2026",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+  },
+  {
+   "title": "Pound Sterling Live – EUR/USD history 2026",
+   "url": "https://www.poundsterlinglive.com/history/EUR-USD-2026"
+  },
+  {
+   "title": "Pound Sterling Live – GBP/USD history 2026",
+   "url": "https://www.poundsterlinglive.com/history/GBP-USD-2026"
+  },
+  {
+   "title": "Pound Sterling Live – Euro to dollar week-ahead forecast",
+   "url": "https://www.poundsterlinglive.com/eurusd/24079-euro-to-dollar-week-ahead-forecast-2026-lows-pce-ecb"
+  },
+  {
+   "title": "MarketScreener/Reuters – Wall Street ends higher on Christmas Eve",
+   "url": "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+  },
+  {
+   "title": "The Company Chronicle – Brent and WTI Christmas Eve settle",
+   "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+  },
+  {
+   "title": "XTB – Three markets to watch next week",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/three-markets-to-watch-next-week-24-12-2026"
+  },
+  {
+   "title": "CoinLore – Crypto prices",
+   "url": "https://www.coinlore.com/"
+  },
+  {
+   "title": "CoinLore – Bitcoin daily historical data",
+   "url": "https://www.coinlore.com/coin/bitcoin/historical-data?interval=daily"
+  },
+  {
+   "title": "MarketSpeaker – Bitcoin slips back below $50,000 after Christmas rally",
+   "url": "https://marketspeaker.com/bitcoin-christmas-rally-50000-deribit-options-expiry/"
+  },
+  {
+   "title": "FX Leaders – Bitcoin tests $50,000 after Christmas options expiry",
+   "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+  },
+  {
+   "title": "Cointelegraph – Glassnode warns BTC bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti 25 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963"
+  },
+  {
+   "title": "CNBC-e – Borsa düşüşle kapandı (25 Aralık 2026)",
+   "url": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822"
+  }
+ ],
+ "generated_at": "2026-12-26 07:25 TRT"
+}
