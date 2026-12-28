@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-28",
+ "date_label": "Mon 28 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Dollar firm, gold slips.",
+ "lede": "The dollar edged up and Asian chip stocks fell after Trump said he would let the China chip-export bill become law, with January Fed-hike bets intact ahead of Wednesday's minutes. Gold dropped about 1% towards $3,600 and bitcoin slid back near $48,500 in thin year-end trade.",
+ "snapshot_time": "≈06:45 TRT · % vs Thu 24 Dec close · US500: Thu cash close, % = S&P futures today",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,597.9",
+   "change_pct": -1.1
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0685",
+   "change_pct": -0.25
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2769",
+   "change_pct": -0.27
+  },
+  {
+   "symbol": "US500",
+   "price": "7,430.9",
+   "change_pct": -0.3
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.50",
+   "change_pct": -0.34
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Down about 1% near 3,598 in thin Asian trade as Fed-hike pricing and a firmer dollar weigh; back below its 3,635 pivot. Wednesday's FOMC minutes are the week's main test."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Opened with a bearish gap to 1.0685, below its 1.0700 pivot and close to the 1.0663 yearly low. US goods trade data today is minor; minutes on Wednesday matter more."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "3,635–3,644 (pivot / Monday open high)",
+    "3,662–3,664 (Thu high / R1)",
+    "3,679 (20-day EMA)"
+   ],
+   "support": [
+    "3,590 (Asian low / 61.8% Fib)",
+    "3,568 (22–23 Dec lows)",
+    "3,427 (25 Nov low)"
+   ],
+   "indicators": "RSI(14) ≈ 40 · below the 20-day EMA and the 21/50/100-day averages",
+   "note": "Monday's drop erased most of last week's rebound and put price back under its pivot, heading for the twin December lows inside a falling structure."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0700 (pivot)",
+    "1.0726–1.0735",
+    "1.0794 (20-day average)"
+   ],
+   "support": [
+    "1.0663 (2026 low / double bottom)",
+    "1.0625 (76.4% retracement)",
+    "1.0600"
+   ],
+   "indicators": "Below the 20-day (≈1.0794) and 200-day (≈1.1400) averages · daily momentum stretched",
+   "note": "Lower highs since August define the trend; the pair is consolidating in a narrow band just above the yearly low after Monday's gap lower."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.2792–1.2799 (pivot / 9-day EMA)",
+    "1.2813–1.2835 (R1)",
+    "1.3040 (50-day EMA)"
+   ],
+   "support": [
+    "1.2753",
+    "1.2709–1.2714 (2026 low)",
+    "1.2600"
+   ],
+   "indicators": "RSI(14) ≈ 33 · below the 9- and 50-day EMAs",
+   "note": "Cable keeps stalling near 1.28 and is drifting back towards the year's low within a series of lower highs."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish bias",
+   "timeframe": "4H / Daily",
+   "resistance": [
+    "49,490–49,520 (realised price / pivot)",
+    "50,030–50,290 (R1 / Sun high)",
+    "50,680 (Christmas high)"
+   ],
+   "support": [
+    "48,000–48,750 (zone / S1)",
+    "46,880",
+    "42,450–42,480 (December low)"
+   ],
+   "indicators": "Below the 50-day (~55,000) and 200-day (~68,000) averages · Fear & Greed 13 · price below realised price",
+   "note": "Another rejection in the 50,000–50,700 band sent price back under its realised price, keeping it in the range above the mid-December low."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3608.1",
+   "pivot": "3635.3",
+   "r1": "3663.9",
+   "bias": "below"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0683",
+   "pivot": "1.0700",
+   "r1": "1.0727",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2760",
+   "pivot": "1.2792",
+   "r1": "1.2835",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "48,751",
+   "pivot": "49,520",
+   "r1": "50,027",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "Economic confidence (Dec)",
+   "impact": "low"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Advance goods trade balance (Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "18:30",
+   "ccy": "USD",
+   "event": "Dallas Fed manufacturing index (Dec)",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "CHIPS",
+   "text": "Trump said he won't sign the AI-chip export bill aimed at China but will let it become law; Kospi and Hang Seng fell about 1%."
+  },
+  {
+   "tag": "FED",
+   "text": "Futures still price a January hike as the most likely outcome, with US 10-year yields holding near 5% before Wednesday's minutes."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent hovers near $90.50 after weekend reports of tankers struck off Saudi Arabia and near Hormuz; February Brent expires Wednesday."
+  },
+  {
+   "tag": "GOLD",
+   "text": "Spot gold is down more than 16% for 2026, heading for its steepest annual fall since 2013."
+  },
+  {
+   "tag": "JPY",
+   "text": "The yen weakened past 162 per dollar; Tokyo core CPI at 3.1% keeps the BoJ's 21–22 January meeting in view."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "≈06:00 TRT Mon · 24h (SoSoValue)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48,496",
+    "change_pct": -1.56
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,561",
+    "change_pct": -1.07
+   },
+   {
+    "symbol": "SOL",
+    "price": "59.17",
+    "change_pct": -1.0
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7805",
+    "change_pct": -2.72
+   },
+   {
+    "symbol": "BNB",
+    "price": "460.12",
+    "change_pct": -1.45
+   },
+   {
+    "symbol": "ZEC",
+    "price": "792.01",
+    "change_pct": -1.38
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin slipped to about $48,500, some 4% below its Christmas high of $50,681 and back under its ~$49,490 realised price."
+   },
+   {
+    "tag": "MINING",
+    "text": "Difficulty fell 5.94% on Sunday; it is down 14.6% this year, setting up the network's first-ever calendar-year decline."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs ended last week only $7.4m in the black after a $902m outflow week; December is still about $1.7bn negative."
+   },
+   {
+    "tag": "SECURITY",
+    "text": "Coinbase says a Christmas Day exploit of roughly $86m hit corporate funds, not customers, and the flaw has been patched."
+   },
+   {
+    "tag": "UNLOCKS",
+    "text": "About $459m of tokens unlock across 38 projects through 3 January, led by HBAR (~$177m, 31 Dec) and BTW (~$72m, 2 Jan)."
+   },
+   {
+    "tag": "ALTS",
+    "text": "Layer-2 tokens led the overnight pullback (STRK −6.7%, ARB −4.4%), while PUMP rose about 4% against the trend."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Mon 28 Dec 16:30",
+   "tag": "USD",
+   "event": "Advance goods trade balance (Nov)",
+   "note": "Previous −$149.7bn.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 28 Dec 18:30",
+   "tag": "USD",
+   "event": "Dallas Fed manufacturing (Dec)",
+   "note": "Exp 5.0, prev 6.8.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 29 Dec 17:00",
+   "tag": "USD",
+   "event": "Case-Shiller home prices (Oct)",
+   "note": "Previous +2.1% y/y.",
+   "impact": "low"
+  },
+  {
+   "when": "Wed 30 Dec 11:00",
+   "tag": "EUR",
+   "event": "Spain flash CPI (Dec)",
+   "note": "Previous 4.1% y/y (HICP); first euro-area December inflation read.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec",
+   "tag": "OIL",
+   "event": "February Brent contract expiry",
+   "note": "Gulf shipping incidents remain the swing factor.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec 22:00",
+   "tag": "FED",
+   "event": "FOMC minutes (8–9 Dec meeting)",
+   "note": "Read for support behind a January hike; Fed range 4.00–4.25%.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 31 Dec 03:00",
+   "tag": "HBAR",
+   "event": "Hedera token unlock (~$177m)",
+   "note": "Largest unlock of the week, about 8.6% of market value.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 31 Dec 04:30",
+   "tag": "CNY",
+   "event": "China NBS PMIs (Dec)",
+   "note": "Manufacturing previous 49.4.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 31 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "Previous 181k; year-end liquidity thin.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "tag": "HOLIDAY",
+   "event": "New Year's Day",
+   "note": "Most markets closed; crypto trades 24/7; Ripple's monthly XRP escrow release due.",
+   "impact": "low"
+  }
+ ],
+ "week_ahead": {
+  "period": "28 Dec – 1 Jan",
+  "intro": "The last week of 2026 is short and thin: the UK and Canada are out today, Japan and Germany on Thursday and almost everyone on Friday. Wednesday's FOMC minutes are the only top-tier event, landing on markets that already lean towards a January Fed hike.",
+  "themes": [
+   {
+    "tag": "FED",
+    "text": "Minutes of the December hike will be scanned for how many officials back another move in January; the dollar sits near 21-month highs."
+   },
+   {
+    "tag": "CHIPS",
+    "text": "The China chip-export bill becoming law tests the US-China trade truce and weighs on Asian tech stocks."
+   },
+   {
+    "tag": "LIQUIDITY",
+    "text": "Holiday-thin trading can exaggerate moves in gold, FX and crypto around otherwise minor data."
+   },
+   {
+    "tag": "OIL",
+    "text": "Tanker attacks around the Gulf and Wednesday's Brent expiry keep crude volatile near $90."
+   },
+   {
+    "tag": "CRYPTO",
+    "text": "Bitcoin keeps failing at $50,000; ETF flows and roughly $459m of token unlocks are the swing factors."
+   }
+  ],
+  "events": [
+   {
+    "day": "Mon",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Advance goods trade balance (Nov)",
+    "note": "Prev −$149.7bn",
+    "impact": "medium"
+   },
+   {
+    "day": "Mon",
+    "time": "18:30",
+    "ccy": "USD",
+    "event": "Dallas Fed manufacturing (Dec)",
+    "note": "Exp 5.0, prev 6.8",
+    "impact": "low"
+   },
+   {
+    "day": "Tue",
+    "time": "17:00",
+    "ccy": "USD",
+    "event": "Case-Shiller home prices (Oct)",
+    "note": "Prev +2.1% y/y",
+    "impact": "low"
+   },
+   {
+    "day": "Wed",
+    "time": "11:00",
+    "ccy": "EUR",
+    "event": "Spain flash CPI (Dec)",
+    "note": "Prev 4.1% y/y",
+    "impact": "medium"
+   },
+   {
+    "day": "Wed",
+    "time": "22:00",
+    "ccy": "USD",
+    "event": "FOMC minutes",
+    "note": "December 25bp hike to 4.00–4.25%",
+    "impact": "high"
+   },
+   {
+    "day": "Thu",
+    "time": "03:00",
+    "ccy": "CRYPTO",
+    "event": "HBAR token unlock",
+    "note": "~$177m",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "04:30",
+    "ccy": "CNY",
+    "event": "NBS manufacturing PMI (Dec)",
+    "note": "Prev 49.4",
+    "impact": "medium"
+   },
+   {
+    "day": "Thu",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Initial jobless claims",
+    "note": "Prev 181k",
+    "impact": "medium"
+   },
+   {
+    "day": "Fri",
+    "time": "—",
+    "ccy": "ALL",
+    "event": "New Year's Day holiday",
+    "note": "Most markets closed",
+    "impact": "low"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Bloomberg via SWI swissinfo – Stocks decline on chip concerns, Treasuries gain (28 Dec)",
+   "url": "https://www.swissinfo.ch/eng/stocks-decline-on-chip-concerns,-treasuries-gain:-markets-wrap/92602665"
+  },
+  {
+   "title": "Saxo – Asia Market Quick Take, 28 Dec 2026",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+  },
+  {
+   "title": "FXStreet – Gold begins year-end trading on a bearish note",
+   "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-begins-year-end-trading-on-a-bearish-note-202612280304"
+  },
+  {
+   "title": "FXStreet – Euro moves little as Fed outlook, chip tensions weigh",
+   "url": "https://www.fxstreet.com/news/euro-moves-little-as-fed-outlook-chip-tensions-weigh-on-sentiment-202612280102"
+  },
+  {
+   "title": "FXStreet – British Pound stays pressured as US Dollar gains",
+   "url": "https://www.fxstreet.com/news/british-pound-stays-pressured-as-us-dollar-gains-on-fed-caution-us-china-tensions-202612280336"
+  },
+  {
+   "title": "MQL5 blog – XAUUSD morning outlook 28 Dec (Thu 24 Dec OHLC)",
+   "url": "https://www.mql5.com/en/blogs/post/786976"
+  },
+  {
+   "title": "Admirals – EUR/USD outlook 28–31 December 2026",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/eur-usd-outlook-28-31-december-2026"
+  },
+  {
+   "title": "DailyForex – Weekly pairs in focus, 28 Dec–1 Jan",
+   "url": "https://dailyforex.com/forex-technical-analysis/2026/12/28-to-01-01-2027-weekly-pairs-in-focus/253186"
+  },
+  {
+   "title": "Global Oil Shock – Brent last close and Gulf tanker incidents",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  },
+  {
+   "title": "Washington Post – Trump to let chip export restrictions become law",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+  },
+  {
+   "title": "Cointelegraph – Bitcoin slips below $50K as post-Christmas retreat repeats",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+  },
+  {
+   "title": "ChainCatcher (SoSoValue data) – Crypto market retraces, Layer2 leads losses",
+   "url": "https://www.chaincatcher.com/en/article/2315810"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 28 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+  },
+  {
+   "title": "KuCoin – 38 altcoins to see $459M in token unlocks (28 Dec–3 Jan)",
+   "url": "https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3"
+  },
+  {
+   "title": "CoinLore – Bitcoin daily historical data",
+   "url": "https://www.coinlore.com/coin/bitcoin/historical-data?interval=daily"
+  },
+  {
+   "title": "Ekotürk – Döviz kurları, 28 Aralık 2026",
+   "url": "https://www.ekoturk.com/doviz/dolar-ve-euro-bugun-ne-kadar-28-aralik-2026-guncel-doviz-kurlari"
+  }
+ ],
+ "generated_at": "2026-12-28 07:10 TRT"
+}

@@ -1,0 +1,629 @@
+{
+ "lang": "tr",
+ "date": "2026-12-28",
+ "date_label": "Pzt 28 Ara",
+ "headline1": "Piyasa havası:",
+ "headline2": "Dolar sağlam, altın geriliyor.",
+ "lede": "Trump'ın Çin'e yönelik çip ihracatı yasasını imzalamadan yürürlüğe girmesine izin vereceğini açıklamasıyla Asya'da çip hisseleri düştü, dolar hafif değer kazandı; ocakta Fed artırımı beklentisi çarşamba günkü tutanaklar öncesi korunuyor. Ons altın yıl sonu sığ işlemlerinde yaklaşık %1 düşüşle 3.600 dolara yaklaşırken bitcoin 48.500 dolar civarına geriledi.",
+ "snapshot_time": "≈06:45 TSİ · değişim 24 Ara kapanışına göre · US500: Per spot kapanışı, % = bugünkü S&P vadelisi",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3.597,9",
+   "change_pct": -1.1
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1,0685",
+   "change_pct": -0.25
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1,2769",
+   "change_pct": -0.27
+  },
+  {
+   "symbol": "US500",
+   "price": "7.430,9",
+   "change_pct": -0.3
+  },
+  {
+   "symbol": "Brent",
+   "price": "90,50",
+   "change_pct": -0.34
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Fed artırım fiyatlaması ve güçlenen doların baskısıyla Asya'da yaklaşık %1 düşüp 3.598 civarına indi; 3.635'teki pivotun altında. Haftanın asıl sınavı çarşamba günkü FOMC tutanakları."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Haftaya aşağı boşlukla başlayıp 1,0685'e geriledi; 1,0700 pivotunun altında ve 1,0663'teki yılın dibine yakın. Bugünkü ABD dış ticaret verisi ikincil, belirleyici olan çarşamba tutanakları."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Düşüş",
+   "timeframe": "4S / Günlük",
+   "resistance": [
+    "3.635–3.644 (pivot / pazartesi açılış zirvesi)",
+    "3.662–3.664 (Per zirvesi / R1)",
+    "3.679 (20 günlük ÜHO)"
+   ],
+   "support": [
+    "3.590 (Asya dibi / %61,8 Fib)",
+    "3.568 (22–23 Ara dipleri)",
+    "3.427 (25 Kas dibi)"
+   ],
+   "indicators": "RSI(14) ≈ 40 · 20 günlük üssel ortalama ile 21/50/100 günlük ortalamaların altında",
+   "note": "Pazartesi düşüşü geçen haftanın toparlanmasının çoğunu sildi; fiyat yeniden pivotun altında ve alçalan yapı içinde aralık diplerine yöneliyor."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,0700 (pivot)",
+    "1,0726–1,0735",
+    "1,0794 (20 günlük ortalama)"
+   ],
+   "support": [
+    "1,0663 (2026 dibi / ikili dip)",
+    "1,0625 (%76,4 geri çekilme)",
+    "1,0600"
+   ],
+   "indicators": "20 günlük (≈1,0794) ve 200 günlük (≈1,1400) ortalamaların altında · günlük momentum aşırı gerilmiş",
+   "note": "Ağustostan bu yana alçalan tepeler trendi belirliyor; parite pazartesi boşluğunun ardından yıllık dibin hemen üzerinde dar bantta konsolide oluyor."
+  },
+  {
+   "symbol": "GBPUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1,2792–1,2799 (pivot / 9 günlük ÜHO)",
+    "1,2813–1,2835 (R1)",
+    "1,3040 (50 günlük ÜHO)"
+   ],
+   "support": [
+    "1,2753",
+    "1,2709–1,2714 (2026 dibi)",
+    "1,2600"
+   ],
+   "indicators": "RSI(14) ≈ 33 · 9 ve 50 günlük üssel ortalamaların altında",
+   "note": "Sterlin 1,28 çevresinde tekrar tekrar takılıyor ve alçalan tepeler dizisi içinde yılın dibine doğru kayıyor."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Düşüş eğilimli",
+   "timeframe": "4S / Günlük",
+   "resistance": [
+    "49.490–49.520 (gerçekleşmiş fiyat / pivot)",
+    "50.030–50.290 (R1 / Paz zirvesi)",
+    "50.680 (Noel zirvesi)"
+   ],
+   "support": [
+    "48.000–48.750 (bölge / S1)",
+    "46.880",
+    "42.450–42.480 (aralık dibi)"
+   ],
+   "indicators": "50 günlük (~55.000) ve 200 günlük (~68.000) ortalamaların altında · Korku & Açgözlülük 13 · fiyat gerçekleşmiş fiyatın altında",
+   "note": "50.000–50.700 bandından gelen yeni ret fiyatı gerçekleşmiş fiyatın altına itti; aralık ortasındaki dibin üzerindeki yatay bant korunuyor."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3608.1",
+   "pivot": "3635.3",
+   "r1": "3663.9",
+   "bias": "below"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0683",
+   "pivot": "1.0700",
+   "r1": "1.0727",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2760",
+   "pivot": "1.2792",
+   "r1": "1.2835",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "48,751",
+   "pivot": "49,520",
+   "r1": "50,027",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TSİ",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "Ekonomik güven endeksi (Ara)",
+   "impact": "low"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Öncü mal ticareti dengesi (Kas)",
+   "impact": "medium"
+  },
+  {
+   "time": "18:30",
+   "ccy": "USD",
+   "event": "Dallas Fed imalat endeksi (Ara)",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "ÇİP",
+   "text": "Trump, Çin'e yapay zekâ çipi ihracatını kısıtlayan yasayı imzalamayacağını ancak yürürlüğe girmesine izin vereceğini söyledi; Kospi ve Hang Seng %1 civarı düştü."
+  },
+  {
+   "tag": "FED",
+   "text": "Vadeli piyasalar ocakta faiz artırımını hâlâ en olası senaryo olarak fiyatlıyor; ABD 10 yıllık faizi çarşamba tutanakları öncesi %5 civarında."
+  },
+  {
+   "tag": "PETROL",
+   "text": "Suudi Arabistan açıklarında ve Hürmüz yakınında tankerlerin vurulduğu haberleri sonrası Brent 90,50 dolar civarında; şubat kontratı çarşamba sona eriyor."
+  },
+  {
+   "tag": "ALTIN",
+   "text": "Ons altın 2026'da %16'dan fazla değer kaybetti ve 2013'ten bu yana en sert yıllık düşüşüne gidiyor."
+  },
+  {
+   "tag": "YEN",
+   "text": "Yen dolar karşısında 162'nin üzerine zayıfladı; Tokyo çekirdek enflasyonunun %3,1 olması BoJ'un 21–22 Ocak toplantısını öne çıkarıyor."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "≈06:00 TSİ Pzt · 24 saat (SoSoValue)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48.496",
+    "change_pct": -1.56
+   },
+   {
+    "symbol": "ETH",
+    "price": "1.561",
+    "change_pct": -1.07
+   },
+   {
+    "symbol": "SOL",
+    "price": "59,17",
+    "change_pct": -1.0
+   },
+   {
+    "symbol": "XRP",
+    "price": "0,7805",
+    "change_pct": -2.72
+   },
+   {
+    "symbol": "BNB",
+    "price": "460,12",
+    "change_pct": -1.45
+   },
+   {
+    "symbol": "ZEC",
+    "price": "792,01",
+    "change_pct": -1.38
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin yaklaşık 48.500 dolara geriledi; 50.681 dolarlık Noel zirvesinin %4 kadar altında ve ~49.490 dolarlık gerçekleşmiş fiyatın gerisinde."
+   },
+   {
+    "tag": "MADENCİLİK",
+    "text": "Madencilik zorluğu pazar günü %5,94 düştü; yılbaşından beri %14,6 gerileyen ağ, ilk kez bir takvim yılını düşüşle kapatmaya hazırlanıyor."
+   },
+   {
+    "tag": "ETF",
+    "text": "ABD spot bitcoin ETF'leri, 902 milyon dolarlık çıkış haftasının ardından geçen haftayı yalnızca 7,4 milyon dolar girişle kapattı; aralıkta net çıkış ~1,7 milyar dolar."
+   },
+   {
+    "tag": "GÜVENLİK",
+    "text": "Coinbase, Noel'deki yaklaşık 86 milyon dolarlık açığın müşteri değil şirket fonlarını etkilediğini ve sorunun giderildiğini bildirdi."
+   },
+   {
+    "tag": "KİLİT AÇILIMI",
+    "text": "3 Ocak'a kadar 38 projede ~459 milyon dolarlık token serbest kalacak; en büyükleri HBAR (~177 mn $, 31 Ara) ve BTW (~72 mn $, 2 Oca)."
+   },
+   {
+    "tag": "ALTCOIN",
+    "text": "Gece boyunca katman-2 tokenleri düşüşe öncülük etti (STRK −%6,7, ARB −%4,4); PUMP ise trende rağmen %4 civarı yükseldi."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Pzt 28 Ara 16:30",
+   "tag": "USD",
+   "event": "Öncü mal ticareti dengesi (Kas)",
+   "note": "Önceki −149,7 mlr $.",
+   "impact": "medium"
+  },
+  {
+   "when": "Pzt 28 Ara 18:30",
+   "tag": "USD",
+   "event": "Dallas Fed imalat endeksi (Ara)",
+   "note": "Beklenti 5,0, önceki 6,8.",
+   "impact": "low"
+  },
+  {
+   "when": "Sal 29 Ara 17:00",
+   "tag": "USD",
+   "event": "Case-Shiller konut fiyatları (Eki)",
+   "note": "Önceki yıllık %2,1.",
+   "impact": "low"
+  },
+  {
+   "when": "Çar 30 Ara 11:00",
+   "tag": "EUR",
+   "event": "İspanya öncü TÜFE (Ara)",
+   "note": "Önceki yıllık %4,1; Euro Bölgesi'nden ilk aralık enflasyon sinyali.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 30 Ara",
+   "tag": "PETROL",
+   "event": "Şubat vadeli Brent kontratının sona ermesi",
+   "note": "Körfez'deki gemi saldırıları belirleyici.",
+   "impact": "medium"
+  },
+  {
+   "when": "Çar 30 Ara 22:00",
+   "tag": "FED",
+   "event": "FOMC tutanakları (8–9 Ara toplantısı)",
+   "note": "Ocak artırımına verilen destek izlenecek; faiz bandı %4,00–4,25.",
+   "impact": "high"
+  },
+  {
+   "when": "Per 31 Ara 03:00",
+   "tag": "HBAR",
+   "event": "Hedera token kilit açılımı (~177 mn $)",
+   "note": "Haftanın en büyük açılımı, piyasa değerinin ~%8,6'sı.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 31 Ara 04:30",
+   "tag": "CNY",
+   "event": "Çin NBS PMI'ları (Ara)",
+   "note": "İmalat önceki 49,4.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 31 Ara 16:30",
+   "tag": "USD",
+   "event": "Haftalık işsizlik başvuruları",
+   "note": "Önceki 181 bin; yıl sonu likiditesi düşük.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 1 Oca",
+   "tag": "TATİL",
+   "event": "Yılbaşı",
+   "note": "Borsa İstanbul dahil çoğu piyasa kapalı; kripto 7/24 işlem görüyor.",
+   "impact": "low"
+  },
+  {
+   "when": "Pzt 4 Oca 10:00",
+   "tag": "TÜİK",
+   "event": "Aralık enflasyonu (TÜFE)",
+   "note": "TCMB anketinde aylık beklenti %0,79; kasımda yıllık %30,08.",
+   "impact": "high"
+  }
+ ],
+ "week_ahead": {
+  "period": "28 Ara – 1 Oca",
+  "intro": "2026'nın son haftası kısa ve sığ: bugün İngiltere ve Kanada, perşembe Japonya ve Almanya, cuma ise neredeyse tüm piyasalar tatilde. Tek birinci derece gelişme, piyasanın zaten ocakta Fed artırımına yatkın olduğu bir ortamda çarşamba açıklanacak FOMC tutanakları. Borsa İstanbul perşembe tam gün açık, 1 Ocak'ta kapalı.",
+  "themes": [
+   {
+    "tag": "FED",
+    "text": "Aralık artırımının tutanaklarında ocakta yeni bir adımı destekleyen üye sayısına bakılacak; dolar 21 ayın zirvesine yakın."
+   },
+   {
+    "tag": "ÇİP",
+    "text": "Çin'e çip ihracatı yasasının yürürlüğe girmesi ABD-Çin ticaret ateşkesini sınıyor ve Asya teknoloji hisselerine baskı yapıyor."
+   },
+   {
+    "tag": "LİKİDİTE",
+    "text": "Tatil nedeniyle sığ işlemler altın, döviz ve kriptoda küçük verilerde bile hareketleri büyütebilir."
+   },
+   {
+    "tag": "TÜRKİYE",
+    "text": "İşsizlik ve dış ticaret verileri, 1 Ocak'ta yürürlüğe giren asgari ücret ve 4 Ocak'taki aralık enflasyonu öncesi gündem yoğun."
+   },
+   {
+    "tag": "KRİPTO",
+    "text": "Bitcoin 50.000 doları aşmakta zorlanıyor; ETF akımları ve ~459 milyon dolarlık token açılımları belirleyici."
+   }
+  ],
+  "events": [
+   {
+    "day": "Pzt",
+    "time": "10:00",
+    "ccy": "TRY",
+    "event": "Ekonomik güven endeksi (Ara)",
+    "note": "Önceki 98,4",
+    "impact": "low"
+   },
+   {
+    "day": "Pzt",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Öncü mal ticareti dengesi (Kas)",
+    "note": "Önceki −149,7 mlr $",
+    "impact": "medium"
+   },
+   {
+    "day": "Pzt",
+    "time": "18:30",
+    "ccy": "USD",
+    "event": "Dallas Fed imalat endeksi (Ara)",
+    "note": "Beklenti 5,0, önceki 6,8",
+    "impact": "low"
+   },
+   {
+    "day": "Sal",
+    "time": "14:00",
+    "ccy": "TRY",
+    "event": "BDDK aylık bankacılık verileri (Kas)",
+    "note": "Kredi ve mevduat eğilimi",
+    "impact": "low"
+   },
+   {
+    "day": "Sal",
+    "time": "17:00",
+    "ccy": "USD",
+    "event": "Case-Shiller konut fiyatları (Eki)",
+    "note": "Önceki yıllık %2,1",
+    "impact": "low"
+   },
+   {
+    "day": "Çar",
+    "time": "10:00",
+    "ccy": "TRY",
+    "event": "İşgücü istatistikleri (Kas)",
+    "note": "Önceki işsizlik %8,3",
+    "impact": "medium"
+   },
+   {
+    "day": "Çar",
+    "time": "11:00",
+    "ccy": "EUR",
+    "event": "İspanya öncü TÜFE (Ara)",
+    "note": "Önceki yıllık %4,1",
+    "impact": "medium"
+   },
+   {
+    "day": "Çar",
+    "time": "22:00",
+    "ccy": "USD",
+    "event": "FOMC tutanakları",
+    "note": "Aralıkta 25 baz puan artırım, %4,00–4,25",
+    "impact": "high"
+   },
+   {
+    "day": "Per",
+    "time": "04:30",
+    "ccy": "CNY",
+    "event": "NBS imalat PMI (Ara)",
+    "note": "Önceki 49,4",
+    "impact": "medium"
+   },
+   {
+    "day": "Per",
+    "time": "10:00",
+    "ccy": "TRY",
+    "event": "Dış ticaret dengesi (Kas)",
+    "note": "Önceki 6,71 mlr $ açık; öncü veri 10,4 mlr $",
+    "impact": "medium"
+   },
+   {
+    "day": "Per",
+    "time": "16:30",
+    "ccy": "USD",
+    "event": "Haftalık işsizlik başvuruları",
+    "note": "Önceki 181 bin",
+    "impact": "medium"
+   },
+   {
+    "day": "Cum",
+    "time": "—",
+    "ccy": "TÜMÜ",
+    "event": "Yılbaşı tatili",
+    "note": "Borsa İstanbul dahil çoğu piyasa kapalı",
+    "impact": "low"
+   }
+  ]
+ },
+ "turkey": {
+  "snapshot_time": "Kur ve gram altın ≈06:40 TSİ (Ekotürk) · BIST: 25 Ara kapanış",
+  "summary": "Borsa İstanbul'da yılın son haftası başlıyor; BIST 100 cuma gününü 11.073,51 puandan hafif ekside kapatırken bankacılık endeksi dört günde yaklaşık %6 yükselerek haftanın yıldızı oldu ve yabancılar üst üste ikinci hafta net hisse alıcısıydı. Dolar/TL sabaha 51,65 civarında yatay başlarken ons altındaki %1'lik düşüş gram altını 5.970 TL'nin altına çekti. Haftanın gündeminde işsizlik ve dış ticaret verileri, 1 Ocak'ta yürürlüğe girecek asgari ücret ve 4 Ocak'taki aralık enflasyonu var.",
+  "snapshot": [
+   {
+    "symbol": "USD/TRY",
+    "price": "51,65",
+    "change_pct": 0.07
+   },
+   {
+    "symbol": "EUR/TRY",
+    "price": "55,24",
+    "change_pct": -0.07
+   },
+   {
+    "symbol": "BIST 100",
+    "price": "11.073,51",
+    "change_pct": -0.19
+   },
+   {
+    "symbol": "BIST BANKA",
+    "price": "14.959,38",
+    "change_pct": 1.0
+   },
+   {
+    "symbol": "GRAM ALTIN",
+    "price": "5.968,35 ₺",
+    "change_pct": -1.12
+   }
+  ],
+  "news": [
+   {
+    "tag": "ASGARİ ÜCRET",
+    "text": "Net 36.521 TL olarak belirlenen 2027 asgari ücreti 1 Ocak'ta yürürlüğe giriyor; etkisi enflasyon beklentileri açısından izleniyor."
+   },
+   {
+    "tag": "ENFLASYON",
+    "text": "Kasımda yıllık %30,08'e gerileyen TÜFE için TCMB anketi aralıkta aylık %0,79, yıl sonunda %29,93 bekliyor; veri 4 Ocak'ta."
+   },
+   {
+    "tag": "BANKA",
+    "text": "XBANK geçen hafta dört işlem gününde yaklaşık %6 yükseldi; İş Bankası'nın pay geri alım programı destek oldu."
+   },
+   {
+    "tag": "YABANCI",
+    "text": "Yabancı yatırımcılar geçen hafta 68 milyon dolarlık hisse alarak üst üste ikinci hafta net alıcı oldu, DİBS'te ise satış yaptı."
+   },
+   {
+    "tag": "ŞİRKET",
+    "text": "Otokar'ın Koç Holding'e 1,43 milyar TL'lik pay satışı ve Metgün Enerji'nin Sivas RES YEKA sözleşmesi 29 Aralık'ta gündemde."
+   },
+   {
+    "tag": "BORSA",
+    "text": "Borsa İstanbul 31 Aralık'ta tam gün işlem görecek, 1 Ocak'ta kapalı olacak; yeni yılın ilk seansı 4 Ocak Pazartesi."
+   }
+  ],
+  "upcoming": [
+   {
+    "when": "Pzt 28 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "Ekonomik güven endeksi (Ara)",
+    "note": "Önceki 98,4.",
+    "impact": "medium"
+   },
+   {
+    "when": "Sal 29 Ara 14:00",
+    "tag": "BDDK",
+    "event": "Aylık bankacılık verileri (Kas)",
+    "note": "Kredi büyümesi ve mevduat eğilimi.",
+    "impact": "low"
+   },
+   {
+    "when": "Çar 30 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "İşgücü istatistikleri (Kas)",
+    "note": "Önceki işsizlik oranı %8,3.",
+    "impact": "medium"
+   },
+   {
+    "when": "Per 31 Ara 10:00",
+    "tag": "TÜİK",
+    "event": "Dış ticaret istatistikleri (Kas)",
+    "note": "Önceki 6,71 mlr $ açık; Ticaret Bakanlığı öncü verisi 10,4 mlr $.",
+    "impact": "medium"
+   },
+   {
+    "when": "Per 31 Ara 14:30",
+    "tag": "TCMB",
+    "event": "Haftalık menkul kıymet istatistikleri",
+    "note": "Yabancı akımları izlenecek.",
+    "impact": "low"
+   },
+   {
+    "when": "Cum 1 Oca",
+    "tag": "TATİL",
+    "event": "Yılbaşı – Borsa İstanbul kapalı",
+    "note": "Asgari ücret artışı yürürlükte.",
+    "impact": "low"
+   },
+   {
+    "when": "Pzt 4 Oca 10:00",
+    "tag": "TÜİK",
+    "event": "Aralık enflasyonu (TÜFE)",
+    "note": "Beklenti aylık %0,79 (TCMB anketi); kasımda yıllık %30,08.",
+    "impact": "high"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "Bloomberg via SWI swissinfo – Stocks decline on chip concerns, Treasuries gain (28 Dec)",
+   "url": "https://www.swissinfo.ch/eng/stocks-decline-on-chip-concerns,-treasuries-gain:-markets-wrap/92602665"
+  },
+  {
+   "title": "Saxo – Asia Market Quick Take, 28 Dec 2026",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+  },
+  {
+   "title": "FXStreet – Gold begins year-end trading on a bearish note",
+   "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-begins-year-end-trading-on-a-bearish-note-202612280304"
+  },
+  {
+   "title": "FXStreet – Euro moves little as Fed outlook, chip tensions weigh",
+   "url": "https://www.fxstreet.com/news/euro-moves-little-as-fed-outlook-chip-tensions-weigh-on-sentiment-202612280102"
+  },
+  {
+   "title": "FXStreet – British Pound stays pressured as US Dollar gains",
+   "url": "https://www.fxstreet.com/news/british-pound-stays-pressured-as-us-dollar-gains-on-fed-caution-us-china-tensions-202612280336"
+  },
+  {
+   "title": "Admirals – EUR/USD outlook 28–31 December 2026",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/eur-usd-outlook-28-31-december-2026"
+  },
+  {
+   "title": "DailyForex – Weekly pairs in focus, 28 Dec–1 Jan",
+   "url": "https://dailyforex.com/forex-technical-analysis/2026/12/28-to-01-01-2027-weekly-pairs-in-focus/253186"
+  },
+  {
+   "title": "Washington Post – Trump to let chip export restrictions become law",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+  },
+  {
+   "title": "Cointelegraph – Bitcoin slips below $50K as post-Christmas retreat repeats",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
+  },
+  {
+   "title": "ChainCatcher (SoSoValue data) – Crypto market retraces, Layer2 leads losses",
+   "url": "https://www.chaincatcher.com/en/article/2315810"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 28 Dec 2026",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+  },
+  {
+   "title": "KuCoin – 38 altcoins to see $459M in token unlocks (28 Dec–3 Jan)",
+   "url": "https://www.kucoin.com/news/flash/38-altcoins-to-see-459m-in-token-unlocks-between-december-28-and-january-3"
+  },
+  {
+   "title": "Ekotürk – Döviz kurları, 28 Aralık 2026",
+   "url": "https://www.ekoturk.com/doviz/dolar-ve-euro-bugun-ne-kadar-28-aralik-2026-guncel-doviz-kurlari"
+  },
+  {
+   "title": "Endeks24 – Yılın son haftasında veri takvimi",
+   "url": "https://www.endeks24.com/yilin-son-haftasinda-issizlik-ve-dis-ticaret-verisi-borsa-cuma-kapali"
+  },
+  {
+   "title": "Kuveyt Türk Yatırım – Haftalık bülten 28–31 Aralık 2026",
+   "url": "https://www.paraborsa.net/i/haftalik-bulten-kuveyt-turk-yatirim-28-31-aralik-2026/"
+  },
+  {
+   "title": "Sanayi Gazetesi – Aralık enflasyonu ne zaman açıklanacak?",
+   "url": "https://sanayigazetesi.com.tr/ekonomi/aralik-2026-enflasyon-beklentisi-yuzde-kac-resmi-veri-ne-zaman-aciklanacak-274195"
+  }
+ ],
+ "generated_at": "2026-12-28 07:10 TRT"
+}
