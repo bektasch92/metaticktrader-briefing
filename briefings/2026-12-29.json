@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-29",
+ "date_label": "Tue 29 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Cuba jitters fade.",
+ "lede": "Asian stocks rose and the dollar eased slightly as markets looked past the US strikes on Cuba, although 10-year Treasury yields held above 5% ahead of Wednesday's FOMC minutes. Gold steadied just above $3,600 after Monday's 1% drop, Brent climbed back above $91 on new tanker attacks near Hormuz, and bitcoin hovered close to $49,000.",
+ "snapshot_time": "≈06:50 TRT (GBPUSD ≈01:35 TRT) · US500: Mon cash close; S&P futures −0.1% this morning",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,606.6",
+   "change_pct": 0.4
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0666",
+   "change_pct": -0.06
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2774",
+   "change_pct": -0.02
+  },
+  {
+   "symbol": "US500",
+   "price": "7,418.97",
+   "change_pct": -0.16
+  },
+  {
+   "symbol": "Brent",
+   "price": "91.10",
+   "change_pct": 1.0
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Up about 0.4% near 3,607 after Monday's slide to 3,582, sitting right on its 3,605 pivot. Yields above 5% and a firm dollar cap rebounds; Wednesday's FOMC minutes are the main risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Flat near 1.0666, below its 1.0684 pivot and just above the 1.0658–1.0669 December floor. Fed–ECB divergence weighs; today's US housing data and 7-year auction are minor before the minutes."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,613–3,628 (R1)",
+    "3,642 (Mon high)",
+    "3,672 (20-day EMA)"
+   ],
+   "support": [
+    "3,582 (Mon low)",
+    "3,568 (S1)",
+    "3,545–3,555"
+   ],
+   "indicators": "RSI(14) ≈ 41 · below the 20-day EMA (≈3,672) and 50-day EMA (≈3,799)",
+   "note": "Price is bouncing off Monday's low inside a falling structure, with both key EMAs sloping overhead."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "1.0684–1.0701 (pivot / R1)",
+    "1.0721 (Ichimoku Kijun-sen)",
+    "1.0781 (Senkou Span B)"
+   ],
+   "support": [
+    "1.0658–1.0669 (December floor)",
+    "1.0655 (S1)",
+    "1.0596"
+   ],
+   "indicators": "Below the Kijun-sen and Ichimoku cloud · well below the 200-day average (≈1.14)",
+   "note": "A narrow holiday range sits just above the yearly low after four straight monthly declines; lower highs keep the trend pointing down."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "49,690 (R1)",
+    "50,000–50,420 (weekend high)",
+    "51,600"
+   ],
+   "support": [
+    "48,670–48,780 (pivot / 20-day EMA)",
+    "47,650 (Mon low)",
+    "42,260"
+   ],
+   "indicators": "RSI(14) ≈ 46 · on the 20-day EMA (≈48,780), below the 50-day (≈55,000) and 100-day (≈62,000) EMAs · Fear & Greed 12",
+   "note": "Repeated rejections at 50,000 keep bitcoin boxed between the 20-day EMA and the round number, with lower highs on the daily chart."
+  },
+  {
+   "symbol": "SOLUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "62.50–63.95 (23.6% Fib)",
+    "67.40 (50-day EMA)",
+    "80.60 (50% Fib)"
+   ],
+   "support": [
+    "55–56",
+    "52.00 (4 Dec low)",
+    "50.00"
+   ],
+   "indicators": "RSI(14) ≈ 45 · MACD hugging its signal line · below the 50-day (≈67.4) and 200-day (≈85.1) EMAs",
+   "note": "Solana is drifting sideways under its 23.6% retracement after the early-December low, with momentum flat."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3567.9",
+   "pivot": "3605.4",
+   "r1": "3628.4",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0655",
+   "pivot": "1.0684",
+   "r1": "1.0701",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2747",
+   "pivot": "1.2782",
+   "r1": "1.2811",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "47,940",
+   "pivot": "48,670",
+   "r1": "49,690",
+   "bias": "above"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "TÜİK poverty and living conditions (2026)",
+   "impact": "low"
+  },
+  {
+   "time": "14:00",
+   "ccy": "TRY",
+   "event": "BDDK monthly banking data (Nov)",
+   "impact": "low"
+  },
+  {
+   "time": "17:00",
+   "ccy": "USD",
+   "event": "S&P/Case-Shiller home prices (Oct)",
+   "impact": "low"
+  },
+  {
+   "time": "21:00",
+   "ccy": "USD",
+   "event": "7-year Treasury note auction ($44bn)",
+   "impact": "medium"
+  }
+ ],
+ "news": [
+  {
+   "tag": "CUBA",
+   "text": "US strikes on a Havana shipyard and military site produced only a brief haven bid; Cuba cut diplomatic ties while Trump signalled no immediate follow-up."
+  },
+  {
+   "tag": "CHIPS",
+   "text": "Asian tech shares rebounded after Monday's sell-off over the China chip-export law; the Pentagon unexpectedly dropped CXMT from its blacklist."
+  },
+  {
+   "tag": "RATES",
+   "text": "US 10-year yields edged up to about 5.04% and futures still lean towards a January Fed hike ahead of Wednesday's minutes."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent rose about 1% to $91 after two tankers were hit near Oman in the Hormuz strait; Iran rejected direct talks with Washington for now."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "The S&P 500 slipped 0.16% to 7,418.97 on Monday as cruise lines and airlines lagged on the Cuba airspace closure."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "≈02:10 TRT · 24h (CoinMarketCap via EDAILY)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "48,616",
+    "change_pct": -1.55
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,557.67",
+    "change_pct": -1.4
+   },
+   {
+    "symbol": "SOL",
+    "price": "59.52",
+    "change_pct": -0.59
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.7618",
+    "change_pct": -5.08
+   },
+   {
+    "symbol": "BNB",
+    "price": "460.55",
+    "change_pct": -1.07
+   },
+   {
+    "symbol": "HYPE",
+    "price": "68.36",
+    "change_pct": -1.64
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin fell to about $47,650 on Monday before recovering towards $49,000 in Asia; it is down roughly 45% in 2026, heading for a second straight yearly loss."
+   },
+   {
+    "tag": "MT. GOX",
+    "text": "Wallets tied to Mt. Gox moved about 34,358 BTC (≈$1.66bn) on Monday, the first large transfer since June; the repayment deadline runs to October 2027."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs are on track for their first year of net outflows, about $7.45bn through 24 December, with December roughly $1.7bn negative."
+   },
+   {
+    "tag": "XRP",
+    "text": "XRP was the weakest major, losing about 5% in a day to near $0.76 after four straight down sessions."
+   },
+   {
+    "tag": "STRATEGY",
+    "text": "Strategy bought no bitcoin last week, holding 855,000 BTC, and used $242.6m of stock-sale proceeds to repurchase STRC preferred shares."
+   },
+   {
+    "tag": "SENTIMENT",
+    "text": "Around $320m of positions, mostly longs, were liquidated in 24 hours and the Fear & Greed index sits at 12, extreme fear."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Tue 29 Dec 17:00",
+   "tag": "USD",
+   "event": "S&P/Case-Shiller home prices (Oct)",
+   "note": "Calendar estimates about +2.4% y/y.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 29 Dec 21:00",
+   "tag": "USD",
+   "event": "7-year Treasury note auction ($44bn)",
+   "note": "Demand test with 10-year yields above 5%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec 11:00",
+   "tag": "EUR",
+   "event": "Spain flash HICP (Dec)",
+   "note": "Consensus 3.8%, previous 4.1%.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec 16:45",
+   "tag": "USD",
+   "event": "Chicago PMI (Dec)",
+   "note": "Consensus 56.0.",
+   "impact": "medium"
+  },
+  {
+   "when": "Wed 30 Dec 22:00",
+   "tag": "FED",
+   "event": "FOMC minutes (8–9 Dec meeting)",
+   "note": "Read for support behind a January hike; range 4.00–4.25%.",
+   "impact": "high"
+  },
+  {
+   "when": "Thu 31 Dec 03:00",
+   "tag": "HBAR",
+   "event": "Hedera token unlock (~$177m)",
+   "note": "Largest unlock of the week.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 31 Dec 04:30",
+   "tag": "CNY",
+   "event": "China NBS PMIs (Dec)",
+   "note": "Manufacturing previous 49.4.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 31 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "Previous 181k.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "tag": "HOLIDAY",
+   "event": "New Year's Day",
+   "note": "Most markets closed; crypto trades 24/7; monthly XRP escrow release.",
+   "impact": "low"
+  },
+  {
+   "when": "Mon 4 Jan 10:00",
+   "tag": "TRY",
+   "event": "Turkey CPI (Dec)",
+   "note": "CBRT survey sees +0.79% m/m; November annual 30.08%.",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bloomberg via SWI swissinfo – Asian equities rise on tech, bonds and dollar slip (29 Dec)",
+   "url": "https://www.swissinfo.ch/eng/asian-equities-rise-on-tech,-bonds-and-dollar-slip:-markets-wrap/92608019"
+  },
+  {
+   "title": "investingLive – Asia calendar and wrap, 29 Dec 2026",
+   "url": "https://investinglive.com/commodities/economic-and-event-calendar-in-asia-tuesday-december-29-2026-all-eyes-on-the-warmonger/"
+  },
+  {
+   "title": "FXStreet – Gold attracts bids below $3,600, bears still in control",
+   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-attracts-bids-below-3-600-bears-still-in-control-202612290333"
+  },
+  {
+   "title": "Mitrade – Gold rebounds near $3,600 after Cuba strikes",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"
+  },
+  {
+   "title": "MetalCharts – XAU/USD daily OHLC",
+   "url": "https://metalcharts.org/xauusd-historical-data"
+  },
+  {
+   "title": "Twelve Data – EUR/USD and GBP/USD daily data",
+   "url": "https://twelvedata.com/markets/503145/forex/eur-usd/historical-data"
+  },
+  {
+   "title": "FX.co – EUR/USD, 29 December: New Year's gifts from Trump",
+   "url": "https://www.fx.co/en/analysis/468384"
+  },
+  {
+   "title": "FXStreet – Euro edges higher as Cuba fears ease",
+   "url": "https://www.fxstreet.com/news/euro-edges-higher-as-us-dollar-declines-amid-easing-cuba-fears-202612290226"
+  },
+  {
+   "title": "HDFC Sky – Brent rises 1% to $91 on Hormuz attacks",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks"
+  },
+  {
+   "title": "e8 Markets – US catalysts: housing and Treasuries (29 Dec)",
+   "url": "https://blog.e8markets.com/article/three-us-market-catalysts-to-watch-confidence-housing-and-treasuries"
+  },
+  {
+   "title": "FXStreet – BTC slips below $50K as ETFs face first annual outflows (Mt. Gox, Strategy)",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
+  },
+  {
+   "title": "FXStreet – Ripple, Cardano and Solana technical outlook (29 Dec)",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/top-altcoins-price-forecast-ripple-cardano-and-solana-risk-a-new-bearish-leg-in-december-202612290348"
+  },
+  {
+   "title": "EDAILY (CoinMarketCap data) – Coin Morning Call, 29 Dec",
+   "url": "https://en.edaily.co.kr/news/eda202612295093/"
+  },
+  {
+   "title": "Gulf News (Bloomberg) – Bitcoin heads for back-to-back yearly losses",
+   "url": "https://gulfnews.com/business/markets/bitcoin-heads-for-first-back-to-back-yearly-losses-as-50000-proves-elusive-1.500798983"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti, 28 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088"
+  },
+  {
+   "title": "Ekonomi Gazetesi – Ekonomik güven aralıkta %2,6 geriledi",
+   "url": "https://www.ekonomigazetesi.com/ekonomi/ekonomiye-guven-yuzde-26-geriledi-95467"
+  }
+ ],
+ "generated_at": "2026-12-29 07:20 TRT"
+}
