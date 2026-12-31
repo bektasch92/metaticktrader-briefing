@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-31",
+ "date_label": "Thu 31 Dec",
+ "headline1": "Market mood:",
+ "headline2": "Gold and oil bounce on Iran risk.",
+ "lede": "Gold rebounded about 1.3% toward $3,570 and Brent jumped roughly 2.7% early on New Year's Eve after a report that Washington is weighing renewed strikes on Iran, even as hawkish Fed minutes kept the dollar index near 107 and EUR/USD pinned at 1.06. Wall Street fell for a third day, and bitcoin squeezed above $51,000 as about $777m of mostly short positions were liquidated.",
+ "snapshot_time": "≈06:30 TRT · EURUSD ≈05:30 TRT · US500: Wed cash close · Brent (Mar) ≈05:00 TRT",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,569.7",
+   "change_pct": 1.26
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0598",
+   "change_pct": 0.02
+  },
+  {
+   "symbol": "GBPUSD",
+   "price": "1.2695",
+   "change_pct": -0.03
+  },
+  {
+   "symbol": "US500",
+   "price": "7,331.44",
+   "change_pct": -0.84
+  },
+  {
+   "symbol": "Brent",
+   "price": "86.60",
+   "change_pct": 2.7
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Up about 1.3% near 3,570 after Wednesday's five-week low at 3,514; Iran headlines lifted it above both its 3,536 pivot and R1. US jobless claims at 16:30 TRT are today's data risk."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Flat near 1.0598 at a 21-month low after hawkish Fed minutes; sits below its 1.0608 pivot with RSI near 30. Thin year-end liquidity and 16:30 TRT US claims are the main risks."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,572–3,575 (Wed high)",
+    "3,617–3,624",
+    "3,670 (21-day SMA)"
+   ],
+   "support": [
+    "3,536 (pivot)",
+    "3,506–3,514 (Wed / monthly low)",
+    "3,426 (Nov low)"
+   ],
+   "indicators": "RSI(14) ≈ 41 · below the 21-day (≈3,670), 50-day (≈3,779) and 200-day (≈4,218) SMAs",
+   "note": "The bounce is testing Wednesday's high, still under the descending trendline that has capped price since mid-December."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily / Weekly",
+   "resistance": [
+    "1.0608–1.0621 (pivot / R1)",
+    "1.0725–1.0728 (20-day Bollinger mid / 5-week EMA)",
+    "1.0907 (61.8% Fib)"
+   ],
+   "support": [
+    "1.0583–1.0587 (S1 / 78.6% Fib)",
+    "1.0560 (lower Bollinger band)",
+    "1.0500"
+   ],
+   "indicators": "Daily RSI(14) ≈ 30 · weekly RSI ≈ 21 · below the 5-week EMA and 100-day SMA (≈1.1185)",
+   "note": "Price is pressing the 78.6% retracement of the last major upswing, with momentum gauges at oversold extremes."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Range",
+   "timeframe": "Daily",
+   "resistance": [
+    "51,600–51,700 (Dec range top / overnight high)",
+    "52,000",
+    "54,700 (50-day EMA)"
+   ],
+   "support": [
+    "50,000–50,800 (R1 zone)",
+    "48,700 (20-day EMA)",
+    "47,660 (Wed low)"
+   ],
+   "indicators": "Above the 20-day EMA (≈48,700) · below the 50-day (≈54,700) and 100-day (≈61,500) EMAs · Fear & Greed ≈ 10",
+   "note": "A liquidation-driven spike has carried price to the ceiling of December's $41k–51k range."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,670 (50-day EMA)",
+    "1,706 (38.2% Fib)",
+    "1,864 (100-day EMA)"
+   ],
+   "support": [
+    "1,600",
+    "1,531–1,534 (20-day EMA / 23.6% Fib)",
+    "1,500"
+   ],
+   "indicators": "Above the 20-day EMA (≈1,534) · below the 50-day (≈1,670), 100-day and 200-day (≈2,033) EMAs",
+   "note": "Ether has reclaimed $1,600 in the squeeze but remains inside the downtrend from November's $2,448 high."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3499.3",
+   "pivot": "3535.6",
+   "r1": "3557.4",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0583",
+   "pivot": "1.0608",
+   "r1": "1.0621",
+   "bias": "below"
+  },
+  {
+   "symbol": "GBPUSD",
+   "s1": "1.2685",
+   "pivot": "1.2713",
+   "r1": "1.2726",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "48,369",
+   "pivot": "49,230",
+   "r1": "50,799",
+   "bias": "above"
+  }
+ ],
+ "strength": [
+  {
+   "ccy": "JPY",
+   "value": 0.33
+  },
+  {
+   "ccy": "USD",
+   "value": 0.14
+  },
+  {
+   "ccy": "CHF",
+   "value": 0.05
+  },
+  {
+   "ccy": "GBP",
+   "value": -0.11
+  },
+  {
+   "ccy": "EUR",
+   "value": -0.14
+  },
+  {
+   "ccy": "AUD",
+   "value": -0.25
+  }
+ ],
+ "tz": "TRT",
+ "calendar": [
+  {
+   "time": "04:30",
+   "ccy": "CNY",
+   "event": "NBS PMIs (Dec): manufacturing 49.5, non-manufacturing 50.0 (released)",
+   "impact": "medium"
+  },
+  {
+   "time": "10:00",
+   "ccy": "TRY",
+   "event": "TÜİK foreign trade (Nov)",
+   "impact": "medium"
+  },
+  {
+   "time": "16:30",
+   "ccy": "USD",
+   "event": "Initial jobless claims",
+   "impact": "medium"
+  },
+  {
+   "time": "22:00",
+   "ccy": "USD",
+   "event": "US bond market early close",
+   "impact": "low"
+  }
+ ],
+ "news": [
+  {
+   "tag": "FED",
+   "text": "Minutes showed nearly every official expects more hikes in 2027 and a couple were open to a bigger move; futures put January hike odds near 85%."
+  },
+  {
+   "tag": "STOCKS",
+   "text": "The S&P 500 slid 0.84% to 7,331.44, a third straight loss, as chipmakers fell before Friday's US law tightening China's chip access; the Dow slipped under 50,000."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent bounced about 2.7% in Asia on a report that Trump is weighing new major strikes on Iran, after Wednesday's 2.6% drop on a surprise 5m-barrel US crude build."
+  },
+  {
+   "tag": "CHINA",
+   "text": "Official factory PMI edged up to 49.5 in December, a third month in contraction, while services and construction ticked up to 50.0."
+  },
+  {
+   "tag": "HOLIDAY",
+   "text": "Japan, South Korea and Germany are closed today and several markets shut early; most venues are closed on 1 January, while crypto trades on."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "≈04:05 TRT · 24h (CryptoTicker); BNB price unconfirmed",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "51,372",
+    "change_pct": 6.7
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,644",
+    "change_pct": 6.8
+   },
+   {
+    "symbol": "SOL",
+    "price": "61.70",
+    "change_pct": 3.9
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.77",
+    "change_pct": 3.2
+   },
+   {
+    "symbol": "ZEC",
+    "price": "997",
+    "change_pct": 14.3
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin squeezed to about $51,690, its highest since 4 December; roughly $777m of positions were wiped out, nearly 78% of them shorts."
+   },
+   {
+    "tag": "QUANTUM",
+    "text": "Some traders tied the jump to a developer update on Waystone, a quantum-protection proposal; Ethereum developers also agreed to split the Hegotá upgrade to speed quantum-safe signatures."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs saw about $12.6m of net outflows on 29 December, ending a $449m three-day inflow run; ether ETFs lost about $20m."
+   },
+   {
+    "tag": "TAO",
+    "text": "Bittensor halted block production after an attack, and Coinbase paused TAO trading and staking."
+   },
+   {
+    "tag": "ZEC",
+    "text": "Zcash rallied about 14% toward $1,000, the strongest move among large-cap coins overnight."
+   },
+   {
+    "tag": "REGULATION",
+    "text": "A New York federal judge halted approvals for Coinbase, Kalshi and Bitnomial to offer US stock perpetuals; the CFTC plans to appeal."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Thu 31 Dec 16:30",
+   "tag": "USD",
+   "event": "Weekly jobless claims",
+   "note": "Forecast ≈185–190k, previous 181k.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "tag": "HOLIDAY",
+   "event": "New Year's Day",
+   "note": "Most markets closed; crypto trades 24/7.",
+   "impact": "low"
+  },
+  {
+   "when": "Fri 1 Jan",
+   "tag": "TECH",
+   "event": "US law restricting China's access to advanced chips takes effect",
+   "note": "Weighed on chip stocks this week.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 4 Jan 10:00",
+   "tag": "TRY",
+   "event": "Turkey CPI (Dec)",
+   "note": "November annual 30.08%.",
+   "impact": "high"
+  },
+  {
+   "when": "Mon 4 Jan 12:00",
+   "tag": "EUR",
+   "event": "Eurozone manufacturing PMI, final (Dec)",
+   "note": "Forecast 52.1.",
+   "impact": "medium"
+  },
+  {
+   "when": "Tue 5 Jan 18:00",
+   "tag": "USD",
+   "event": "ISM Manufacturing PMI (Dec) & JOLTS (Nov)",
+   "note": "ISM forecast 55.0, previous 55.4; JOLTS ≈7.75m.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 6 Jan 13:00",
+   "tag": "EUR",
+   "event": "Eurozone flash HICP (Dec)",
+   "note": "Forecast 3.7%, previous 3.7%; core 2.4%.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 6 Jan 16:15",
+   "tag": "USD",
+   "event": "ADP employment (Dec)",
+   "note": "Forecast +40k, previous +76k.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 7 Jan 18:00",
+   "tag": "USD",
+   "event": "ISM Services PMI (Dec)",
+   "note": "Forecast 55.3, previous 55.8.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 8 Jan 16:30",
+   "tag": "USD",
+   "event": "Nonfarm payrolls (Dec)",
+   "note": "Forecast +70k, previous −6k; jobless rate seen 4.1%.",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "FXStreet – Gold rebounds 1% on the final day of 2026 (31 Dec)",
+   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331"
+  },
+  {
+   "title": "Mitrade – Hawkish FOMC minutes press gold toward lows",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/hawkish-fomc-minutes-press-gold-lows"
+  },
+  {
+   "title": "MetalCharts – XAU/USD daily OHLC 2026",
+   "url": "https://metalcharts.org/xauusd-historical-data/2026"
+  },
+  {
+   "title": "Twelve Data – EUR/USD daily data",
+   "url": "https://twelvedata.com/markets/503145/forex/eur-usd/historical-data"
+  },
+  {
+   "title": "Twelve Data – GBP/USD daily data",
+   "url": "https://twelvedata.com/markets/232236/forex/gbp-usd/historical-data"
+  },
+  {
+   "title": "Babypips – Financial & forex market recap, 30 Dec 2026",
+   "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+  },
+  {
+   "title": "Eurasia Business News – Wall Street falls for a third day after Fed minutes",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+  },
+  {
+   "title": "AP via News4Jax – Asian markets mixed, Tokyo closed (31 Dec)",
+   "url": "https://www.news4jax.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+  },
+  {
+   "title": "Bloomberg via SWI swissinfo – Asian stocks drop in thin trading, oil advances",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744"
+  },
+  {
+   "title": "FXStreet – China NBS manufacturing PMI rises to 49.5 in December",
+   "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
+  },
+  {
+   "title": "FXStreet – EUR/USD price forecast: downfall extends to near 1.0600",
+   "url": "https://www.fxstreet.com/news/eur-usd-price-forecast-downfall-extends-to-near-10600-202612300856"
+  },
+  {
+   "title": "FXStreet – Euro steadies near 1.0600 after Fed minutes",
+   "url": "https://www.fxstreet.com/news/euro-steadies-near-10600-as-fed-minutes-boost-rate-hike-expectations-202612310042"
+  },
+  {
+   "title": "CryptoTicker – Bitcoin tops $51,000 in short squeeze",
+   "url": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+  },
+  {
+   "title": "BeInCrypto – Bitcoin recovers above $50,000 as shorts are liquidated",
+   "url": "https://beincrypto.com/crypto-liquidations-bitcoin-shorts-51000/"
+  },
+  {
+   "title": "CoinGlass – BTC daily historical data",
+   "url": "https://www.coinglass.com/currencies/BTC/historical-data"
+  },
+  {
+   "title": "Admiral Markets – Week ahead 4–8 January 2027",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+  }
+ ],
+ "generated_at": "2026-12-31 07:10 TRT"
+}
