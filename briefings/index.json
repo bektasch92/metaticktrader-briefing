@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "date_label": "Fri 1 Jan",
+  "date_label_tr": "Cum 1 Oca",
+  "headline": "Market mood: Holiday calm after an oil spike.",
+  "headline_tr": "Piyasa havası: Petrol sıçramasının ardından tatil sakinliği.",
+  "extras": []
+ },
+ {
   "date": "2026-12-31",
   "date_label": "Thu 31 Dec",
   "date_label_tr": "Per 31 Ara",

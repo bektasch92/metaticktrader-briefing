@@ -1,0 +1,423 @@
+{
+ "lang": "tr",
+ "date": "2027-01-01",
+ "date_label": "Cum 1 Oca",
+ "headline1": "Piyasa havası:",
+ "headline2": "Petrol sıçramasının ardından tatil sakinliği.",
+ "lede": "Yılbaşı nedeniyle piyasaların çoğu kapalı; yılın son seansında ABD'nin İran'a yeni saldırı seçeneğini değerlendirdiği haberleriyle Brent yaklaşık %7 yükselerek 90 doların üzerine çıktı, ons altın %1,6 artışla 3.577 dolar civarına toparlandı, S&P 500 ise %0,9 geriledi. Dolar 2015'ten bu yana en iyi yılını kapatırken EUR/USD 1,0546'da, 2026'yı yaklaşık %44 kayıpla tamamlayan bitcoin ise 49.200 dolar dolayında sakin seyrediyor.",
+ "snapshot_time": "31 Ara kapanışları (döviz/altın ≈22:00 TSİ; S&P 500 ve Brent uzlaşı) · piyasalar 1 Ocak'ta kapalı",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3.576,7",
+   "change_pct": 1.58
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1,0546",
+   "change_pct": -0.48
+  },
+  {
+   "symbol": "US500",
+   "price": "7.265,61",
+   "change_pct": -0.9
+  },
+  {
+   "symbol": "Brent",
+   "price": "90,33",
+   "change_pct": 7.13
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "İran riski ve güvenli liman talebiyle 3.509 dibinden %1,6 toparlanarak 3.577 civarına çıktı; 3.560 pivotunun üzerinde. Bugün işlem yok; sıradaki sınav salı günkü ISM verisi."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "1,0600'ün kırılmasıyla 2026'yı 21 ayın dibinde, 1,0546'da kapattı; 1,0566 pivotunun altında ve momentum aşırı satımda. Bugün tatil nedeniyle fiyatlama sığ; sıradaki risk çarşamba günkü Euro Bölgesi enflasyonu."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük",
+   "resistance": [
+    "3.594–3.600 (Per zirvesi / psikolojik seviye)",
+    "3.700",
+    "3.855 (9 Ara zirvesi)"
+   ],
+   "support": [
+    "3.560 (pivot)",
+    "3.509–3.521 (30–31 Ara dipleri)",
+    "3.427 (Kasım dibi)"
+   ],
+   "indicators": "RSI(14) 40'ların başında · 50 günlük (≈3.780) ve 200 günlük (≈4.220) ortalamaların altında",
+   "note": "Beş haftalık dipten gelen tepki 3.600'ün hemen altında durdu; fiyat aralık ortasından beri süren alçalan kanalın içinde kalıyor."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Düşüş",
+   "timeframe": "Günlük / Haftalık",
+   "resistance": [
+    "1,0592–1,0600 (R1 / kırılan destek)",
+    "1,0668",
+    "1,0759"
+   ],
+   "support": [
+    "1,0521–1,0531 (S1 / Şubat 2025 düzeltme bölgesi)",
+    "1,0488",
+    "1,0221"
+   ],
+   "indicators": "Haftalık RSI ≈ 20 · günlük RSI 30 civarı · haftalık MACD negatif · 100 ve 200 günlük ortalamaların altında",
+   "note": "1,0600'ün kırılması yıl boyu süren düşüş trendini Mart 2025'ten bu yana en düşük seviyeye taşıdı; momentum göstergeleri aşırı satım bölgesinde."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Düşüş eğilimli",
+   "timeframe": "Günlük",
+   "resistance": [
+    "49.940–50.600 (pivot / 20 günlük zirve)",
+    "51.600–51.700 (Per sıçrama zirvesi)",
+    "54.700 (50 günlük EMA)"
+   ],
+   "support": [
+    "48.870 (Per dibi)",
+    "48.250 (S1)",
+    "47.660 (30 Ara dibi)"
+   ],
+   "indicators": "Günlük RSI ≈ 47 · 50 günlük ortalamanın yaklaşık %10, 200 günlüğün %28 altında",
+   "note": "Perşembe günkü sıkışma Aralık bandının tepesinde geri püskürtüldü; fiyat 50.000'in ve pivotun altına döndü."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Düşüş eğilimli",
+   "timeframe": "Günlük",
+   "resistance": [
+    "1.600",
+    "1.670 (50 günlük EMA)",
+    "1.706 (%38,2 Fib)"
+   ],
+   "support": [
+    "1.531–1.534 (20 günlük EMA / %23,6 Fib)",
+    "1.500"
+   ],
+   "indicators": "20 günlük EMA'nın üzerinde · 50, 100 ve 200 günlük (≈2.033) EMA'ların altında",
+   "note": "Ether yıl sonu tepkisinin ardından 1.600'ün hemen altında; Kasım'daki 2.448 zirvesinden başlayan düşüş trendi sürüyor."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3526.1",
+   "pivot": "3559.9",
+   "r1": "3610.5",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0521",
+   "pivot": "1.0566",
+   "r1": "1.0592",
+   "bias": "below"
+  },
+  {
+   "symbol": "BTCUSDT",
+   "s1": "48,252",
+   "pivot": "49,940",
+   "r1": "51,012",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TSİ",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "PETROL",
+   "text": "Washington'un İran'a yeni saldırıları değerlendirmesiyle Brent %7,13 artışla 90,33 dolardan, WTI %5,9 artışla 80,87 dolardan kapandı; Brent 2026'da yaklaşık %47 kazandı."
+  },
+  {
+   "tag": "ALTIN",
+   "text": "Ons altın güvenli liman alımlarıyla %1,6 civarında yükseldi, ancak yüksek ABD faizleri altında 2026'yı 2013'ten bu yana en kötü performansla, yaklaşık %17 kayıpla bitirdi."
+  },
+  {
+   "tag": "DOLAR",
+   "text": "Dolar endeksi yılı 107 civarında, 2015'ten bu yana en güçlü yıllık performansla kapattı; piyasa 27 Ocak'ta Fed artırımına %90'a yakın olasılık veriyor."
+  },
+  {
+   "tag": "HİSSE",
+   "text": "S&P 500 dördüncü gün düşerek %0,9 kayıpla 7.265,61'e indi, yıllık kazancı yaklaşık %6'ya geriledi; 10 yıllık tahvil faizi %5,2 civarında kapandı."
+  },
+  {
+   "tag": "TATİL",
+   "text": "ABD, İngiltere, Avrupa, Japonya ve Türkiye piyasaları bugün kapalı; işlemler 4 Ocak Pazartesi normale dönüyor, kripto ise 7/24 işlem görüyor."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "≈02:00 TSİ (Per akşamı ABD saati) · 24 saat (Nasdaq verisi)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "49.214",
+    "change_pct": -1.46
+   },
+   {
+    "symbol": "ETH",
+    "price": "1.587",
+    "change_pct": -0.44
+   },
+   {
+    "symbol": "SOL",
+    "price": "59,59",
+    "change_pct": -1.28
+   },
+   {
+    "symbol": "XRP",
+    "price": "0,74",
+    "change_pct": -0.2
+   },
+   {
+    "symbol": "BNB",
+    "price": "460,32",
+    "change_pct": 1.1
+   },
+   {
+    "symbol": "ZEC",
+    "price": "1.034",
+    "change_pct": 9.5
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin 2026'yı Coinbase'te 49.300 dolar civarında, yaklaşık %44 kayıpla ve üst üste ikinci eksi yılla kapattı; ether'in kaybı %46 dolayında."
+   },
+   {
+    "tag": "KUANTUM",
+    "text": "Waystone kuantum koruma önerisinin güncellenen taslağı BTC'yi kısa süreliğine 51.600 doların üzerine taşıdı, ancak petrol kaynaklı enflasyon kaygısı kazancı sildi."
+   },
+   {
+    "tag": "ETF",
+    "text": "ABD spot bitcoin ETF'lerine 30 Aralık'ta Fidelity öncülüğünde yaklaşık 53 milyon dolar net giriş oldu; BlackRock fonunda sınırlı çıkış görüldü."
+   },
+   {
+    "tag": "ZEC",
+    "text": "Zcash yükselişini sürdürerek bir günde yaklaşık %9,5 artışla 1.034 dolar civarına çıktı; haftalık kazancı %38 dolayında."
+   },
+   {
+    "tag": "İRAN",
+    "text": "ABD makamları İran bağlantılı yaklaşık 475 milyon dolarlık kripto varlığa el koyduklarını açıkladı."
+   },
+   {
+    "tag": "KİLİT AÇILIMI",
+    "text": "Token kilit açılımları sürüyor: bugün SUI, 2 Ocak'ta ise BTW (≈72 milyon $) ve ENA."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Cmt 2 Oca",
+   "tag": "KRİPTO",
+   "event": "BTW ve ENA token kilit açılımları",
+   "note": "BTW arzın ≈%3,2'si (≈72 milyon $); ENA ≈5 milyon $.",
+   "impact": "low"
+  },
+  {
+   "when": "Pzt 4 Oca 10:00",
+   "tag": "TÜİK",
+   "event": "Aralık enflasyonu (TÜFE)",
+   "note": "Kasımda yıllık %30,08; memur ve emekli zammını belirleyecek.",
+   "impact": "high"
+  },
+  {
+   "when": "Pzt 4 Oca 12:00",
+   "tag": "EUR",
+   "event": "Euro Bölgesi imalat PMI, nihai (Ara)",
+   "note": "Beklenti 52,1.",
+   "impact": "medium"
+  },
+  {
+   "when": "Sal 5 Oca 18:00",
+   "tag": "USD",
+   "event": "ISM imalat PMI (Ara) ve JOLTS (Kas)",
+   "note": "ISM beklenti 55,0, önceki 55,4; JOLTS ≈7,75 milyon.",
+   "impact": "high"
+  },
+  {
+   "when": "Çar 6 Oca 13:00",
+   "tag": "EUR",
+   "event": "Euro Bölgesi öncü HICP (Ara)",
+   "note": "Beklenti %3,7, önceki %3,7; çekirdek %2,4.",
+   "impact": "high"
+  },
+  {
+   "when": "Çar 6 Oca 16:15",
+   "tag": "USD",
+   "event": "ADP istihdam (Ara)",
+   "note": "Beklenti +40 bin, önceki +76 bin.",
+   "impact": "medium"
+  },
+  {
+   "when": "Per 7 Oca 18:00",
+   "tag": "USD",
+   "event": "ISM hizmet PMI (Ara)",
+   "note": "Beklenti 55,3, önceki 55,8.",
+   "impact": "medium"
+  },
+  {
+   "when": "Cum 8 Oca 16:30",
+   "tag": "USD",
+   "event": "Tarım dışı istihdam (Ara)",
+   "note": "Beklenti +70 bin, önceki −6 bin; 27 Ocak Fed toplantısı öncesi kritik veri.",
+   "impact": "high"
+  }
+ ],
+ "turkey": {
+  "snapshot_time": "31 Ara kapanış (Bloomberg HT, ≈18:30 TSİ) · Borsa İstanbul 1 Ocak'ta kapalı",
+  "summary": "Borsa İstanbul yılın son işlem gününde %2,13 yükselişle 11.762,39 puana çıktı ve 2026'yı %4,45 kazançla tamamladı; işlem hacminde İş Bankası ve Aselsan öne çıktı. Dolar/TL 51,84 civarında sınırlı yükselirken gram altın onstaki toparlanmayla %1,9 artışla 5.968 TL'ye yaklaştı. Yılbaşı nedeniyle piyasalar bugün kapalı; 2027'nin ilk işlem günü olan 4 Ocak Pazartesi'nin ana gündemi Aralık enflasyonu olacak.",
+  "snapshot": [
+   {
+    "symbol": "USD/TRY",
+    "price": "51,84",
+    "change_pct": 0.12
+   },
+   {
+    "symbol": "EUR/TRY",
+    "price": "54,87",
+    "change_pct": -0.27
+   },
+   {
+    "symbol": "BIST 100",
+    "price": "11.762,39",
+    "change_pct": 2.13
+   },
+   {
+    "symbol": "GRAM ALTIN",
+    "price": "5.968,35 ₺",
+    "change_pct": 1.93
+   }
+  ],
+  "news": [
+   {
+    "tag": "ASGARİ ÜCRET",
+    "text": "Net 36.521,10 TL (brüt 42.966 TL) olarak belirlenen 2027 asgari ücreti bugün itibarıyla yürürlüğe girdi."
+   },
+   {
+    "tag": "KREDİ KARTI",
+    "text": "Kredi kartı faizinde ilk dilimin borç sınırı 1 Ocak'tan itibaren 30 bin TL'den 40 bin TL'ye yükseldi; ikinci dilim 40–200 bin TL aralığına çekildi."
+   },
+   {
+    "tag": "BANKACILIK",
+    "text": "Bankacılık sektörünün ocak–kasım dönemi net kârı yaklaşık 963 milyar TL'ye ulaştı."
+   },
+   {
+    "tag": "TCMB",
+    "text": "TCMB'nin net rezervleri geçen hafta 36,4 milyar dolar, swap hariç net rezervler 7,7 milyar dolar olarak hesaplandı."
+   },
+   {
+    "tag": "ENFLASYON",
+    "text": "Piyasa katılımcılarının yıl sonu enflasyon beklentisi %29,81 düzeyinde; TÜİK Aralık verisini pazartesi açıklayacak."
+   },
+   {
+    "tag": "HAZİNE",
+    "text": "Hazine'nin yeni dönem programında yaklaşık 1,7 trilyon TL'lik iç borçlanma öngörülüyor."
+   }
+  ],
+  "upcoming": [
+   {
+    "when": "Cum 1 Oca",
+    "tag": "TATİL",
+    "event": "Yılbaşı – Borsa İstanbul kapalı",
+    "note": "Yeni asgari ücret yürürlükte; işlemler 4 Ocak'ta başlıyor.",
+    "impact": "low"
+   },
+   {
+    "when": "Pzt 4 Oca 09:40",
+    "tag": "BORSA",
+    "event": "2027'nin ilk işlem günü",
+    "note": "30 Aralık işlemlerinin takası 4 Ocak'ta, 31 Aralık'ınki 5 Ocak'ta.",
+    "impact": "low"
+   },
+   {
+    "when": "Pzt 4 Oca 10:00",
+    "tag": "TÜİK",
+    "event": "Aralık enflasyonu (TÜFE/ÜFE)",
+    "note": "Kasımda yıllık TÜFE %30,08; piyasa yıl sonu beklentisi %29,81.",
+    "impact": "high"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "title": "MetalCharts – XAU/USD daily OHLC 2026",
+   "url": "https://metalcharts.org/xauusd-historical-data/2026"
+  },
+  {
+   "title": "Twelve Data – EUR/USD daily data",
+   "url": "https://twelvedata.com/markets/503145/forex/eur-usd/historical-data"
+  },
+  {
+   "title": "CoinGlass – BTC daily historical data",
+   "url": "https://www.coinglass.com/currencies/BTC/historical-data"
+  },
+  {
+   "title": "Daily Letter – S&P 500 falls to 7,265.61 as Brent settles up 7.13%",
+   "url": "https://dailyletter.us/story/s-p-500-falls-65-83-points-7265-61-brent-settles-up-7-13-percent-90-33-dollars"
+  },
+  {
+   "title": "Longbridge – Oil surges on the last day of 2026",
+   "url": "https://longbridge.com/en/news/310210433"
+  },
+  {
+   "title": "Rio Times – Gold and silver, 31 December 2026",
+   "url": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/"
+  },
+  {
+   "title": "El Fondo – Gold ends 2026 down 17.14%",
+   "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
+  },
+  {
+   "title": "Global View – Evening wrap: dollar ends its best year since 2015",
+   "url": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
+  },
+  {
+   "title": "StoneX – EUR/USD outlook: euro closes 2026 at fresh lows",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/eur-usd-outlook-euro-closes-2026-at-fresh-lows/"
+  },
+  {
+   "title": "FX Leaders – EUR/USD breaks 1.0600",
+   "url": "https://www.fxleaders.com/news/2026/12/31/eur-usd-price-forecast-euro-breaks-1-0600/"
+  },
+  {
+   "title": "Admiral Markets – Gold price forecast January 2027",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/gold-price-forecast-january-2027"
+  },
+  {
+   "title": "Nasdaq – Crypto market today, 31 Dec",
+   "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto"
+  },
+  {
+   "title": "The Defiant – Bitcoin closes 2026 with a second straight annual loss",
+   "url": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss"
+  },
+  {
+   "title": "KuCoin – Crypto daily market report, 31 Dec 2026",
+   "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-31-2026"
+  },
+  {
+   "title": "FXNX – BTCUSD analysis, 31 Dec 2026",
+   "url": "https://fxnx.com/en/analysis/btcusd-2026-12-31"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti, 31 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390"
+  },
+  {
+   "title": "Takvim – 1 Ocak 2027'de yürürlüğe giren değişiklikler",
+   "url": "https://www.takvim.com.tr/galeri/ekonomi/31-aralik-ve-1-ocak-2027-kritik-islemler-zamlar-ve-yeni-kurallar"
+  }
+ ],
+ "generated_at": "2027-01-01 07:30 TSİ"
+}
