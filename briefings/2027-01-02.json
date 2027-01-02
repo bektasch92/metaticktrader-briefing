@@ -1,0 +1,336 @@
+{
+ "date": "2027-01-02",
+ "date_label": "Sat 2 Jan",
+ "headline1": "Market mood:",
+ "headline2": "Iran strikes jolt crypto.",
+ "lede": "The US and Israel launched a large new round of strikes on Iran late on New Year's Day and Tehran answered with missiles at Israel, so the first market reaction came in crypto: bitcoin slid about 5% to a nine-day low near $46,350 and more than $400m of leveraged bets were wiped out. Forex, gold, oil and stocks stay closed until Monday, with Thursday's closes — gold near $3,577, EUR/USD 1.0546 and Brent $90.33 — the last prices on record.",
+ "snapshot_time": "Thu 31 Dec closes (forex/gold ≈22:00 TRT; S&P 500 & Brent settlement) · markets closed until Mon 4 Jan",
+ "snapshot": [
+  {
+   "symbol": "XAUUSD",
+   "price": "3,576.7",
+   "change_pct": 1.58
+  },
+  {
+   "symbol": "EURUSD",
+   "price": "1.0546",
+   "change_pct": -0.48
+  },
+  {
+   "symbol": "US500",
+   "price": "7,265.61",
+   "change_pct": -0.9
+  },
+  {
+   "symbol": "Brent",
+   "price": "90.33",
+   "change_pct": 7.13
+  }
+ ],
+ "focus": [
+  {
+   "symbol": "XAUUSD",
+   "text": "Last closed at 3,576.7, up 1.6% on Iran risk and above its 3,560 pivot. The weekend strikes are the main risk for Monday's reopening; Tuesday's ISM data follows."
+  },
+  {
+   "symbol": "EURUSD",
+   "text": "Finished 2026 at 1.0546, a 22-month low, below its 1.0566 pivot with momentum oversold. Haven demand for the dollar and Wednesday's eurozone inflation are the next tests."
+  }
+ ],
+ "technicals": [
+  {
+   "symbol": "XAUUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "3,594–3,606 (31 Dec high area)",
+    "3,630–3,642",
+    "3,700"
+   ],
+   "support": [
+    "3,560 (pivot)",
+    "3,509–3,525 (30–31 Dec lows)",
+    "3,427 (Nov low)"
+   ],
+   "indicators": "RSI(14) in the low 40s · below the 20-day (≈3,686) and 50-day (≈3,780–3,800) averages",
+   "note": "The year-end rebound stalled just below 3,600 and price remains inside the descending channel in place since mid-December; Monday's open carries gap risk after the weekend strikes."
+  },
+  {
+   "symbol": "EURUSD",
+   "trend": "Bearish",
+   "timeframe": "Daily / Weekly",
+   "resistance": [
+    "1.0579–1.0605 (23.6–38.2% Fib)",
+    "1.0612 (31 Dec high)",
+    "1.0668"
+   ],
+   "support": [
+    "1.0537 (31 Dec low)",
+    "1.0500",
+    "1.0490 (127.2% extension)"
+   ],
+   "indicators": "Weekly RSI ≈ 20 · below the 20-day (≈1.0746) and 50-day (≈1.0947) averages",
+   "note": "Lower highs and lower lows continue after the break of 1.0600, with momentum stretched at oversold extremes."
+  },
+  {
+   "symbol": "BTCUSDT",
+   "trend": "Bearish",
+   "timeframe": "Daily",
+   "resistance": [
+    "48,800 (pre-strike level)",
+    "50,000",
+    "51,640–51,660 (31 Dec high)"
+   ],
+   "support": [
+    "46,350 (2 Jan low)",
+    "45,000",
+    "42,450 (16 Dec low)"
+   ],
+   "indicators": "Below the 50-day (≈54,000) and 200-day averages · Fear & Greed index 12 (extreme fear)",
+   "note": "Price broke the rising trendline that had held since 16 December and is back near the lower part of the December range."
+  },
+  {
+   "symbol": "ETHUSDT",
+   "trend": "Bearish bias",
+   "timeframe": "Daily",
+   "resistance": [
+    "1,600",
+    "1,670 (50-day EMA)",
+    "1,706 (38.2% Fib)"
+   ],
+   "support": [
+    "1,530 (20-day EMA / 23.6% Fib)",
+    "1,500"
+   ],
+   "indicators": "Testing the 20-day EMA · below the 50-, 100- and 200-day (≈2,033) EMAs",
+   "note": "Ether has slipped back under 1,600 toward its 20-day average, still inside the downtrend from November's 2,448 high."
+  }
+ ],
+ "levels": [
+  {
+   "symbol": "XAUUSD",
+   "s1": "3526.1",
+   "pivot": "3559.9",
+   "r1": "3610.5",
+   "bias": "above"
+  },
+  {
+   "symbol": "EURUSD",
+   "s1": "1.0521",
+   "pivot": "1.0566",
+   "r1": "1.0592",
+   "bias": "below"
+  }
+ ],
+ "strength": [],
+ "tz": "TRT",
+ "calendar": [],
+ "news": [
+  {
+   "tag": "IRAN",
+   "text": "The US and Israel opened a new air campaign against Iran late on 1 January; Iran's Revolutionary Guard said it fired missile and drone waves at Israel and US targets."
+  },
+  {
+   "tag": "OIL",
+   "text": "Brent last settled at $90.33 after a 7% jump on Thursday; the fresh fighting, centred on Hormuz shipping, is the key risk when futures reopen."
+  },
+  {
+   "tag": "GOLD",
+   "text": "Gold's last close was about $3,577 after a 1.6% haven-driven rise, though the metal still ended 2026 roughly 17% lower."
+  },
+  {
+   "tag": "FED",
+   "text": "The dollar closed its best year since 2015 as markets lean toward another Fed hike at the 26–27 January meeting; the 10-year yield sits near 5.2%."
+  },
+  {
+   "tag": "HOLIDAY",
+   "text": "Forex, metals, oil and stock markets are shut for the weekend and reopen Monday, when Turkey's December inflation is also released."
+  }
+ ],
+ "crypto": {
+  "snapshot_time": "04:53 TRT · 7-day change (CoinGecko)",
+  "snapshot": [
+   {
+    "symbol": "BTC",
+    "price": "47,155",
+    "change_pct": -6.1
+   },
+   {
+    "symbol": "ETH",
+    "price": "1,546",
+    "change_pct": -3.4
+   },
+   {
+    "symbol": "SOL",
+    "price": "58.09",
+    "change_pct": -6.3
+   },
+   {
+    "symbol": "XRP",
+    "price": "0.721",
+    "change_pct": -12.3
+   },
+   {
+    "symbol": "BNB",
+    "price": "448",
+    "change_pct": -4.8
+   },
+   {
+    "symbol": "ZEC",
+    "price": "983",
+    "change_pct": 21.5
+   }
+  ],
+  "news": [
+   {
+    "tag": "BTC",
+    "text": "Bitcoin dropped from about $48,800 to $46,346 on Coinbase overnight as strikes on Iran began, its lowest level since 23 December."
+   },
+   {
+    "tag": "LIQUIDATIONS",
+    "text": "More than $426m of leveraged positions were closed out within 24 hours, mostly longs, and the crypto market shed over $110bn in value."
+   },
+   {
+    "tag": "SENTIMENT",
+    "text": "The Crypto Fear & Greed index sank to 12, deep in extreme-fear territory, down from 19 a day earlier."
+   },
+   {
+    "tag": "ETF",
+    "text": "US spot bitcoin ETFs posted their first annual net outflow in 2026, about $7.3bn; 31 December saw $32m out of bitcoin and $19m out of ether funds."
+   },
+   {
+    "tag": "ZEC",
+    "text": "Zcash bucked the slide with a weekly gain near 21%, helped by post-quantum plans for its proofs, while XRP lost about 12% over the week."
+   },
+   {
+    "tag": "ETF",
+    "text": "21Shares and ProShares plan to close eight US-listed crypto ETFs during January."
+   }
+  ]
+ },
+ "upcoming": [
+  {
+   "when": "Mon 4 Jan 10:00",
+   "tag": "TRY",
+   "event": "Turkey CPI (Dec)",
+   "note": "November annual 30.08%; sets H1 pay rises for civil servants and pensioners.",
+   "impact": "high"
+  },
+  {
+   "when": "Mon 4 Jan 12:00",
+   "tag": "EUR",
+   "event": "Eurozone manufacturing PMI, final (Dec)",
+   "note": "Forecast 52.1.",
+   "impact": "medium"
+  },
+  {
+   "when": "Mon 4 Jan",
+   "tag": "CRYPTO",
+   "event": "US spot crypto ETFs trade again",
+   "note": "First flow data of 2027 after the weekend's sell-off.",
+   "impact": "low"
+  },
+  {
+   "when": "Tue 5 Jan 18:00",
+   "tag": "USD",
+   "event": "ISM Manufacturing PMI (Dec) & JOLTS (Nov)",
+   "note": "ISM forecast 55.0, previous 55.4; JOLTS ≈7.75m.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 6 Jan 13:00",
+   "tag": "EUR",
+   "event": "Eurozone flash HICP (Dec)",
+   "note": "Forecast 3.7%, previous 3.7%; core 2.4%.",
+   "impact": "high"
+  },
+  {
+   "when": "Wed 6 Jan 16:15",
+   "tag": "USD",
+   "event": "ADP employment (Dec)",
+   "note": "Forecast +40k, previous +76k.",
+   "impact": "medium"
+  },
+  {
+   "when": "Thu 7 Jan 18:00",
+   "tag": "USD",
+   "event": "ISM Services PMI (Dec)",
+   "note": "Forecast 55.3, previous 55.8.",
+   "impact": "medium"
+  },
+  {
+   "when": "Fri 8 Jan 16:30",
+   "tag": "USD",
+   "event": "Nonfarm payrolls (Dec)",
+   "note": "Forecast +70k, previous −6k; key input before the 27 Jan Fed decision.",
+   "impact": "high"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance – US and Israel launch a major new round of strikes on Iran",
+   "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
+  },
+  {
+   "title": "MyJoyOnline (AP) – Iran responds with missiles as US and Israel launch fresh strikes",
+   "url": "https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/"
+  },
+  {
+   "title": "CryptoTicker – Bitcoin falls below $47,000 after strikes on Iran",
+   "url": "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/"
+  },
+  {
+   "title": "CryptoTicker – Crypto weekly review: Zcash defies the sell-off",
+   "url": "https://cryptoticker.io/en/crypto-weekly-review-zcash-defies-sell-off/"
+  },
+  {
+   "title": "GlobalEye24 – Bitcoin under $47,000 as Iran war resumes",
+   "url": "https://globaleye24.com/news/bitcoin-falls-below-47-000-as-iran-war-resumes-wiping-114bn-from-crypto-7966"
+  },
+  {
+   "title": "Motley Fool – Crypto market today, 1 Jan 2027",
+   "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/"
+  },
+  {
+   "title": "Crypto briefing, 2 Jan 2027 – ETF annual outflows and rate-hike fears",
+   "url": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2027-01-02-crypto-briefing"
+  },
+  {
+   "title": "crypto.news – 21Shares and ProShares to close eight US crypto ETFs",
+   "url": "https://crypto.news/21shares-proshares-close-eight-us-crypto-etfs/"
+  },
+  {
+   "title": "Endeks24 – İran saldırısının ilk fiyatı Bitcoin'de oluştu",
+   "url": "https://www.endeks24.com/iran-saldirisi-piyasalar-bitcoin-petrol-altin-dolar-2-ocak-2027"
+  },
+  {
+   "title": "Democrata – Dollar at a 22-month high against the euro at the close of 2026",
+   "url": "https://www.democrata.es/en/economy/the-dollar-reaches-its-highest-level-in-22-months-against-the-euro-at-the-close-of-2026/"
+  },
+  {
+   "title": "ANC – Gold, EUR/USD, Bitcoin analysis, 1 Jan 2027",
+   "url": "https://ancstockinvestments.com/blog/2027/01/01/gold-eurusd-bitcoin-analysis-today-1-january-2027-daily-market-outlook/"
+  },
+  {
+   "title": "Daily Letter – S&P 500 falls to 7,265.61 as Brent settles up 7.13%",
+   "url": "https://dailyletter.us/story/s-p-500-falls-65-83-points-7265-61-brent-settles-up-7-13-percent-90-33-dollars"
+  },
+  {
+   "title": "El Fondo – Gold ends 2026 down 17.14%",
+   "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
+  },
+  {
+   "title": "StoneX – EUR/USD outlook: euro closes 2026 at fresh lows",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/eur-usd-outlook-euro-closes-2026-at-fresh-lows/"
+  },
+  {
+   "title": "Ekonomim – Ocak ayında piyasaların yönünü belirleyecek gelişmeler",
+   "url": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082"
+  },
+  {
+   "title": "Bloomberg HT – Piyasa özeti, 31 Aralık 2026",
+   "url": "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390"
+  }
+ ],
+ "generated_at": "2027-01-02 07:03 TRT"
+}
